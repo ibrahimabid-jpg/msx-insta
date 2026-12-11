@@ -1,0 +1,3663 @@
+{
+  "fetched_at": "2026-12-12T00:18:39+04:00",
+  "sources": {
+    "market_watch": "https://www.msx.om/market-watch-custom.aspx",
+    "disclosures": "https://www.msx.om/rss.aspx?t=Company",
+    "circulars": "https://www.msx.om/rss.aspx?t=Circulars",
+    "daily_statistics": "https://www.msx.om/rss.aspx?t=Daily"
+  },
+  "market": {
+    "status": "Closed",
+    "as_of_date": "2026-12-10",
+    "as_of_time": "03:00 PM",
+    "msx30": 7287.093,
+    "change_pct": 0.57,
+    "change_pts": 40.7,
+    "turnover_omr": 42283644.485,
+    "volume": 149922851.0,
+    "trades": 10371.0,
+    "traded_securities": 70.0,
+    "up": 23.0,
+    "down": 20.0,
+    "unchanged": 27.0
+  },
+  "daily_statistics_published": true,
+  "indices": [
+    {
+      "name": "Financial",
+      "symbol": "BKINV",
+      "value": 13442.592,
+      "change_pct": 0.26,
+      "change_pts": 35.498,
+      "turnover_omr": 11352708.907,
+      "up": 5.0,
+      "down": 3.0,
+      "unchanged": 6.0
+    },
+    {
+      "name": "BKITR",
+      "symbol": "BKITR",
+      "value": 16526.965,
+      "change_pct": 0.26,
+      "change_pts": 43.643,
+      "turnover_omr": 11352708.907,
+      "up": 5.0,
+      "down": 3.0,
+      "unchanged": 6.0
+    },
+    {
+      "name": "Industry",
+      "symbol": "INDSI",
+      "value": 9761.532,
+      "change_pct": 0.06,
+      "change_pts": 5.7,
+      "turnover_omr": 5817382.874,
+      "up": 5.0,
+      "down": 3.0,
+      "unchanged": 4.0
+    },
+    {
+      "name": "INDTR",
+      "symbol": "INDTR",
+      "value": 12601.819,
+      "change_pct": 0.06,
+      "change_pts": 7.358,
+      "turnover_omr": 5817382.874,
+      "up": 5.0,
+      "down": 3.0,
+      "unchanged": 4.0
+    },
+    {
+      "name": "MSX30",
+      "symbol": "MSX30",
+      "value": 7287.093,
+      "change_pct": 0.57,
+      "change_pts": 40.7,
+      "turnover_omr": 38156444.439,
+      "up": 14.0,
+      "down": 3.0,
+      "unchanged": 11.0
+    },
+    {
+      "name": "MSXB",
+      "symbol": "MSXB",
+      "value": 1291.615,
+      "change_pct": 0.0,
+      "change_pts": 0.0,
+      "turnover_omr": 0.0,
+      "up": 0.0,
+      "down": 0.0,
+      "unchanged": 0.0
+    },
+    {
+      "name": "Shariah",
+      "symbol": "MSXSI",
+      "value": 608.671,
+      "change_pct": 0.57,
+      "change_pts": 3.421,
+      "turnover_omr": 17460176.268,
+      "up": 6.0,
+      "down": 1.0,
+      "unchanged": 6.0
+    },
+    {
+      "name": "MSXTR",
+      "symbol": "MSXTR",
+      "value": 11437.759,
+      "change_pct": 0.57,
+      "change_pts": 63.883,
+      "turnover_omr": 38156444.439,
+      "up": 14.0,
+      "down": 3.0,
+      "unchanged": 11.0
+    },
+    {
+      "name": "Services",
+      "symbol": "SINSI",
+      "value": 2970.575,
+      "change_pct": 0.86,
+      "change_pts": 25.458,
+      "turnover_omr": 21443804.67,
+      "up": 7.0,
+      "down": 4.0,
+      "unchanged": 3.0
+    },
+    {
+      "name": "SINTR",
+      "symbol": "SINTR",
+      "value": 4158.507,
+      "change_pct": 0.86,
+      "change_pts": 35.639,
+      "turnover_omr": 21443804.67,
+      "up": 7.0,
+      "down": 4.0,
+      "unchanged": 3.0
+    },
+    {
+      "name": "MSX30",
+      "symbol": "MSMGI",
+      "value": 1129.92,
+      "change_pct": 0.0,
+      "change_pts": 0.0,
+      "turnover_omr": 0.0,
+      "up": 0.0,
+      "down": 0.0,
+      "unchanged": 0.0
+    }
+  ],
+  "top": {
+    "gainers": [
+      {
+        "symbol": "OEIO",
+        "name_en": "Oman Emirates Ho.",
+        "name_ar": "عمان والإمارات القابضة",
+        "price_omr": 0.1,
+        "change_pct": 5.26,
+        "change_omr": 0.005,
+        "volume": 48444.0,
+        "turnover_omr": 4744.262
+      },
+      {
+        "symbol": "SUWP",
+        "name_en": "Al Suwadi Power",
+        "name_ar": "السوادي للطاقة",
+        "price_omr": 0.218,
+        "change_pct": 4.81,
+        "change_omr": 0.01,
+        "volume": 135709.0,
+        "turnover_omr": 29069.195
+      },
+      {
+        "symbol": "BATP",
+        "name_en": "Albatinah Power",
+        "name_ar": "الباطنة للطاقة",
+        "price_omr": 0.215,
+        "change_pct": 2.87,
+        "change_omr": 0.006,
+        "volume": 119074.0,
+        "turnover_omr": 25615.04
+      },
+      {
+        "symbol": "OQEP",
+        "name_en": "OQ Exploration And Production",
+        "name_ar": "أوكيو للاستكشاف و الإنتاج",
+        "price_omr": 0.417,
+        "change_pct": 2.46,
+        "change_omr": 0.01,
+        "volume": 7733729.0,
+        "turnover_omr": 3235983.567
+      },
+      {
+        "symbol": "MTMI",
+        "name_en": "Muscat Thread Mills",
+        "name_ar": "مصانع مسقط للخيوط",
+        "price_omr": 0.245,
+        "change_pct": 2.08,
+        "change_omr": 0.005,
+        "volume": 500.0,
+        "turnover_omr": 122.5
+      },
+      {
+        "symbol": "OMIF",
+        "name_en": "Omifco",
+        "name_ar": "العمانية الهندية للسماد",
+        "price_omr": 0.2,
+        "change_pct": 2.04,
+        "change_omr": 0.004,
+        "volume": 2742838.0,
+        "turnover_omr": 546882.558
+      },
+      {
+        "symbol": "AMCI",
+        "name_en": "Almaha Ceramics",
+        "name_ar": "المها للسيراميك",
+        "price_omr": 0.255,
+        "change_pct": 2.0,
+        "change_omr": 0.005,
+        "volume": 1202313.0,
+        "turnover_omr": 306589.25
+      },
+      {
+        "symbol": "OUIC",
+        "name_en": "Oman United Insurance",
+        "name_ar": "العمانية المتحدة للتأمين",
+        "price_omr": 0.305,
+        "change_pct": 1.67,
+        "change_omr": 0.005,
+        "volume": 7519.0,
+        "turnover_omr": 2260.7
+      },
+      {
+        "symbol": "BKNZ",
+        "name_en": "Bank Nizwa",
+        "name_ar": "بنك نزوى",
+        "price_omr": 0.147,
+        "change_pct": 1.38,
+        "change_omr": 0.002,
+        "volume": 15966.0,
+        "turnover_omr": 2330.894
+      },
+      {
+        "symbol": "PRFD",
+        "name_en": "The Pearl Reif",
+        "name_ar": "صندوق اللؤلؤة للاستثمار العقاري",
+        "price_omr": 0.174,
+        "change_pct": 1.16,
+        "change_omr": 0.002,
+        "volume": 8333.0,
+        "turnover_omr": 1449.242
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "OETI",
+        "name_en": "Oman Education & Training Investments",
+        "name_ar": "العمانية للاستثمارات التعليمية والتدريبية",
+        "price_omr": 1.981,
+        "change_pct": -9.95,
+        "change_omr": -0.219,
+        "volume": 100.0,
+        "turnover_omr": 198.1
+      },
+      {
+        "symbol": "FINC",
+        "name_en": "Financial Corporation",
+        "name_ar": "المركز المالي",
+        "price_omr": 0.082,
+        "change_pct": -8.89,
+        "change_omr": -0.008,
+        "volume": 11425.0,
+        "turnover_omr": 946.85
+      },
+      {
+        "symbol": "AMII",
+        "name_en": "Al Madina Investment Holding",
+        "name_ar": "المدينة للاستثمار القابضة",
+        "price_omr": 0.069,
+        "change_pct": -5.48,
+        "change_omr": -0.004,
+        "volume": 566758.0,
+        "turnover_omr": 38045.012
+      },
+      {
+        "symbol": "RCCI",
+        "name_en": "Raysut Cement",
+        "name_ar": "ريسوت للاسمنت",
+        "price_omr": 0.145,
+        "change_pct": -4.67,
+        "change_omr": -0.007,
+        "volume": 27000.0,
+        "turnover_omr": 3873.0
+      },
+      {
+        "symbol": "OFCI",
+        "name_en": "Oman Fisheries",
+        "name_ar": "الأسماك العمانية",
+        "price_omr": 0.021,
+        "change_pct": -4.55,
+        "change_omr": -0.001,
+        "volume": 310253.0,
+        "turnover_omr": 6515.313
+      },
+      {
+        "symbol": "MSPW",
+        "name_en": "Musandam Power",
+        "name_ar": "مسندم للطاقة",
+        "price_omr": 0.33,
+        "change_pct": -4.35,
+        "change_omr": -0.015,
+        "volume": 11151.0,
+        "turnover_omr": 3715.085
+      },
+      {
+        "symbol": "CMII",
+        "name_en": "Construction Material Industries",
+        "name_ar": "صناعة مواد البناء",
+        "price_omr": 0.072,
+        "change_pct": -4.0,
+        "change_omr": -0.003,
+        "volume": 7000.0,
+        "turnover_omr": 514.35
+      },
+      {
+        "symbol": "OCHL",
+        "name_en": "Oman Chlorine",
+        "name_ar": "عمان كلورين",
+        "price_omr": 0.159,
+        "change_pct": -3.64,
+        "change_omr": -0.006,
+        "volume": 37931.0,
+        "turnover_omr": 5788.912
+      },
+      {
+        "symbol": "SMNP",
+        "name_en": "Smn Power Holding",
+        "name_ar": "اس ام ان باور القابضة",
+        "price_omr": 0.17,
+        "change_pct": -2.86,
+        "change_omr": -0.005,
+        "volume": 40700.0,
+        "turnover_omr": 6955.317
+      },
+      {
+        "symbol": "BDID",
+        "name_en": "Dhofar Intl Bonds",
+        "name_ar": "سندات ظفار الدولية للتنمية والاستثمار المجانية",
+        "price_omr": 0.064,
+        "change_pct": -1.54,
+        "change_omr": -0.001,
+        "volume": 18517.0,
+        "turnover_omr": 1185.418
+      }
+    ],
+    "most_active_volume": [
+      {
+        "symbol": "OQGN",
+        "name_en": "OQ Gas Networks",
+        "name_ar": "أوكيو لشبكات الغاز",
+        "price_omr": 0.206,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 36979237.0,
+        "turnover_omr": 7611226.802
+      },
+      {
+        "symbol": "BKSB",
+        "name_en": "Sohar International Bank",
+        "name_ar": "بنك صحار الدولي",
+        "price_omr": 0.176,
+        "change_pct": 1.15,
+        "change_omr": 0.002,
+        "volume": 32676844.0,
+        "turnover_omr": 5751804.752
+      },
+      {
+        "symbol": "OQBI",
+        "name_en": "OQ Base Industries (SFZ)",
+        "name_ar": "أوكيو للصناعات الأساسية- المنطقة الحرة بصلالة",
+        "price_omr": 0.224,
+        "change_pct": 0.45,
+        "change_omr": 0.001,
+        "volume": 20758332.0,
+        "turnover_omr": 4651911.17
+      },
+      {
+        "symbol": "ASCO",
+        "name_en": "Asyad Shipping",
+        "name_ar": "اسياد للنقل البحري",
+        "price_omr": 0.213,
+        "change_pct": -0.47,
+        "change_omr": -0.001,
+        "volume": 14716375.0,
+        "turnover_omr": 3149918.301
+      },
+      {
+        "symbol": "BKMB",
+        "name_en": "Bank Muscat",
+        "name_ar": "بنك مسقط",
+        "price_omr": 0.416,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 13037010.0,
+        "turnover_omr": 5424134.079
+      },
+      {
+        "symbol": "OQEP",
+        "name_en": "OQ Exploration And Production",
+        "name_ar": "أوكيو للاستكشاف و الإنتاج",
+        "price_omr": 0.417,
+        "change_pct": 2.46,
+        "change_omr": 0.01,
+        "volume": 7733729.0,
+        "turnover_omr": 3235983.567
+      },
+      {
+        "symbol": "GECS",
+        "name_en": "Galfar Engineering & Contracting",
+        "name_ar": "جلفار للهندسة والمقاولات",
+        "price_omr": 0.16,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 4500489.0,
+        "turnover_omr": 724079.592
+      },
+      {
+        "symbol": "ABRJ",
+        "name_en": "Abraj Energy Services",
+        "name_ar": "أبراج لخدمات الطاقة",
+        "price_omr": 0.435,
+        "change_pct": 1.16,
+        "change_omr": 0.005,
+        "volume": 4219146.0,
+        "turnover_omr": 1826933.158
+      },
+      {
+        "symbol": "OTEL",
+        "name_en": "Oman Telecom",
+        "name_ar": "العمانية للاتصالات",
+        "price_omr": 1.316,
+        "change_pct": 0.53,
+        "change_omr": 0.007,
+        "volume": 4125741.0,
+        "turnover_omr": 5429312.131
+      },
+      {
+        "symbol": "EDO2",
+        "name_en": "Edo Sukuk Series 2",
+        "name_ar": "صكوك لتنمية الطاقة الاصدار 2",
+        "price_omr": 1.0,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 3000000.0,
+        "turnover_omr": 3000000.0
+      }
+    ],
+    "most_active_turnover": [
+      {
+        "symbol": "OQGN",
+        "name_en": "OQ Gas Networks",
+        "name_ar": "أوكيو لشبكات الغاز",
+        "price_omr": 0.206,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 36979237.0,
+        "turnover_omr": 7611226.802
+      },
+      {
+        "symbol": "BKSB",
+        "name_en": "Sohar International Bank",
+        "name_ar": "بنك صحار الدولي",
+        "price_omr": 0.176,
+        "change_pct": 1.15,
+        "change_omr": 0.002,
+        "volume": 32676844.0,
+        "turnover_omr": 5751804.752
+      },
+      {
+        "symbol": "OTEL",
+        "name_en": "Oman Telecom",
+        "name_ar": "العمانية للاتصالات",
+        "price_omr": 1.316,
+        "change_pct": 0.53,
+        "change_omr": 0.007,
+        "volume": 4125741.0,
+        "turnover_omr": 5429312.131
+      },
+      {
+        "symbol": "BKMB",
+        "name_en": "Bank Muscat",
+        "name_ar": "بنك مسقط",
+        "price_omr": 0.416,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 13037010.0,
+        "turnover_omr": 5424134.079
+      },
+      {
+        "symbol": "OQBI",
+        "name_en": "OQ Base Industries (SFZ)",
+        "name_ar": "أوكيو للصناعات الأساسية- المنطقة الحرة بصلالة",
+        "price_omr": 0.224,
+        "change_pct": 0.45,
+        "change_omr": 0.001,
+        "volume": 20758332.0,
+        "turnover_omr": 4651911.17
+      },
+      {
+        "symbol": "OQEP",
+        "name_en": "OQ Exploration And Production",
+        "name_ar": "أوكيو للاستكشاف و الإنتاج",
+        "price_omr": 0.417,
+        "change_pct": 2.46,
+        "change_omr": 0.01,
+        "volume": 7733729.0,
+        "turnover_omr": 3235983.567
+      },
+      {
+        "symbol": "ASCO",
+        "name_en": "Asyad Shipping",
+        "name_ar": "اسياد للنقل البحري",
+        "price_omr": 0.213,
+        "change_pct": -0.47,
+        "change_omr": -0.001,
+        "volume": 14716375.0,
+        "turnover_omr": 3149918.301
+      },
+      {
+        "symbol": "EDO2",
+        "name_en": "Edo Sukuk Series 2",
+        "name_ar": "صكوك لتنمية الطاقة الاصدار 2",
+        "price_omr": 1.0,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 3000000.0,
+        "turnover_omr": 3000000.0
+      },
+      {
+        "symbol": "ABRJ",
+        "name_en": "Abraj Energy Services",
+        "name_ar": "أبراج لخدمات الطاقة",
+        "price_omr": 0.435,
+        "change_pct": 1.16,
+        "change_omr": 0.005,
+        "volume": 4219146.0,
+        "turnover_omr": 1826933.158
+      },
+      {
+        "symbol": "GECS",
+        "name_en": "Galfar Engineering & Contracting",
+        "name_ar": "جلفار للهندسة والمقاولات",
+        "price_omr": 0.16,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 4500489.0,
+        "turnover_omr": 724079.592
+      }
+    ]
+  },
+  "disclosures": [
+    {
+      "title": "OQ Exploration and Production SAOG Announces its Investment in the Oman Block 62 with Occidental Oman",
+      "published": "2026-12-11T10:59:05+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/OQEP-10122026-19.pdf",
+      "description": "Please refer to the attached file"
+    }
+  ],
+  "circulars": [
+    {
+      "title": "capital Increase of OMAN REIT FUND \"Close Ended Fund\" (169-2026)",
+      "published": "2026-12-10T09:37:49+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/169-2026.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing of ENERGY OMAN SUKUK SERIES TWO S.P.V (168-2026)",
+      "published": "2026-12-10T09:37:12+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/168-2026.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing the Units of United Oman Islamic Fund ( Open ended) - (167-2026)",
+      "published": "2026-12-10T09:36:47+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/167-2026.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Capital Increase of RAYSUT CEMENT Company (165-2026)",
+      "published": "2026-12-03T11:02:53+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/قرار اداري رقم (165-2026) بشأن زيادة رأسمال شركة ريسوت للاسمنت في السوق الثالثة.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Al-Kawthar Fund Units update (50-2026)",
+      "published": "2026-12-01T13:29:59+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/تعميم رقم (50-2026) بشان تحديث عدد وحدات صندوق الكوثر.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Oman Gateway Fund Units update (47-2026)",
+      "published": "2026-12-01T13:17:02+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/تعميم رقم (47-2026) بشان تحديث عدد وحدات صندوق بوابة عمان.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing of Government Development Bonds Issue No.85 (164-2026)",
+      "published": "2026-12-01T13:14:30+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/قرار اداري رقم ( 164-2026) بشان ادراج سندات التنمية الحكومية الإصدار 85 في سوق السندات والصكوك.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "United GCC Fund Units update (49-2026)",
+      "published": "2026-12-01T13:09:17+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/المتحدة.pdf",
+      "description": "Please refer to atached file"
+    },
+    {
+      "title": "De-Listing of MOHD BARWANI SUKUK 2023 (160-2026)",
+      "published": "2026-11-29T09:08:17+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/قرار رقم 160-2026.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Capital Increase of UBAR HOTELS AND RESORTS (150-2026)",
+      "published": "2026-11-23T09:34:43+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/قرار-2026 -150.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing of SUKUK AL MUDARABA TRUST CERTIFICATES OF OMINVEST in Bonds & Sukuk (144/2026)",
+      "published": "2026-11-12T09:19:37+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-144-2026.pdf",
+      "description": "Please refer to the attached file. 2.16.1.2"
+    },
+    {
+      "title": "Temporary Listing of the Rights Issue of RAYSUT CEMENT COMPANY SAOG (141/2026)",
+      "published": "2026-11-10T15:11:32+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-141-2026.pdf",
+      "description": "Please refer to the attached file. 2.16.1.2 2.16.1.2"
+    },
+    {
+      "title": "Temporary Listing of the Rights Issue of UBAR HOTELS AND RESORTS (140-2026)",
+      "published": "2026-11-03T09:46:23+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/اوبار.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing of the SOVEREIGN SUKUK- ISSUE TWELVE (139-2026)",
+      "published": "2026-11-01T09:49:02+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/قرار اداري رقم (139-2026) بشأن إدراج الصكوك السيادية - الإصدار الحادي عشر في سوق السندات والصكوك.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Alkawthar Fund Units Update (46-2026)",
+      "published": "2026-11-01T09:46:25+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/تعميم رقم (46-2026) بشان تحديث عدد وحدات صندوق الكوثر.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Gheras Endowment Investment Fund Units update (45-2026)",
+      "published": "2026-11-01T09:44:07+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/تعميم رقم (45-2026) بشان تحديث عدد وحدات صندوق غراس الوقفي الاستثماري.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing of the SOVEREIGN SUKUK- ISSUE TWELVE (139/2026)",
+      "published": "2026-10-29T20:45:53+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-139-2026.pdf",
+      "description": "Please refer to the attached file."
+    },
+    {
+      "title": "Listing of Bonds for ME Solaris Commodities Trading S.P.C (132/2026)",
+      "published": "2026-10-22T13:06:24+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-132-2026.pdf",
+      "description": "Please refer to the attached file."
+    },
+    {
+      "title": "Listing Transfer of COLLECTIVE INVESTMENT FUNDS from the parallel Market (129/2026)",
+      "published": "2026-10-15T14:49:43+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-129-2026.pdf",
+      "description": "Please refer to the attached file."
+    },
+    {
+      "title": "Capital Increase of OMAN ARAB BANK Co.SAOG (127/2026)",
+      "published": "2026-10-08T14:54:07+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-127-2026.pdf",
+      "description": "Please refer to the attached file."
+    }
+  ],
+  "daily_statistics": [
+    {
+      "title": "Daily Statistics 10-12-2026",
+      "published": "2026-12-10T15:31:18+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 09-12-2026",
+      "published": "2026-12-09T15:29:33+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 08-12-2026",
+      "published": "2026-12-08T16:00:08+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 07-12-2026",
+      "published": "2026-12-07T15:24:08+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 06-12-2026",
+      "published": "2026-12-06T15:27:27+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 03-12-2026",
+      "published": "2026-12-03T15:28:11+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 02-12-2026",
+      "published": "2026-12-02T15:37:15+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 01-12-2026",
+      "published": "2026-12-01T15:29:27+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 30-11-2026",
+      "published": "2026-11-30T15:26:54+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 29-11-2026",
+      "published": "2026-11-29T15:23:36+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 24-11-2026",
+      "published": "2026-11-24T15:25:10+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 23-11-2026",
+      "published": "2026-11-23T15:26:38+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 22-11-2026",
+      "published": "2026-11-22T15:49:14+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 19-11-2026",
+      "published": "2026-11-19T15:51:59+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 18-11-2026",
+      "published": "2026-11-18T15:30:15+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 17-11-2026",
+      "published": "2026-11-17T15:25:45+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 16-11-2026",
+      "published": "2026-11-16T15:31:30+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 15-11-2026",
+      "published": "2026-11-15T15:23:10+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 12-11-2026",
+      "published": "2026-11-12T15:26:42+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 11-11-2026",
+      "published": "2026-11-11T15:29:23+04:00",
+      "link": null,
+      "description": null
+    }
+  ],
+  "ticker": [
+    {
+      "symbol": "AACT",
+      "name_en": "Al Anwar Ceramic",
+      "name_ar": "الأنوار لبـلاط السـيراميك",
+      "price_omr": 0.149,
+      "change_pct": 0.68,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AAIC",
+      "name_en": "Alanwar Investment",
+      "name_ar": "الأنوار للإستثمارات",
+      "price_omr": 0.195,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "ABOB",
+      "name_en": "Ahli Bank",
+      "name_ar": "البنك الأهلي",
+      "price_omr": 0.2,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "ABRJ",
+      "name_en": "Abraj Energy Services",
+      "name_ar": "أبراج لخدمات الطاقة",
+      "price_omr": 0.435,
+      "change_pct": 1.16,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AJSS",
+      "name_en": "Aljazeera Services",
+      "name_ar": "الجزيرة للخدمات",
+      "price_omr": 0.246,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AMAN",
+      "name_en": "Aman Real Estate",
+      "name_ar": "صندوق أمان للاستثمار العقاري",
+      "price_omr": 0.055,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AMAT",
+      "name_en": "Madina Takaful",
+      "name_ar": "المدينة تكافل",
+      "price_omr": 0.103,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AMCI",
+      "name_en": "Almaha Ceramics",
+      "name_ar": "المها للسيراميك",
+      "price_omr": 0.255,
+      "change_pct": 2.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AMII",
+      "name_en": "Al Madina Investment Holding",
+      "name_ar": "المدينة للاستثمار القابضة",
+      "price_omr": 0.069,
+      "change_pct": -5.48,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "ASCO",
+      "name_en": "Asyad Shipping",
+      "name_ar": "اسياد للنقل البحري",
+      "price_omr": 0.213,
+      "change_pct": -0.47,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "ATMI",
+      "name_en": "Jazeera Steel Products",
+      "name_ar": "الجزيرة للمنتجات الحديدية",
+      "price_omr": 0.897,
+      "change_pct": -0.22,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BACS",
+      "name_en": "Majan College",
+      "name_ar": "كلية مـجان",
+      "price_omr": 0.15,
+      "change_pct": -1.32,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BATP",
+      "name_en": "Albatinah Power",
+      "name_ar": "الباطنة للطاقة",
+      "price_omr": 0.215,
+      "change_pct": 2.87,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BDID",
+      "name_en": "Dhofar Intl Bonds",
+      "name_ar": "سندات ظفار الدولية للتنمية والاستثمار المجانية",
+      "price_omr": 0.064,
+      "change_pct": -1.54,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BKDB",
+      "name_en": "Bank Dhofar",
+      "name_ar": "بنك ظفار",
+      "price_omr": 0.224,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BKMB",
+      "name_en": "Bank Muscat",
+      "name_ar": "بنك مسقط",
+      "price_omr": 0.416,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BKNZ",
+      "name_en": "Bank Nizwa",
+      "name_ar": "بنك نزوى",
+      "price_omr": 0.147,
+      "change_pct": 1.38,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BKSB",
+      "name_en": "Sohar International Bank",
+      "name_ar": "بنك صحار الدولي",
+      "price_omr": 0.176,
+      "change_pct": 1.15,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BRDE",
+      "name_en": "Barka Desalination",
+      "name_ar": "بركاء لتحلية المياه",
+      "price_omr": 0.163,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BWPC",
+      "name_en": "Barka Water And Power",
+      "name_ar": "بركاء للمياه والطاقة",
+      "price_omr": 0.155,
+      "change_pct": 0.65,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "CMII",
+      "name_en": "Construction Material Industries",
+      "name_ar": "صناعة مواد البناء",
+      "price_omr": 0.072,
+      "change_pct": -4.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "EDO2",
+      "name_en": "Edo Sukuk Series 2",
+      "name_ar": "صكوك لتنمية الطاقة الاصدار 2",
+      "price_omr": 1.0,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "FINC",
+      "name_en": "Financial Corporation",
+      "name_ar": "المركز المالي",
+      "price_omr": 0.082,
+      "change_pct": -8.89,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "GB68",
+      "name_en": "Gov. Bonds Iss 68",
+      "name_ar": "سندات التنمية الحكومية 68",
+      "price_omr": 100.5,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "GECS",
+      "name_en": "Galfar Engineering & Contracting",
+      "name_ar": "جلفار للهندسة والمقاولات",
+      "price_omr": 0.16,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "GFIC",
+      "name_en": "Global Financial Investment Ho.",
+      "name_ar": "الدولية للاستثمارات المالية القابضة",
+      "price_omr": 0.371,
+      "change_pct": -0.27,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "GICI",
+      "name_en": "Gulf International Chemicals",
+      "name_ar": "الخـليج الدوليـة للكيماويات",
+      "price_omr": 0.07,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "HECI",
+      "name_en": "Al Hassan Engineering (Under Liquidation)",
+      "name_ar": "(قيد التصفية) الحسن الهندسـية",
+      "price_omr": 0.005,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "JREF",
+      "name_en": "Jabal Reif",
+      "name_ar": "صندوق جبل للاستثمار العقاري",
+      "price_omr": 0.106,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "MCDE",
+      "name_en": "Muscat City Desalination",
+      "name_ar": "مدينة مسقط للتحلية",
+      "price_omr": 0.091,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "MGMC",
+      "name_en": "Muscat Gases",
+      "name_ar": "مسقـط للغازات",
+      "price_omr": 0.141,
+      "change_pct": 0.71,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "MSPW",
+      "name_en": "Musandam Power",
+      "name_ar": "مسندم للطاقة",
+      "price_omr": 0.33,
+      "change_pct": -4.35,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "MTMI",
+      "name_en": "Muscat Thread Mills",
+      "name_ar": "مصانع مسقط للخيوط",
+      "price_omr": 0.245,
+      "change_pct": 2.08,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NBOB",
+      "name_en": "National Bank Oman",
+      "name_ar": "البنك الوطني العماني",
+      "price_omr": 0.52,
+      "change_pct": 0.39,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NFCI",
+      "name_en": "National Finance",
+      "name_ar": "الوطنية للتمويل",
+      "price_omr": 0.215,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NGCI",
+      "name_en": "National Gas",
+      "name_ar": "الغاز الوطـنـية",
+      "price_omr": 0.177,
+      "change_pct": -1.12,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NS25",
+      "name_en": "Nizwa Suk Series 2",
+      "name_ar": "صكوك بنك نزوى الاصدار 2",
+      "price_omr": 0.1,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NS26",
+      "name_en": "Nizwa Suk Series 3",
+      "name_ar": "صكوك بنك نزوى الاصدار 3",
+      "price_omr": 0.1,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NSUK",
+      "name_en": "Bank Nizwa Sukuk",
+      "name_ar": "صكوك بنك نزوى",
+      "price_omr": 0.101,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OAB",
+      "name_en": "Oman Arab Bank",
+      "name_ar": "بنك عمان العربي",
+      "price_omr": 0.277,
+      "change_pct": 1.09,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OCAI",
+      "name_en": "Oman Cables Industry",
+      "name_ar": "صناعة الكابلات العمانية",
+      "price_omr": 3.1,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OCHL",
+      "name_en": "Oman Chlorine",
+      "name_ar": "عمان كلورين",
+      "price_omr": 0.159,
+      "change_pct": -3.64,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OEIO",
+      "name_en": "Oman Emirates Ho.",
+      "name_ar": "عمان والإمارات القابضة",
+      "price_omr": 0.1,
+      "change_pct": 5.26,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OETI",
+      "name_en": "Oman Education & Training Investments",
+      "name_ar": "العمانية للاستثمارات التعليمية والتدريبية",
+      "price_omr": 1.981,
+      "change_pct": -9.95,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OFCI",
+      "name_en": "Oman Fisheries",
+      "name_ar": "الأسماك العمانية",
+      "price_omr": 0.021,
+      "change_pct": -4.55,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OFMI",
+      "name_en": "Oman Flour Mills",
+      "name_ar": "المطاحن العمانية",
+      "price_omr": 0.557,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OMIF",
+      "name_en": "Omifco",
+      "name_ar": "العمانية الهندية للسماد",
+      "price_omr": 0.2,
+      "change_pct": 2.04,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OMRF",
+      "name_en": "Oman REIT Fund",
+      "name_ar": "صندوق عمان العقاري",
+      "price_omr": 0.105,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OMVS",
+      "name_en": "Ominvest",
+      "name_ar": "العمانية العالمية للتنمية والاستثمار (أومينفست)",
+      "price_omr": 0.4,
+      "change_pct": -0.99,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OQBI",
+      "name_en": "OQ Base Industries (SFZ)",
+      "name_ar": "أوكيو للصناعات الأساسية- المنطقة الحرة بصلالة",
+      "price_omr": 0.224,
+      "change_pct": 0.45,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OQEP",
+      "name_en": "OQ Exploration And Production",
+      "name_ar": "أوكيو للاستكشاف و الإنتاج",
+      "price_omr": 0.417,
+      "change_pct": 2.46,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OQGN",
+      "name_en": "OQ Gas Networks",
+      "name_ar": "أوكيو لشبكات الغاز",
+      "price_omr": 0.206,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "ORDS",
+      "name_en": "Ooredoo",
+      "name_ar": "أُريدو",
+      "price_omr": 0.349,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OTEL",
+      "name_en": "Oman Telecom",
+      "name_ar": "العمانية للاتصالات",
+      "price_omr": 1.316,
+      "change_pct": 0.53,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OUIC",
+      "name_en": "Oman United Insurance",
+      "name_ar": "العمانية المتحدة للتأمين",
+      "price_omr": 0.305,
+      "change_pct": 1.67,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "PHPC",
+      "name_en": "Phoenix Power",
+      "name_ar": "العنقاء للطاقة",
+      "price_omr": 0.201,
+      "change_pct": -0.5,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "PRFD",
+      "name_en": "The Pearl Reif",
+      "name_ar": "صندوق اللؤلؤة للاستثمار العقاري",
+      "price_omr": 0.174,
+      "change_pct": 1.16,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "RCCI",
+      "name_en": "Raysut Cement",
+      "name_ar": "ريسوت للاسمنت",
+      "price_omr": 0.145,
+      "change_pct": -4.67,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "RNSS",
+      "name_en": "Renaissance Services",
+      "name_ar": "النهضة للخدمات",
+      "price_omr": 0.283,
+      "change_pct": 1.07,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SBMB",
+      "name_en": "Sohar International Bank Mandatory Convertabl Bonds 2026",
+      "name_ar": "سندات بنك صحار إلزامية التحول 2026",
+      "price_omr": 0.106,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SIHC",
+      "name_en": "Al Sharqiya Investment Ho.",
+      "name_ar": "الشرقية للاستثمار القابضة",
+      "price_omr": 0.099,
+      "change_pct": -1.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SMNP",
+      "name_en": "Smn Power Holding",
+      "name_ar": "اس ام ان باور القابضة",
+      "price_omr": 0.17,
+      "change_pct": -2.86,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SPFI",
+      "name_en": "Asaffa Foods",
+      "name_ar": "الصفاء للأغذية",
+      "price_omr": 0.681,
+      "change_pct": -1.3,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SSPW",
+      "name_en": "Sembcorp Salalah",
+      "name_ar": "سيمبكورب صلالة",
+      "price_omr": 0.262,
+      "change_pct": 0.77,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SUWP",
+      "name_en": "Al Suwadi Power",
+      "name_ar": "السوادي للطاقة",
+      "price_omr": 0.218,
+      "change_pct": 4.81,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "TAOI",
+      "name_en": "Takaful Oman",
+      "name_ar": "تكافل عمان للتأمين",
+      "price_omr": 0.065,
+      "change_pct": -1.52,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "TFCI",
+      "name_en": "Taageer Finance",
+      "name_ar": "تأجير للتمويل",
+      "price_omr": 0.104,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "UFCI",
+      "name_en": "United Finance",
+      "name_ar": "المتحدة للتمويل",
+      "price_omr": 0.09,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "UOIF",
+      "name_en": "Un.Om Islamic Fund",
+      "name_ar": "صندوق المتحدة الإسلامي",
+      "price_omr": 1.01,
+      "change_pct": 1.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "VOES",
+      "name_en": "Voltamp Energy",
+      "name_ar": "فولتامب للطاقة",
+      "price_omr": 0.183,
+      "change_pct": 0.55,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    }
+  ],
+  "history": {
+    "source": "https://www.msx.om/trend-chart.aspx",
+    "msx30": [
+      {
+        "date": "2025-05-05",
+        "close": 4339.181,
+        "turnover_omr": 3685338.575
+      },
+      {
+        "date": "2025-05-06",
+        "close": 4342.059,
+        "turnover_omr": 3676599.946
+      },
+      {
+        "date": "2025-05-07",
+        "close": 4353.146,
+        "turnover_omr": 2614392.354
+      },
+      {
+        "date": "2025-05-08",
+        "close": 4351.794,
+        "turnover_omr": 3498593.254
+      },
+      {
+        "date": "2025-05-11",
+        "close": 4355.248,
+        "turnover_omr": 1637933.998
+      },
+      {
+        "date": "2025-05-12",
+        "close": 4376.434,
+        "turnover_omr": 3365884.88
+      },
+      {
+        "date": "2025-05-13",
+        "close": 4361.328,
+        "turnover_omr": 1876649.965
+      },
+      {
+        "date": "2025-05-14",
+        "close": 4397.25,
+        "turnover_omr": 4127419.737
+      },
+      {
+        "date": "2025-05-15",
+        "close": 4410.22,
+        "turnover_omr": 2867853.719
+      },
+      {
+        "date": "2025-05-18",
+        "close": 4436.007,
+        "turnover_omr": 2962421.184
+      },
+      {
+        "date": "2025-05-19",
+        "close": 4452.245,
+        "turnover_omr": 3982467.44
+      },
+      {
+        "date": "2025-05-20",
+        "close": 4457.344,
+        "turnover_omr": 5300051.531
+      },
+      {
+        "date": "2025-05-21",
+        "close": 4471.132,
+        "turnover_omr": 5139132.49
+      },
+      {
+        "date": "2025-05-22",
+        "close": 4497.479,
+        "turnover_omr": 4875681.343
+      },
+      {
+        "date": "2025-05-25",
+        "close": 4514.603,
+        "turnover_omr": 3512505.595
+      },
+      {
+        "date": "2025-05-26",
+        "close": 4510.558,
+        "turnover_omr": 3883993.753
+      },
+      {
+        "date": "2025-05-27",
+        "close": 4529.669,
+        "turnover_omr": 5297312.627
+      },
+      {
+        "date": "2025-05-28",
+        "close": 4517.435,
+        "turnover_omr": 5428635.512
+      },
+      {
+        "date": "2025-05-29",
+        "close": 4561.038,
+        "turnover_omr": 14268292.604
+      },
+      {
+        "date": "2025-06-01",
+        "close": 4565.232,
+        "turnover_omr": 6270268.604
+      },
+      {
+        "date": "2025-06-02",
+        "close": 4570.786,
+        "turnover_omr": 6557271.923
+      },
+      {
+        "date": "2025-06-03",
+        "close": 4553.153,
+        "turnover_omr": 5356423.235
+      },
+      {
+        "date": "2025-06-04",
+        "close": 4578.805,
+        "turnover_omr": 5130891.673
+      },
+      {
+        "date": "2025-06-10",
+        "close": 4582.459,
+        "turnover_omr": 4237408.536
+      },
+      {
+        "date": "2025-06-11",
+        "close": 4591.792,
+        "turnover_omr": 7482347.354
+      },
+      {
+        "date": "2025-06-12",
+        "close": 4543.103,
+        "turnover_omr": 8586223.992
+      },
+      {
+        "date": "2025-06-15",
+        "close": 4503.744,
+        "turnover_omr": 3774644.771
+      },
+      {
+        "date": "2025-06-16",
+        "close": 4535.16,
+        "turnover_omr": 7036966.174
+      },
+      {
+        "date": "2025-06-17",
+        "close": 4520.407,
+        "turnover_omr": 9029280.156
+      },
+      {
+        "date": "2025-06-18",
+        "close": 4520.454,
+        "turnover_omr": 9490922.72
+      },
+      {
+        "date": "2025-06-19",
+        "close": 4506.499,
+        "turnover_omr": 6100351.334
+      },
+      {
+        "date": "2025-06-22",
+        "close": 4525.31,
+        "turnover_omr": 6555671.726
+      },
+      {
+        "date": "2025-06-23",
+        "close": 4523.42,
+        "turnover_omr": 8659793.389
+      },
+      {
+        "date": "2025-06-24",
+        "close": 4540.54,
+        "turnover_omr": 9878451.586
+      },
+      {
+        "date": "2025-06-25",
+        "close": 4513.925,
+        "turnover_omr": 5905537.199
+      },
+      {
+        "date": "2025-06-26",
+        "close": 4507.031,
+        "turnover_omr": 8147794.875
+      },
+      {
+        "date": "2025-06-30",
+        "close": 4500.874,
+        "turnover_omr": 7351846.366
+      },
+      {
+        "date": "2025-07-01",
+        "close": 4513.505,
+        "turnover_omr": 11961134.006
+      },
+      {
+        "date": "2025-07-02",
+        "close": 4524.787,
+        "turnover_omr": 13633110.725
+      },
+      {
+        "date": "2025-07-03",
+        "close": 4549.984,
+        "turnover_omr": 12484051.698
+      },
+      {
+        "date": "2025-07-06",
+        "close": 4565.004,
+        "turnover_omr": 9159843.117
+      },
+      {
+        "date": "2025-07-07",
+        "close": 4578.219,
+        "turnover_omr": 14094370.258
+      },
+      {
+        "date": "2025-07-08",
+        "close": 4553.516,
+        "turnover_omr": 14638521.649
+      },
+      {
+        "date": "2025-07-09",
+        "close": 4596.692,
+        "turnover_omr": 35094295.243
+      },
+      {
+        "date": "2025-07-10",
+        "close": 4602.542,
+        "turnover_omr": 17775618.653
+      },
+      {
+        "date": "2025-07-13",
+        "close": 4622.263,
+        "turnover_omr": 9948261.422
+      },
+      {
+        "date": "2025-07-14",
+        "close": 4626.572,
+        "turnover_omr": 10185014.62
+      },
+      {
+        "date": "2025-07-15",
+        "close": 4612.523,
+        "turnover_omr": 23762495.073
+      },
+      {
+        "date": "2025-07-16",
+        "close": 4600.947,
+        "turnover_omr": 18982273.396
+      },
+      {
+        "date": "2025-07-17",
+        "close": 4654.341,
+        "turnover_omr": 17434929.106
+      },
+      {
+        "date": "2025-07-20",
+        "close": 4674.396,
+        "turnover_omr": 28268802.141
+      },
+      {
+        "date": "2025-07-21",
+        "close": 4743.231,
+        "turnover_omr": 25090197.733
+      },
+      {
+        "date": "2025-07-22",
+        "close": 4777.192,
+        "turnover_omr": 23697017.141
+      },
+      {
+        "date": "2025-07-23",
+        "close": 4765.175,
+        "turnover_omr": 21034412.728
+      },
+      {
+        "date": "2025-07-24",
+        "close": 4718.556,
+        "turnover_omr": 16063575.571
+      },
+      {
+        "date": "2025-07-27",
+        "close": 4740.053,
+        "turnover_omr": 11963906.709
+      },
+      {
+        "date": "2025-07-28",
+        "close": 4743.056,
+        "turnover_omr": 11076448.8
+      },
+      {
+        "date": "2025-07-29",
+        "close": 4747.397,
+        "turnover_omr": 32110840.607
+      },
+      {
+        "date": "2025-07-30",
+        "close": 4749.151,
+        "turnover_omr": 20180182.983
+      },
+      {
+        "date": "2025-07-31",
+        "close": 4780.984,
+        "turnover_omr": 21448610.513
+      },
+      {
+        "date": "2025-08-03",
+        "close": 4770.445,
+        "turnover_omr": 17911708.814
+      },
+      {
+        "date": "2025-08-04",
+        "close": 4799.868,
+        "turnover_omr": 34047333.984
+      },
+      {
+        "date": "2025-08-05",
+        "close": 4817.006,
+        "turnover_omr": 23288002.565
+      },
+      {
+        "date": "2025-08-06",
+        "close": 4809.439,
+        "turnover_omr": 27151297.652
+      },
+      {
+        "date": "2025-08-07",
+        "close": 4849.711,
+        "turnover_omr": 24594556.068
+      },
+      {
+        "date": "2025-08-10",
+        "close": 4855.517,
+        "turnover_omr": 20787537.593
+      },
+      {
+        "date": "2025-08-11",
+        "close": 4863.319,
+        "turnover_omr": 28519330.769
+      },
+      {
+        "date": "2025-08-12",
+        "close": 4893.613,
+        "turnover_omr": 27929528.885
+      },
+      {
+        "date": "2025-08-13",
+        "close": 4900.308,
+        "turnover_omr": 21067633.236
+      },
+      {
+        "date": "2025-08-14",
+        "close": 4930.076,
+        "turnover_omr": 21127593.913
+      },
+      {
+        "date": "2025-08-17",
+        "close": 4921.328,
+        "turnover_omr": 18164500.259
+      },
+      {
+        "date": "2025-08-18",
+        "close": 4930.004,
+        "turnover_omr": 23168663.231
+      },
+      {
+        "date": "2025-08-19",
+        "close": 4917.679,
+        "turnover_omr": 33978367.19
+      },
+      {
+        "date": "2025-08-20",
+        "close": 4938.926,
+        "turnover_omr": 21016591.083
+      },
+      {
+        "date": "2025-08-21",
+        "close": 4960.899,
+        "turnover_omr": 23541762.531
+      },
+      {
+        "date": "2025-08-24",
+        "close": 5004.653,
+        "turnover_omr": 32470243.535
+      },
+      {
+        "date": "2025-08-25",
+        "close": 5009.922,
+        "turnover_omr": 39576526.083
+      },
+      {
+        "date": "2025-08-26",
+        "close": 5014.388,
+        "turnover_omr": 21229389.829
+      },
+      {
+        "date": "2025-08-27",
+        "close": 5036.869,
+        "turnover_omr": 25772061.725
+      },
+      {
+        "date": "2025-08-28",
+        "close": 5062.793,
+        "turnover_omr": 14371267.913
+      },
+      {
+        "date": "2025-08-31",
+        "close": 5029.894,
+        "turnover_omr": 11522504.965
+      },
+      {
+        "date": "2025-09-01",
+        "close": 5102.181,
+        "turnover_omr": 51331259.557
+      },
+      {
+        "date": "2025-09-02",
+        "close": 5120.048,
+        "turnover_omr": 30268730.646
+      },
+      {
+        "date": "2025-09-03",
+        "close": 5158.538,
+        "turnover_omr": 25146793.905
+      },
+      {
+        "date": "2025-09-04",
+        "close": 5124.801,
+        "turnover_omr": 16854860.867
+      },
+      {
+        "date": "2025-09-08",
+        "close": 5078.176,
+        "turnover_omr": 20468337.821
+      },
+      {
+        "date": "2025-09-09",
+        "close": 5072.808,
+        "turnover_omr": 15999737.836
+      },
+      {
+        "date": "2025-09-10",
+        "close": 5089.008,
+        "turnover_omr": 17871411.272
+      },
+      {
+        "date": "2025-09-11",
+        "close": 5081.817,
+        "turnover_omr": 24932838.766
+      },
+      {
+        "date": "2025-09-14",
+        "close": 5093.624,
+        "turnover_omr": 10070372.299
+      },
+      {
+        "date": "2025-09-15",
+        "close": 5090.451,
+        "turnover_omr": 17184149.814
+      },
+      {
+        "date": "2025-09-16",
+        "close": 5101.882,
+        "turnover_omr": 18137609.947
+      },
+      {
+        "date": "2025-09-17",
+        "close": 5118.066,
+        "turnover_omr": 13169089.179
+      },
+      {
+        "date": "2025-09-18",
+        "close": 5123.642,
+        "turnover_omr": 20243351.899
+      },
+      {
+        "date": "2025-09-21",
+        "close": 5110.258,
+        "turnover_omr": 21597253.189
+      },
+      {
+        "date": "2025-09-22",
+        "close": 5098.805,
+        "turnover_omr": 31082520.645
+      },
+      {
+        "date": "2025-09-23",
+        "close": 5090.076,
+        "turnover_omr": 23910510.376
+      },
+      {
+        "date": "2025-09-24",
+        "close": 5114.201,
+        "turnover_omr": 23686861.494
+      },
+      {
+        "date": "2025-09-25",
+        "close": 5116.541,
+        "turnover_omr": 20096122.839
+      },
+      {
+        "date": "2025-09-28",
+        "close": 5159.435,
+        "turnover_omr": 30386700.815
+      },
+      {
+        "date": "2025-09-29",
+        "close": 5193.274,
+        "turnover_omr": 31275370.525
+      },
+      {
+        "date": "2025-09-30",
+        "close": 5181.622,
+        "turnover_omr": 23836537.975
+      },
+      {
+        "date": "2025-10-01",
+        "close": 5188.673,
+        "turnover_omr": 40952859.705
+      },
+      {
+        "date": "2025-10-02",
+        "close": 5178.495,
+        "turnover_omr": 42533737.24
+      },
+      {
+        "date": "2025-10-05",
+        "close": 5210.768,
+        "turnover_omr": 35181948.707
+      },
+      {
+        "date": "2025-10-06",
+        "close": 5184.72,
+        "turnover_omr": 36220218.333
+      },
+      {
+        "date": "2025-10-07",
+        "close": 5181.375,
+        "turnover_omr": 44857288.594
+      },
+      {
+        "date": "2025-10-08",
+        "close": 5195.646,
+        "turnover_omr": 26245123.698
+      },
+      {
+        "date": "2025-10-09",
+        "close": 5249.575,
+        "turnover_omr": 42517738.058
+      },
+      {
+        "date": "2025-10-12",
+        "close": 5193.161,
+        "turnover_omr": 30899837.116
+      },
+      {
+        "date": "2025-10-13",
+        "close": 5192.641,
+        "turnover_omr": 35976439.186
+      },
+      {
+        "date": "2025-10-14",
+        "close": 5240.077,
+        "turnover_omr": 54452374.12
+      },
+      {
+        "date": "2025-10-15",
+        "close": 5252.122,
+        "turnover_omr": 67146141.389
+      },
+      {
+        "date": "2025-10-16",
+        "close": 5289.688,
+        "turnover_omr": 39149386.504
+      },
+      {
+        "date": "2025-10-19",
+        "close": 5325.623,
+        "turnover_omr": 60830604.343
+      },
+      {
+        "date": "2025-10-20",
+        "close": 5360.888,
+        "turnover_omr": 73621167.752
+      },
+      {
+        "date": "2025-10-21",
+        "close": 5458.643,
+        "turnover_omr": 71872969.442
+      },
+      {
+        "date": "2025-10-22",
+        "close": 5422.174,
+        "turnover_omr": 45462504.007
+      },
+      {
+        "date": "2025-10-23",
+        "close": 5370.439,
+        "turnover_omr": 32758127.103
+      },
+      {
+        "date": "2025-10-26",
+        "close": 5395.886,
+        "turnover_omr": 36346832.452
+      },
+      {
+        "date": "2025-10-27",
+        "close": 5432.089,
+        "turnover_omr": 30176408.552
+      },
+      {
+        "date": "2025-10-28",
+        "close": 5526.473,
+        "turnover_omr": 89642657.23
+      },
+      {
+        "date": "2025-10-29",
+        "close": 5572.66,
+        "turnover_omr": 51970129.182
+      },
+      {
+        "date": "2025-10-30",
+        "close": 5610.341,
+        "turnover_omr": 49937874.881
+      },
+      {
+        "date": "2025-11-02",
+        "close": 5634.114,
+        "turnover_omr": 47396576.707
+      },
+      {
+        "date": "2025-11-03",
+        "close": 5674.934,
+        "turnover_omr": 40734624.313
+      },
+      {
+        "date": "2025-11-04",
+        "close": 5616.022,
+        "turnover_omr": 31841901.843
+      },
+      {
+        "date": "2025-11-05",
+        "close": 5565.874,
+        "turnover_omr": 25542026.835
+      },
+      {
+        "date": "2025-11-06",
+        "close": 5544.298,
+        "turnover_omr": 30362656.993
+      },
+      {
+        "date": "2025-11-09",
+        "close": 5573.28,
+        "turnover_omr": 32476588.596
+      },
+      {
+        "date": "2025-11-10",
+        "close": 5663.316,
+        "turnover_omr": 54083290.474
+      },
+      {
+        "date": "2025-11-11",
+        "close": 5691.167,
+        "turnover_omr": 57389449.637
+      },
+      {
+        "date": "2025-11-12",
+        "close": 5720.037,
+        "turnover_omr": 42326621.296
+      },
+      {
+        "date": "2025-11-13",
+        "close": 5723.495,
+        "turnover_omr": 26942270.066
+      },
+      {
+        "date": "2025-11-16",
+        "close": 5659.526,
+        "turnover_omr": 29762803.537
+      },
+      {
+        "date": "2025-11-17",
+        "close": 5649.807,
+        "turnover_omr": 25211137.578
+      },
+      {
+        "date": "2025-11-18",
+        "close": 5622.231,
+        "turnover_omr": 24251218.885
+      },
+      {
+        "date": "2025-11-19",
+        "close": 5617.586,
+        "turnover_omr": 24230843.411
+      },
+      {
+        "date": "2025-11-20",
+        "close": 5647.103,
+        "turnover_omr": 29186984.317
+      },
+      {
+        "date": "2025-11-23",
+        "close": 5598.445,
+        "turnover_omr": 31217524.184
+      },
+      {
+        "date": "2025-11-24",
+        "close": 5636.768,
+        "turnover_omr": 27047421.538
+      },
+      {
+        "date": "2025-11-25",
+        "close": 5635.993,
+        "turnover_omr": 26156027.578
+      },
+      {
+        "date": "2025-11-30",
+        "close": 5705.723,
+        "turnover_omr": 33917081.618
+      },
+      {
+        "date": "2025-12-01",
+        "close": 5710.384,
+        "turnover_omr": 35972401.067
+      },
+      {
+        "date": "2025-12-02",
+        "close": 5772.801,
+        "turnover_omr": 56439462.848
+      },
+      {
+        "date": "2025-12-03",
+        "close": 5836.696,
+        "turnover_omr": 41426134.773
+      },
+      {
+        "date": "2025-12-04",
+        "close": 5860.799,
+        "turnover_omr": 45771519.06
+      },
+      {
+        "date": "2025-12-07",
+        "close": 5915.733,
+        "turnover_omr": 39387104.109
+      },
+      {
+        "date": "2025-12-08",
+        "close": 5893.023,
+        "turnover_omr": 35986459.877
+      },
+      {
+        "date": "2025-12-09",
+        "close": 5961.492,
+        "turnover_omr": 40426420.397
+      },
+      {
+        "date": "2025-12-10",
+        "close": 5947.17,
+        "turnover_omr": 40910375.164
+      },
+      {
+        "date": "2025-12-11",
+        "close": 5949.326,
+        "turnover_omr": 35392090.842
+      },
+      {
+        "date": "2025-12-14",
+        "close": 5955.621,
+        "turnover_omr": 41514414.784
+      },
+      {
+        "date": "2025-12-15",
+        "close": 5985.662,
+        "turnover_omr": 51195937.67
+      },
+      {
+        "date": "2025-12-16",
+        "close": 5928.247,
+        "turnover_omr": 37003507.179
+      },
+      {
+        "date": "2025-12-17",
+        "close": 5934.901,
+        "turnover_omr": 44095135.807
+      },
+      {
+        "date": "2025-12-18",
+        "close": 5940.997,
+        "turnover_omr": 30570178.718
+      },
+      {
+        "date": "2025-12-21",
+        "close": 5958.694,
+        "turnover_omr": 42330938.194
+      },
+      {
+        "date": "2025-12-22",
+        "close": 5944.34,
+        "turnover_omr": 31735612.188
+      },
+      {
+        "date": "2025-12-23",
+        "close": 5947.757,
+        "turnover_omr": 28715035.932
+      },
+      {
+        "date": "2025-12-24",
+        "close": 5944.799,
+        "turnover_omr": 28887776.63
+      },
+      {
+        "date": "2025-12-25",
+        "close": 5956.333,
+        "turnover_omr": 39230054.73
+      },
+      {
+        "date": "2025-12-28",
+        "close": 5940.459,
+        "turnover_omr": 36997976.125
+      },
+      {
+        "date": "2025-12-29",
+        "close": 5896.405,
+        "turnover_omr": 22902501.952
+      },
+      {
+        "date": "2025-12-30",
+        "close": 5860.38,
+        "turnover_omr": 34543431.304
+      },
+      {
+        "date": "2025-12-31",
+        "close": 5866.801,
+        "turnover_omr": 31435099.159
+      },
+      {
+        "date": "2026-01-01",
+        "close": 5895.825,
+        "turnover_omr": 30481308.748
+      },
+      {
+        "date": "2026-01-04",
+        "close": 5939.384,
+        "turnover_omr": 40965838.302
+      },
+      {
+        "date": "2026-01-05",
+        "close": 6006.1,
+        "turnover_omr": 59634534.38
+      },
+      {
+        "date": "2026-01-06",
+        "close": 6024.739,
+        "turnover_omr": 54530993.508
+      },
+      {
+        "date": "2026-01-07",
+        "close": 6099.703,
+        "turnover_omr": 47885844.993
+      },
+      {
+        "date": "2026-01-08",
+        "close": 6125.995,
+        "turnover_omr": 48208572.76
+      },
+      {
+        "date": "2026-01-11",
+        "close": 6163.734,
+        "turnover_omr": 52787415.801
+      },
+      {
+        "date": "2026-01-12",
+        "close": 6192.572,
+        "turnover_omr": 44219660.311
+      },
+      {
+        "date": "2026-01-13",
+        "close": 6178.108,
+        "turnover_omr": 24689311.842
+      },
+      {
+        "date": "2026-01-14",
+        "close": 6223.773,
+        "turnover_omr": 42596198.805
+      },
+      {
+        "date": "2026-01-19",
+        "close": 6233.097,
+        "turnover_omr": 40450625.861
+      },
+      {
+        "date": "2026-01-20",
+        "close": 6246.393,
+        "turnover_omr": 22594757.261
+      },
+      {
+        "date": "2026-01-21",
+        "close": 6187.189,
+        "turnover_omr": 31076103.58
+      },
+      {
+        "date": "2026-01-22",
+        "close": 6214.178,
+        "turnover_omr": 29250714.58
+      },
+      {
+        "date": "2026-01-25",
+        "close": 6191.048,
+        "turnover_omr": 29859301.775
+      },
+      {
+        "date": "2026-01-26",
+        "close": 6195.487,
+        "turnover_omr": 33427717.02
+      },
+      {
+        "date": "2026-01-27",
+        "close": 6271.428,
+        "turnover_omr": 46544145.756
+      },
+      {
+        "date": "2026-01-28",
+        "close": 6361.448,
+        "turnover_omr": 55279277.565
+      },
+      {
+        "date": "2026-01-29",
+        "close": 6330.265,
+        "turnover_omr": 39939036.942
+      },
+      {
+        "date": "2026-02-01",
+        "close": 6246.501,
+        "turnover_omr": 31882185.203
+      },
+      {
+        "date": "2026-02-02",
+        "close": 6252.576,
+        "turnover_omr": 31005226.173
+      },
+      {
+        "date": "2026-02-03",
+        "close": 6321.515,
+        "turnover_omr": 32796148.563
+      },
+      {
+        "date": "2026-02-04",
+        "close": 6380.592,
+        "turnover_omr": 47186266.783
+      },
+      {
+        "date": "2026-02-05",
+        "close": 6424.704,
+        "turnover_omr": 53560321.747
+      },
+      {
+        "date": "2026-02-08",
+        "close": 6565.198,
+        "turnover_omr": 54818642.368
+      },
+      {
+        "date": "2026-02-09",
+        "close": 6761.098,
+        "turnover_omr": 76203879.115
+      },
+      {
+        "date": "2026-02-10",
+        "close": 6892.434,
+        "turnover_omr": 55381527.546
+      },
+      {
+        "date": "2026-02-11",
+        "close": 7028.161,
+        "turnover_omr": 76341737.64
+      },
+      {
+        "date": "2026-02-12",
+        "close": 7177.573,
+        "turnover_omr": 93312242.08
+      },
+      {
+        "date": "2026-02-15",
+        "close": 7128.521,
+        "turnover_omr": 49611236.783
+      },
+      {
+        "date": "2026-02-16",
+        "close": 7282.944,
+        "turnover_omr": 57559614.314
+      },
+      {
+        "date": "2026-02-17",
+        "close": 7306.608,
+        "turnover_omr": 79864404.685
+      },
+      {
+        "date": "2026-02-18",
+        "close": 7294.097,
+        "turnover_omr": 44796001.9
+      },
+      {
+        "date": "2026-02-19",
+        "close": 7225.183,
+        "turnover_omr": 43850725.057
+      },
+      {
+        "date": "2026-02-22",
+        "close": 7217.351,
+        "turnover_omr": 33598607.24
+      },
+      {
+        "date": "2026-02-23",
+        "close": 7176.76,
+        "turnover_omr": 53561969.682
+      },
+      {
+        "date": "2026-02-24",
+        "close": 7291.905,
+        "turnover_omr": 77691547.726
+      },
+      {
+        "date": "2026-02-25",
+        "close": 7387.686,
+        "turnover_omr": 80874581.595
+      },
+      {
+        "date": "2026-02-26",
+        "close": 7393.369,
+        "turnover_omr": 85009877.342
+      },
+      {
+        "date": "2026-03-01",
+        "close": 7288.561,
+        "turnover_omr": 42192718.238
+      },
+      {
+        "date": "2026-03-02",
+        "close": 7369.337,
+        "turnover_omr": 60956206.223
+      },
+      {
+        "date": "2026-03-03",
+        "close": 7256.04,
+        "turnover_omr": 43802410.568
+      },
+      {
+        "date": "2026-03-04",
+        "close": 7284.162,
+        "turnover_omr": 53928906.663
+      },
+      {
+        "date": "2026-03-05",
+        "close": 7378.48,
+        "turnover_omr": 68929919.153
+      },
+      {
+        "date": "2026-03-08",
+        "close": 7528.439,
+        "turnover_omr": 88463504.695
+      },
+      {
+        "date": "2026-03-09",
+        "close": 7762.599,
+        "turnover_omr": 110836841.383
+      },
+      {
+        "date": "2026-03-10",
+        "close": 7746.427,
+        "turnover_omr": 79986557.204
+      },
+      {
+        "date": "2026-03-11",
+        "close": 7707.384,
+        "turnover_omr": 58665930.602
+      },
+      {
+        "date": "2026-03-12",
+        "close": 7739.433,
+        "turnover_omr": 71945827.426
+      },
+      {
+        "date": "2026-03-15",
+        "close": 7704.671,
+        "turnover_omr": 85447129.223
+      },
+      {
+        "date": "2026-03-16",
+        "close": 7652.082,
+        "turnover_omr": 49047828.104
+      },
+      {
+        "date": "2026-03-17",
+        "close": 7664.626,
+        "turnover_omr": 35372540.156
+      },
+      {
+        "date": "2026-03-18",
+        "close": 7765.458,
+        "turnover_omr": 69472835.224
+      },
+      {
+        "date": "2026-03-24",
+        "close": 7916.081,
+        "turnover_omr": 70446231.208
+      },
+      {
+        "date": "2026-03-25",
+        "close": 8027.519,
+        "turnover_omr": 85660853.037
+      },
+      {
+        "date": "2026-03-26",
+        "close": 7967.597,
+        "turnover_omr": 66164167.346
+      },
+      {
+        "date": "2026-03-29",
+        "close": 8028.883,
+        "turnover_omr": 61742402.772
+      },
+      {
+        "date": "2026-03-30",
+        "close": 8132.536,
+        "turnover_omr": 99688732.885
+      },
+      {
+        "date": "2026-03-31",
+        "close": 8168.396,
+        "turnover_omr": 89344328.38
+      },
+      {
+        "date": "2026-04-01",
+        "close": 8190.292,
+        "turnover_omr": 56257121.876
+      },
+      {
+        "date": "2026-04-02",
+        "close": 8235.836,
+        "turnover_omr": 75202865.927
+      },
+      {
+        "date": "2026-04-05",
+        "close": 8275.791,
+        "turnover_omr": 60484423.168
+      },
+      {
+        "date": "2026-04-06",
+        "close": 8276.452,
+        "turnover_omr": 72377217.94
+      },
+      {
+        "date": "2026-04-07",
+        "close": 8230.862,
+        "turnover_omr": 58471324.093
+      },
+      {
+        "date": "2026-04-08",
+        "close": 8232.997,
+        "turnover_omr": 64269312.386
+      },
+      {
+        "date": "2026-04-09",
+        "close": 8162.843,
+        "turnover_omr": 43128044.997
+      },
+      {
+        "date": "2026-04-12",
+        "close": 8179.207,
+        "turnover_omr": 71070869.053
+      },
+      {
+        "date": "2026-04-13",
+        "close": 8212.041,
+        "turnover_omr": 62675592.227
+      },
+      {
+        "date": "2026-04-14",
+        "close": 8244.349,
+        "turnover_omr": 89843203.318
+      },
+      {
+        "date": "2026-04-15",
+        "close": 8315.928,
+        "turnover_omr": 113711331.758
+      },
+      {
+        "date": "2026-04-16",
+        "close": 8336.85,
+        "turnover_omr": 80002891.335
+      },
+      {
+        "date": "2026-04-19",
+        "close": 8313.977,
+        "turnover_omr": 47989308.293
+      },
+      {
+        "date": "2026-04-20",
+        "close": 8259.246,
+        "turnover_omr": 48417596.931
+      },
+      {
+        "date": "2026-04-21",
+        "close": 8224.854,
+        "turnover_omr": 53861276.149
+      },
+      {
+        "date": "2026-04-22",
+        "close": 8193.238,
+        "turnover_omr": 66706414.756
+      },
+      {
+        "date": "2026-04-23",
+        "close": 8159.327,
+        "turnover_omr": 63848502.513
+      },
+      {
+        "date": "2026-04-26",
+        "close": 8119.925,
+        "turnover_omr": 52921941.3
+      },
+      {
+        "date": "2026-04-27",
+        "close": 8139.531,
+        "turnover_omr": 57126846.665
+      },
+      {
+        "date": "2026-04-28",
+        "close": 8228.198,
+        "turnover_omr": 92667539.669
+      },
+      {
+        "date": "2026-04-29",
+        "close": 8268.133,
+        "turnover_omr": 68684157.92
+      },
+      {
+        "date": "2026-04-30",
+        "close": 8369.476,
+        "turnover_omr": 87083889.586
+      },
+      {
+        "date": "2026-05-03",
+        "close": 8360.874,
+        "turnover_omr": 75596731.229
+      },
+      {
+        "date": "2026-05-04",
+        "close": 8397.65,
+        "turnover_omr": 67294252.804
+      },
+      {
+        "date": "2026-05-05",
+        "close": 8391.673,
+        "turnover_omr": 69235813.109
+      },
+      {
+        "date": "2026-05-06",
+        "close": 8334.273,
+        "turnover_omr": 74320900.976
+      },
+      {
+        "date": "2026-05-07",
+        "close": 8350.525,
+        "turnover_omr": 68735133.32
+      },
+      {
+        "date": "2026-05-10",
+        "close": 8331.131,
+        "turnover_omr": 49341732.778
+      },
+      {
+        "date": "2026-05-11",
+        "close": 8313.756,
+        "turnover_omr": 57203952.895
+      },
+      {
+        "date": "2026-05-12",
+        "close": 8285.221,
+        "turnover_omr": 44563607.803
+      },
+      {
+        "date": "2026-05-13",
+        "close": 8178.76,
+        "turnover_omr": 37815806.722
+      },
+      {
+        "date": "2026-05-14",
+        "close": 7959.718,
+        "turnover_omr": 50465744.966
+      },
+      {
+        "date": "2026-05-17",
+        "close": 7938.664,
+        "turnover_omr": 39838591.547
+      },
+      {
+        "date": "2026-05-18",
+        "close": 7748.977,
+        "turnover_omr": 55099208.871
+      },
+      {
+        "date": "2026-05-19",
+        "close": 7487.518,
+        "turnover_omr": 77312968.752
+      },
+      {
+        "date": "2026-05-20",
+        "close": 7243.417,
+        "turnover_omr": 58592928.237
+      },
+      {
+        "date": "2026-05-21",
+        "close": 7631.698,
+        "turnover_omr": 51544946.346
+      },
+      {
+        "date": "2026-05-24",
+        "close": 7709.105,
+        "turnover_omr": 62937662.781
+      },
+      {
+        "date": "2026-05-25",
+        "close": 7775.423,
+        "turnover_omr": 38839962.217
+      },
+      {
+        "date": "2026-05-31",
+        "close": 7757.213,
+        "turnover_omr": 42257265.087
+      },
+      {
+        "date": "2026-06-01",
+        "close": 7795.374,
+        "turnover_omr": 38421089.686
+      },
+      {
+        "date": "2026-06-02",
+        "close": 7772.178,
+        "turnover_omr": 37007352.129
+      },
+      {
+        "date": "2026-06-03",
+        "close": 7671.429,
+        "turnover_omr": 33698347.705
+      },
+      {
+        "date": "2026-06-04",
+        "close": 7657.96,
+        "turnover_omr": 17740907.9
+      },
+      {
+        "date": "2026-06-07",
+        "close": 7515.142,
+        "turnover_omr": 35828580.847
+      },
+      {
+        "date": "2026-06-08",
+        "close": 7590.619,
+        "turnover_omr": 42895603.515
+      },
+      {
+        "date": "2026-06-09",
+        "close": 7624.898,
+        "turnover_omr": 33604718.77
+      },
+      {
+        "date": "2026-06-10",
+        "close": 7650.671,
+        "turnover_omr": 37665191.692
+      },
+      {
+        "date": "2026-06-11",
+        "close": 7634.385,
+        "turnover_omr": 33464388.952
+      },
+      {
+        "date": "2026-06-14",
+        "close": 7670.429,
+        "turnover_omr": 33240205.741
+      },
+      {
+        "date": "2026-06-15",
+        "close": 7618.285,
+        "turnover_omr": 38455634.111
+      },
+      {
+        "date": "2026-06-16",
+        "close": 7633.5,
+        "turnover_omr": 36849739.683
+      },
+      {
+        "date": "2026-06-17",
+        "close": 7582.238,
+        "turnover_omr": 28115298.663
+      },
+      {
+        "date": "2026-06-21",
+        "close": 7489.168,
+        "turnover_omr": 32480110.201
+      },
+      {
+        "date": "2026-06-22",
+        "close": 7388.861,
+        "turnover_omr": 27821851.384
+      },
+      {
+        "date": "2026-06-23",
+        "close": 7303.302,
+        "turnover_omr": 21301916.176
+      },
+      {
+        "date": "2026-06-24",
+        "close": 7348.491,
+        "turnover_omr": 44015145.172
+      },
+      {
+        "date": "2026-06-25",
+        "close": 7316.652,
+        "turnover_omr": 34090733.578
+      },
+      {
+        "date": "2026-06-28",
+        "close": 7402.653,
+        "turnover_omr": 48922850.767
+      },
+      {
+        "date": "2026-06-29",
+        "close": 7466.713,
+        "turnover_omr": 52236176.577
+      },
+      {
+        "date": "2026-06-30",
+        "close": 7507.935,
+        "turnover_omr": 45210404.422
+      },
+      {
+        "date": "2026-07-01",
+        "close": 7561.128,
+        "turnover_omr": 54241703.026
+      },
+      {
+        "date": "2026-07-02",
+        "close": 7575.22,
+        "turnover_omr": 41856554.614
+      },
+      {
+        "date": "2026-07-05",
+        "close": 7564.219,
+        "turnover_omr": 38252553.218
+      },
+      {
+        "date": "2026-07-06",
+        "close": 7581.558,
+        "turnover_omr": 44250651.573
+      },
+      {
+        "date": "2026-07-07",
+        "close": 7568.853,
+        "turnover_omr": 29757944.72
+      },
+      {
+        "date": "2026-07-08",
+        "close": 7637.531,
+        "turnover_omr": 31626101.848
+      },
+      {
+        "date": "2026-07-09",
+        "close": 7644.448,
+        "turnover_omr": 26392517.231
+      },
+      {
+        "date": "2026-07-12",
+        "close": 7652.137,
+        "turnover_omr": 22808934.314
+      },
+      {
+        "date": "2026-07-13",
+        "close": 7618.229,
+        "turnover_omr": 23589369.845
+      },
+      {
+        "date": "2026-07-14",
+        "close": 7603.967,
+        "turnover_omr": 30663535.948
+      },
+      {
+        "date": "2026-07-15",
+        "close": 7571.403,
+        "turnover_omr": 23119754.091
+      },
+      {
+        "date": "2026-07-16",
+        "close": 7480.611,
+        "turnover_omr": 24010489.21
+      },
+      {
+        "date": "2026-07-19",
+        "close": 7407.091,
+        "turnover_omr": 22085387.759
+      },
+      {
+        "date": "2026-07-20",
+        "close": 7152.347,
+        "turnover_omr": 14874942.14
+      },
+      {
+        "date": "2026-07-21",
+        "close": 7091.295,
+        "turnover_omr": 34924641.386
+      },
+      {
+        "date": "2026-07-22",
+        "close": 7111.416,
+        "turnover_omr": 38365669.417
+      },
+      {
+        "date": "2026-07-23",
+        "close": 7117.198,
+        "turnover_omr": 56040689.533
+      },
+      {
+        "date": "2026-07-26",
+        "close": 7165.027,
+        "turnover_omr": 44815914.259
+      },
+      {
+        "date": "2026-07-27",
+        "close": 7185.381,
+        "turnover_omr": 44357592.002
+      },
+      {
+        "date": "2026-07-28",
+        "close": 7247.192,
+        "turnover_omr": 54679656.158
+      },
+      {
+        "date": "2026-07-29",
+        "close": 7281.484,
+        "turnover_omr": 48358384.148
+      },
+      {
+        "date": "2026-07-30",
+        "close": 7277.197,
+        "turnover_omr": 53422005.944
+      },
+      {
+        "date": "2026-08-02",
+        "close": 7295.451,
+        "turnover_omr": 41710566.544
+      },
+      {
+        "date": "2026-08-03",
+        "close": 7349.07,
+        "turnover_omr": 67732852.955
+      },
+      {
+        "date": "2026-08-04",
+        "close": 7334.803,
+        "turnover_omr": 46414280.187
+      },
+      {
+        "date": "2026-08-05",
+        "close": 7349.101,
+        "turnover_omr": 44180858.276
+      },
+      {
+        "date": "2026-08-06",
+        "close": 7367.935,
+        "turnover_omr": 55199085.4
+      },
+      {
+        "date": "2026-08-09",
+        "close": 7395.547,
+        "turnover_omr": 45361129.214
+      },
+      {
+        "date": "2026-08-10",
+        "close": 7431.627,
+        "turnover_omr": 49784788.001
+      },
+      {
+        "date": "2026-08-11",
+        "close": 7466.528,
+        "turnover_omr": 47841612.743
+      },
+      {
+        "date": "2026-08-12",
+        "close": 7481.695,
+        "turnover_omr": 42814569.279
+      },
+      {
+        "date": "2026-08-13",
+        "close": 7508.771,
+        "turnover_omr": 51431740.112
+      },
+      {
+        "date": "2026-08-16",
+        "close": 7534.981,
+        "turnover_omr": 53931028.384
+      },
+      {
+        "date": "2026-08-17",
+        "close": 7540.831,
+        "turnover_omr": 58866531.367
+      },
+      {
+        "date": "2026-08-18",
+        "close": 7549.803,
+        "turnover_omr": 45275033.864
+      },
+      {
+        "date": "2026-08-19",
+        "close": 7546.508,
+        "turnover_omr": 44469871.072
+      },
+      {
+        "date": "2026-08-20",
+        "close": 7522.85,
+        "turnover_omr": 32509908.838
+      },
+      {
+        "date": "2026-08-23",
+        "close": 7509.357,
+        "turnover_omr": 25703850.548
+      },
+      {
+        "date": "2026-08-24",
+        "close": 7501.045,
+        "turnover_omr": 18486980.472
+      },
+      {
+        "date": "2026-08-25",
+        "close": 7502.53,
+        "turnover_omr": 21641377.338
+      },
+      {
+        "date": "2026-08-26",
+        "close": 7532.529,
+        "turnover_omr": 39856701.833
+      },
+      {
+        "date": "2026-08-30",
+        "close": 7577.846,
+        "turnover_omr": 44295075.7
+      },
+      {
+        "date": "2026-08-31",
+        "close": 7604.011,
+        "turnover_omr": 51046669.75
+      },
+      {
+        "date": "2026-09-01",
+        "close": 7610.998,
+        "turnover_omr": 49139046.367
+      },
+      {
+        "date": "2026-09-02",
+        "close": 7607.037,
+        "turnover_omr": 47476065.113
+      },
+      {
+        "date": "2026-09-03",
+        "close": 7628.255,
+        "turnover_omr": 38824687.127
+      },
+      {
+        "date": "2026-09-06",
+        "close": 7631.51,
+        "turnover_omr": 39978886.448
+      },
+      {
+        "date": "2026-09-07",
+        "close": 7605.901,
+        "turnover_omr": 37038288.594
+      },
+      {
+        "date": "2026-09-08",
+        "close": 7613.473,
+        "turnover_omr": 39053670.696
+      },
+      {
+        "date": "2026-09-09",
+        "close": 7625.845,
+        "turnover_omr": 35765466.33
+      },
+      {
+        "date": "2026-09-10",
+        "close": 7647.686,
+        "turnover_omr": 29624534.993
+      },
+      {
+        "date": "2026-09-13",
+        "close": 7646.639,
+        "turnover_omr": 40542722.486
+      },
+      {
+        "date": "2026-09-14",
+        "close": 7630.086,
+        "turnover_omr": 34091736.938
+      },
+      {
+        "date": "2026-09-15",
+        "close": 7614.865,
+        "turnover_omr": 41029077.779
+      },
+      {
+        "date": "2026-09-16",
+        "close": 7550.177,
+        "turnover_omr": 24413541.682
+      },
+      {
+        "date": "2026-09-17",
+        "close": 7603.23,
+        "turnover_omr": 44425801.351
+      },
+      {
+        "date": "2026-09-20",
+        "close": 7580.135,
+        "turnover_omr": 29333337.491
+      },
+      {
+        "date": "2026-09-21",
+        "close": 7550.45,
+        "turnover_omr": 31418592.721
+      },
+      {
+        "date": "2026-09-22",
+        "close": 7560.321,
+        "turnover_omr": 33007555.892
+      },
+      {
+        "date": "2026-09-23",
+        "close": 7556.891,
+        "turnover_omr": 32300406.767
+      },
+      {
+        "date": "2026-09-24",
+        "close": 7554.126,
+        "turnover_omr": 27597298.202
+      },
+      {
+        "date": "2026-09-27",
+        "close": 7543.592,
+        "turnover_omr": 29701386.854
+      },
+      {
+        "date": "2026-09-28",
+        "close": 7590.256,
+        "turnover_omr": 51171933.749
+      },
+      {
+        "date": "2026-09-29",
+        "close": 7579.046,
+        "turnover_omr": 45632472.38
+      },
+      {
+        "date": "2026-09-30",
+        "close": 7566.818,
+        "turnover_omr": 55812639.281
+      },
+      {
+        "date": "2026-10-01",
+        "close": 7598.512,
+        "turnover_omr": 63177077.467
+      },
+      {
+        "date": "2026-10-04",
+        "close": 7677.899,
+        "turnover_omr": 69683145.705
+      },
+      {
+        "date": "2026-10-05",
+        "close": 7729.868,
+        "turnover_omr": 66391099.555
+      },
+      {
+        "date": "2026-10-06",
+        "close": 7788.136,
+        "turnover_omr": 85142860.179
+      },
+      {
+        "date": "2026-10-07",
+        "close": 7828.058,
+        "turnover_omr": 83000120.032
+      },
+      {
+        "date": "2026-10-08",
+        "close": 7832.249,
+        "turnover_omr": 78774064.671
+      },
+      {
+        "date": "2026-10-11",
+        "close": 7852.106,
+        "turnover_omr": 63823040.247
+      },
+      {
+        "date": "2026-10-12",
+        "close": 7803.931,
+        "turnover_omr": 72122672.35
+      },
+      {
+        "date": "2026-10-13",
+        "close": 7728.058,
+        "turnover_omr": 47301274.503
+      },
+      {
+        "date": "2026-10-14",
+        "close": 7755.303,
+        "turnover_omr": 41352745.604
+      },
+      {
+        "date": "2026-10-15",
+        "close": 7678.054,
+        "turnover_omr": 32970476.988
+      },
+      {
+        "date": "2026-10-18",
+        "close": 7656.142,
+        "turnover_omr": 32958717.236
+      },
+      {
+        "date": "2026-10-19",
+        "close": 7634.863,
+        "turnover_omr": 44314445.789
+      },
+      {
+        "date": "2026-10-20",
+        "close": 7554.292,
+        "turnover_omr": 40585268.014
+      },
+      {
+        "date": "2026-10-21",
+        "close": 7439.921,
+        "turnover_omr": 27904126.452
+      },
+      {
+        "date": "2026-10-22",
+        "close": 7379.414,
+        "turnover_omr": 28103133.501
+      },
+      {
+        "date": "2026-10-25",
+        "close": 7278.181,
+        "turnover_omr": 39790895.547
+      },
+      {
+        "date": "2026-10-26",
+        "close": 7357.821,
+        "turnover_omr": 50726113.437
+      },
+      {
+        "date": "2026-10-27",
+        "close": 7347.729,
+        "turnover_omr": 67442632.896
+      },
+      {
+        "date": "2026-10-28",
+        "close": 7377.071,
+        "turnover_omr": 93025074.436
+      },
+      {
+        "date": "2026-10-29",
+        "close": 7346.188,
+        "turnover_omr": 39927985.717
+      },
+      {
+        "date": "2026-11-01",
+        "close": 7292.532,
+        "turnover_omr": 38440086.569
+      },
+      {
+        "date": "2026-11-02",
+        "close": 7262.069,
+        "turnover_omr": 28511586.97
+      },
+      {
+        "date": "2026-11-03",
+        "close": 7222.443,
+        "turnover_omr": 26725626.191
+      },
+      {
+        "date": "2026-11-04",
+        "close": 7261.131,
+        "turnover_omr": 25533096.309
+      },
+      {
+        "date": "2026-11-05",
+        "close": 7276.407,
+        "turnover_omr": 49722337.624
+      },
+      {
+        "date": "2026-11-08",
+        "close": 7264.228,
+        "turnover_omr": 31842436.455
+      },
+      {
+        "date": "2026-11-09",
+        "close": 7233.943,
+        "turnover_omr": 25784075.762
+      },
+      {
+        "date": "2026-11-10",
+        "close": 7279.414,
+        "turnover_omr": 39664626.551
+      },
+      {
+        "date": "2026-11-11",
+        "close": 7374.078,
+        "turnover_omr": 43802454.38
+      },
+      {
+        "date": "2026-11-12",
+        "close": 7354.897,
+        "turnover_omr": 50062863.283
+      },
+      {
+        "date": "2026-11-15",
+        "close": 7347.461,
+        "turnover_omr": 54469049.326
+      },
+      {
+        "date": "2026-11-16",
+        "close": 7368.052,
+        "turnover_omr": 43519124.907
+      },
+      {
+        "date": "2026-11-17",
+        "close": 7356.386,
+        "turnover_omr": 43677830.08
+      },
+      {
+        "date": "2026-11-18",
+        "close": 7294.336,
+        "turnover_omr": 39706831.904
+      },
+      {
+        "date": "2026-11-19",
+        "close": 7259.967,
+        "turnover_omr": 46360365.362
+      },
+      {
+        "date": "2026-11-22",
+        "close": 7203.947,
+        "turnover_omr": 34467376.491
+      },
+      {
+        "date": "2026-11-23",
+        "close": 7209.793,
+        "turnover_omr": 44490866.088
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7188.764,
+        "turnover_omr": 39252323.054
+      },
+      {
+        "date": "2026-11-29",
+        "close": 7217.793,
+        "turnover_omr": 44406314.201
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7171.92,
+        "turnover_omr": 54603911.685
+      },
+      {
+        "date": "2026-12-01",
+        "close": 7207.509,
+        "turnover_omr": 42209029.109
+      },
+      {
+        "date": "2026-12-02",
+        "close": 7286.762,
+        "turnover_omr": 54259411.469
+      },
+      {
+        "date": "2026-12-03",
+        "close": 7292.234,
+        "turnover_omr": 66224112.792
+      },
+      {
+        "date": "2026-12-06",
+        "close": 7287.78,
+        "turnover_omr": 46764911.76
+      },
+      {
+        "date": "2026-12-07",
+        "close": 7296.043,
+        "turnover_omr": 45458179.464
+      },
+      {
+        "date": "2026-12-08",
+        "close": 7282.717,
+        "turnover_omr": 48972090.45
+      },
+      {
+        "date": "2026-12-09",
+        "close": 7246.393,
+        "turnover_omr": 46887197.257
+      },
+      {
+        "date": "2026-12-10",
+        "close": 7287.093,
+        "turnover_omr": 38156444.439
+      }
+    ]
+  },
+  "periods": {
+    "week": {
+      "start_date": "2026-12-03",
+      "start_close": 7292.234,
+      "end_date": "2026-12-10",
+      "end_close": 7287.093,
+      "change_pts": -5.141,
+      "change_pct": -0.0705,
+      "high": 7296.043,
+      "low": 7246.393,
+      "high_date": "2026-12-07",
+      "low_date": "2026-12-09",
+      "from_high_pct": -0.1227,
+      "turnover_omr": 226238823.37,
+      "sessions": 5,
+      "series": [
+        {
+          "label": "Thu 3",
+          "date": "2026-12-03",
+          "close": 7292.234
+        },
+        {
+          "label": "Sun 6",
+          "date": "2026-12-06",
+          "close": 7287.78
+        },
+        {
+          "label": "Mon 7",
+          "date": "2026-12-07",
+          "close": 7296.043
+        },
+        {
+          "label": "Tue 8",
+          "date": "2026-12-08",
+          "close": 7282.717
+        },
+        {
+          "label": "Wed 9",
+          "date": "2026-12-09",
+          "close": 7246.393
+        },
+        {
+          "label": "Thu 10",
+          "date": "2026-12-10",
+          "close": 7287.093
+        }
+      ]
+    },
+    "month": {
+      "start_date": "2026-11-30",
+      "start_close": 7171.92,
+      "end_date": "2026-12-10",
+      "end_close": 7287.093,
+      "change_pts": 115.173,
+      "change_pct": 1.6059,
+      "high": 7296.043,
+      "low": 7207.509,
+      "high_date": "2026-12-07",
+      "low_date": "2026-12-01",
+      "from_high_pct": -0.1227,
+      "turnover_omr": 388931376.74,
+      "sessions": 8
+    },
+    "ytd": {
+      "start_date": "2025-12-31",
+      "start_close": 5866.801,
+      "end_date": "2026-12-10",
+      "end_close": 7287.093,
+      "change_pts": 1420.292,
+      "change_pct": 24.209,
+      "high": 8397.65,
+      "low": 5895.825,
+      "high_date": "2026-05-04",
+      "low_date": "2026-01-01",
+      "from_high_pct": -13.2246,
+      "turnover_omr": 11517209287.553,
+      "sessions": 234,
+      "series": [
+        {
+          "label": "Start",
+          "date": "2025-12-31",
+          "close": 5866.801
+        },
+        {
+          "label": "Jan",
+          "date": "2026-01-29",
+          "close": 6330.265
+        },
+        {
+          "label": "Feb",
+          "date": "2026-02-26",
+          "close": 7393.369
+        },
+        {
+          "label": "Mar",
+          "date": "2026-03-31",
+          "close": 8168.396
+        },
+        {
+          "label": "Apr",
+          "date": "2026-04-30",
+          "close": 8369.476
+        },
+        {
+          "label": "May",
+          "date": "2026-05-31",
+          "close": 7757.213
+        },
+        {
+          "label": "Jun",
+          "date": "2026-06-30",
+          "close": 7507.935
+        },
+        {
+          "label": "Jul",
+          "date": "2026-07-30",
+          "close": 7277.197
+        },
+        {
+          "label": "Aug",
+          "date": "2026-08-31",
+          "close": 7604.011
+        },
+        {
+          "label": "Sep",
+          "date": "2026-09-30",
+          "close": 7566.818
+        },
+        {
+          "label": "Oct",
+          "date": "2026-10-29",
+          "close": 7346.188
+        },
+        {
+          "label": "Nov",
+          "date": "2026-11-30",
+          "close": 7171.92
+        },
+        {
+          "label": "Dec",
+          "date": "2026-12-10",
+          "close": 7287.093
+        }
+      ]
+    }
+  }
+}
