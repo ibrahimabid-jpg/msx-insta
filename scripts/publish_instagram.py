@@ -184,16 +184,16 @@ def main():
         print("\nUse user_id as IG_USER_ID.")
         return
 
+    targets = list(pending_posts(a.max_age_hours)) if a.pending else [d for d in a.post_dirs if d.is_dir()]
+    if not targets:
+        print("Nothing to publish.")
+        return
+
     user_id = os.environ.get("IG_USER_ID", "")
     base_url = os.environ.get("IMAGE_BASE_URL", "")
     if not a.dry_run and not (token and user_id and base_url):
         sys.exit("Set IG_ACCESS_TOKEN, IG_USER_ID and IMAGE_BASE_URL (see the top of this file).")
     base_url = base_url or "https://raw.githubusercontent.com/<you>/<repo>/<commit>"
-
-    targets = list(pending_posts(a.max_age_hours)) if a.pending else [d for d in a.post_dirs if d.is_dir()]
-    if not targets:
-        print("Nothing to publish.")
-        return
     failed = 0
     for d in targets:
         try:

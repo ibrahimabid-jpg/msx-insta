@@ -10,7 +10,7 @@ on:
   workflow_dispatch:
     inputs:
       post:
-        description: "Post folder to publish, e.g. posts/2026-12-10-closing-bell (blank = every unpublished post from the last 36 h)"
+        description: "Post folder to publish, e.g. posts/2026-12-14-closing-bell (blank = every unpublished post from the last 36 h)"
         required: false
 
 concurrency:
@@ -25,8 +25,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-        with:
-          fetch-depth: 2
 
       - uses: actions/setup-python@v5
         with:
@@ -34,20 +32,16 @@ jobs:
 
       - run: pip install requests
 
-      - name: Work out which posts are new
+      # A push publishes every post folder that has slides + caption.txt, has no
+      # published.json yet, and was created in the last 36 hours (post.json
+      # "created_at"). A manual run can name one folder instead.
+      - name: Work out which posts to publish
         id: which
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            if [ -n "${{ github.event.inputs.post }}" ]; then
-              echo "dirs=${{ github.event.inputs.post }}" >> "$GITHUB_OUTPUT"
-            else
-              echo "dirs=--pending" >> "$GITHUB_OUTPUT"
-            fi
+          if [ -n "${{ github.event.inputs.post }}" ]; then
+            echo "dirs=${{ github.event.inputs.post }}" >> "$GITHUB_OUTPUT"
           else
-            BEFORE="${{ github.event.before }}"
-            if [ -z "$BEFORE" ] || [ "$BEFORE" = "0000000000000000000000000000000000000000" ]; then BEFORE="HEAD~1"; fi
-            DIRS=$(git diff --name-only --diff-filter=AM "$BEFORE" "${{ github.sha }}" -- 'posts/*/caption.txt' | xargs -r -n1 dirname | sort -u | tr '\n' ' ')
-            echo "dirs=$DIRS" >> "$GITHUB_OUTPUT"
+            echo "dirs=--pending" >> "$GITHUB_OUTPUT"
           fi
 
       - name: Publish
