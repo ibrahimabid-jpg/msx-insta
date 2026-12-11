@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Publish rendered posts to Instagram with Meta's Content Publishing API
-(Instagram API with Instagram Login, host graph.instagram.com).
+(Instagram API with Instagram Login, host graph.instagram.com; Facebook or
+business tokens starting EAA go to graph.facebook.com automatically).
 
     python scripts/publish_instagram.py posts/2026-12-10-closing-bell [more folders]
     python scripts/publish_instagram.py --pending      # every post not yet published
@@ -36,7 +37,16 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parent.parent
-API = "{base}/{v}".format(base=os.environ.get("IG_API_BASE", "https://graph.instagram.com"), v=os.environ.get("IG_API_VERSION", "v25.0"))
+VERSION = os.environ.get("IG_API_VERSION", "v25.0")
+
+
+def api_base(token: str) -> str:
+    """Instagram-login tokens (IG...) use graph.instagram.com; Facebook / business
+    system-user tokens (EAA...) use graph.facebook.com. The publishing calls are the same."""
+    if os.environ.get("IG_API_BASE"):
+        return f"{os.environ['IG_API_BASE']}/{VERSION}"
+    host = "https://graph.facebook.com" if token.startswith("EAA") else "https://graph.instagram.com"
+    return f"{host}/{VERSION}"
 MUSCAT = dt.timezone(dt.timedelta(hours=4))
 
 
@@ -46,7 +56,7 @@ class PublishError(RuntimeError):
 
 def call(method: str, path: str, token: str, **params):
     """Call the Graph API with simple retries on network and 5xx errors."""
-    url = f"{API}/{path.lstrip('/')}"
+    url = f"{api_base(token)}/{path.lstrip('/')}"
     for attempt in range(4):
         try:
             if method == "GET":
@@ -179,6 +189,12 @@ def main():
     if a.whoami:
         if not token:
             sys.exit("Set IG_ACCESS_TOKEN first.")
+        if token.startswith("EAA"):
+            me = call("GET", "me", token, fields="id,name")
+            print(json.dumps(me, indent=2))
+            print("\nThis is a Facebook/business token. Find your Instagram account ID in Meta Business Suite "
+                  "(Settings > Instagram accounts) or ask Claude, and save it as IG_USER_ID.")
+            return
         me = call("GET", "me", token, fields="user_id,username,account_type")
         print(json.dumps(me, indent=2))
         print("\nUse user_id as IG_USER_ID.")
