@@ -1,0 +1,26 @@
+{
+  "mode": "approval",
+  "brand_name": "Halwa & Holdings",
+  "brand_name_ar": "حلوى وأسهم",
+  "handle": "@halwaandholdings",
+  "colors": {
+    "paper": "#F5EFE3",
+    "paper_dark": "#EAE1CF",
+    "ink": "#1C1A17",
+    "muted": "#6B6358",
+    "rule": "#CDBFA6",
+    "brand": "#8A1F1A",
+    "brand_dark": "#5E1410",
+    "up": "#1E6B3A",
+    "down": "#B0281F",
+    "flat": "#8C8273"
+  },
+  "default_source_en": "Source: Muscat Stock Exchange",
+  "default_source_ar": "المصدر: بورصة مسقط",
+  "disclaimer_en": "Education, not investment advice.",
+  "disclaimer_ar": "محتوى تعليمي وليس نصيحة استثمارية.",
+  "follow_en": "Follow for tomorrow's open",
+  "follow_ar": "تابعنا لافتتاح الغد",
+  "thin_trade_omr": 5000,
+  "tag_en": "Oman markets, explained"
+}

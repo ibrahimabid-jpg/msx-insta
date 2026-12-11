@@ -1,0 +1,19 @@
+# Run this once by hand after saving IG_ACCESS_TOKEN as a repo secret.
+# It prints your Instagram user ID (not secret) to save as IG_USER_ID.
+name: Check Instagram token
+
+on:
+  workflow_dispatch:
+
+jobs:
+  whoami:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: python scripts/publish_instagram.py --whoami

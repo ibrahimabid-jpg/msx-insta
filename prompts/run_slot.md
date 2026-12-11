@@ -1,0 +1,90 @@
+# Agent run: make and ship one post
+
+You are the publishing agent for this page. A scheduled task started you with a SLOT name: `before-the-bell`, `closing-bell` or `kahwa-explainer`. Follow these steps in order. Work in the repo root.
+
+## 0. Set up
+
+```bash
+pip install -r requirements.txt            # add --break-system-packages if pip refuses
+python -m playwright install chromium || true   # skipped if Chrome is already installed
+```
+
+Read `house_rules.md`, `POST_FORMAT.md` and `config.json` (note `mode`: `approval` or `auto`). List `posts/` and read the captions of the last 10 posts so you do not repeat a company or topic from the last 14 days.
+
+## 1. Get the data
+
+```bash
+python scripts/msx_snapshot.py             # writes data/latest.json and prints a one-line summary
+```
+
+Today's date is the date in Asia/Muscat (UTC+4). It is a **trading day** if today is Sunday to Thursday and not on <https://www.msx.om/exchange-holidays.aspx>. Otherwise use the weekend version of the slot.
+
+For `closing-bell` on a trading day, `market.as_of_date` must equal today and `daily_statistics_published` should be true. If not, wait 10 minutes and run the snapshot again, up to 3 times. If it is still not there, stop and report (step 7).
+
+Make the post folder and copy the snapshot in:
+
+```bash
+ID=$(TZ=Asia/Muscat date +%F)-$SLOT
+mkdir -p posts/$ID && cp data/latest.json posts/$ID/snapshot.json
+```
+
+## 2. Research for the slot
+
+**before-the-bell (trading day):** the last close from the snapshot; every item in `disclosures` and `circulars` since the last close (open the PDFs of the two most material and read them); dividends and AGMs today from <https://www.msx.om/dividends.aspx> and <https://www.msx.om/events-calendar.aspx>; this morning's Brent price and one Oman economy headline from the last 24 hours (web search; named outlets only). Weekend: Friday = "Week in 5 slides" using <https://www.msx.om/market-watch-history.aspx>; Saturday = "The week ahead" (results, AGMs, dividend dates, holidays).
+
+**closing-bell (trading day):** MSX 30 close and change, breadth, turnover, top 3 gainers and losers, top 5 by value traded, sector indices. For each top mover, look for a disclosure that explains it. Weekend: "Company spotlight" on one company from `ticker` not featured in 30 days, from its latest results on <https://www.msx.om/financial-reports.aspx>.
+
+**kahwa-explainer:** if today brought a material disclosure, decode it. Otherwise pick the next idea in rotation: company spotlight, a market term (record date, ex-dividend, free float, P/E), how to invest on MSX, an Oman economy story, myth vs fact. Use MSX pages, company reports and named news outlets only.
+
+Every number not in the MSX snapshot goes into `posts/$ID/snapshot.json` under `extra`, with its source URL.
+
+## 3. Write `posts/$ID/post.json`
+
+Follow `POST_FORMAT.md` and the example in `posts/2026-12-10-closing-bell/`. Set `created_at` to now (ISO, +04:00). Use `ref` and `{path|format}` for every number. Headlines in English and Arabic. Caption: hook, 2 to 3 short lines, a question to readers, the Arabic version, the source line, 5 to 8 hashtags.
+
+## 4. Render, check, look
+
+```bash
+python scripts/render_post.py posts/$ID --strict
+python scripts/check_post.py posts/$ID --expect-date <market.as_of_date>
+```
+
+Fix every `WARNING` and `FAIL` and run both again. For every `WARN typed number`, confirm it against its source and list it in `posts/$ID/factcheck.md` (number, where it appears, source URL, value at source). Then open each `slide-*.jpg` and look at it: nothing cut off, Arabic reads correctly, numbers match the snapshot, the headline is true. Re-render after any change.
+
+## 5. Ship it
+
+Commit only the post folder.
+
+**mode = auto**
+
+```bash
+git add posts/$ID && git commit -m "Post $ID" && git push origin HEAD:main
+```
+
+The "Publish to Instagram" GitHub Action posts it within a minute or two.
+
+**mode = approval**
+
+```bash
+git checkout -b post/$ID
+git add posts/$ID && git commit -m "Post $ID" && git push -u origin post/$ID
+gh pr create --title "Post $ID" --body-file posts/$ID/caption.txt
+```
+
+The owner reviews the slides in the pull request and merges it to publish.
+
+## 6. Confirm (auto mode)
+
+Wait 3 minutes, `git pull`, and check that `posts/$ID/published.json` exists. If it does not, read the latest run of the "Publish to Instagram" workflow (`gh run list --workflow publish.yml -L 1`, then `gh run view <id> --log-failed`) and report the error.
+
+## 7. When something goes wrong
+
+Do not publish a guess. If the data is missing, a check keeps failing, or a fact cannot be verified, open an issue instead:
+
+```bash
+gh issue create --title "Needs review: $ID" --body "<what happened and what you tried>"
+```
+
+## 8. Report
+
+End with three lines: what you posted (or why not), the commit or pull-request link, anything you were unsure of.

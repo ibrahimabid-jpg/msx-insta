@@ -1,0 +1,1512 @@
+{
+  "fetched_at": "2026-12-11T22:44:53+04:00",
+  "sources": {
+    "market_watch": "https://www.msx.om/market-watch-custom.aspx",
+    "disclosures": "https://www.msx.om/rss.aspx?t=Company",
+    "circulars": "https://www.msx.om/rss.aspx?t=Circulars",
+    "daily_statistics": "https://www.msx.om/rss.aspx?t=Daily"
+  },
+  "market": {
+    "status": "Closed",
+    "as_of_date": "2026-12-10",
+    "as_of_time": "03:00 PM",
+    "msx30": 7287.093,
+    "change_pct": 0.57,
+    "change_pts": 40.7,
+    "turnover_omr": 42283644.485,
+    "volume": 149922851.0,
+    "trades": 10371.0,
+    "traded_securities": 70.0,
+    "up": 23.0,
+    "down": 20.0,
+    "unchanged": 27.0
+  },
+  "daily_statistics_published": true,
+  "indices": [
+    {
+      "name": "Financial",
+      "symbol": "BKINV",
+      "value": 13442.592,
+      "change_pct": 0.26,
+      "change_pts": 35.498,
+      "turnover_omr": 11352708.907,
+      "up": 5.0,
+      "down": 3.0,
+      "unchanged": 6.0
+    },
+    {
+      "name": "BKITR",
+      "symbol": "BKITR",
+      "value": 16526.965,
+      "change_pct": 0.26,
+      "change_pts": 43.643,
+      "turnover_omr": 11352708.907,
+      "up": 5.0,
+      "down": 3.0,
+      "unchanged": 6.0
+    },
+    {
+      "name": "Industry",
+      "symbol": "INDSI",
+      "value": 9761.532,
+      "change_pct": 0.06,
+      "change_pts": 5.7,
+      "turnover_omr": 5817382.874,
+      "up": 5.0,
+      "down": 3.0,
+      "unchanged": 4.0
+    },
+    {
+      "name": "INDTR",
+      "symbol": "INDTR",
+      "value": 12601.819,
+      "change_pct": 0.06,
+      "change_pts": 7.358,
+      "turnover_omr": 5817382.874,
+      "up": 5.0,
+      "down": 3.0,
+      "unchanged": 4.0
+    },
+    {
+      "name": "MSX30",
+      "symbol": "MSX30",
+      "value": 7287.093,
+      "change_pct": 0.57,
+      "change_pts": 40.7,
+      "turnover_omr": 38156444.439,
+      "up": 14.0,
+      "down": 3.0,
+      "unchanged": 11.0
+    },
+    {
+      "name": "MSXB",
+      "symbol": "MSXB",
+      "value": 1291.615,
+      "change_pct": 0.0,
+      "change_pts": 0.0,
+      "turnover_omr": 0.0,
+      "up": 0.0,
+      "down": 0.0,
+      "unchanged": 0.0
+    },
+    {
+      "name": "Shariah",
+      "symbol": "MSXSI",
+      "value": 608.671,
+      "change_pct": 0.57,
+      "change_pts": 3.421,
+      "turnover_omr": 17460176.268,
+      "up": 6.0,
+      "down": 1.0,
+      "unchanged": 6.0
+    },
+    {
+      "name": "MSXTR",
+      "symbol": "MSXTR",
+      "value": 11437.759,
+      "change_pct": 0.57,
+      "change_pts": 63.883,
+      "turnover_omr": 38156444.439,
+      "up": 14.0,
+      "down": 3.0,
+      "unchanged": 11.0
+    },
+    {
+      "name": "Services",
+      "symbol": "SINSI",
+      "value": 2970.575,
+      "change_pct": 0.86,
+      "change_pts": 25.458,
+      "turnover_omr": 21443804.67,
+      "up": 7.0,
+      "down": 4.0,
+      "unchanged": 3.0
+    },
+    {
+      "name": "SINTR",
+      "symbol": "SINTR",
+      "value": 4158.507,
+      "change_pct": 0.86,
+      "change_pts": 35.639,
+      "turnover_omr": 21443804.67,
+      "up": 7.0,
+      "down": 4.0,
+      "unchanged": 3.0
+    },
+    {
+      "name": "MSX30",
+      "symbol": "MSMGI",
+      "value": 1129.92,
+      "change_pct": 0.0,
+      "change_pts": 0.0,
+      "turnover_omr": 0.0,
+      "up": 0.0,
+      "down": 0.0,
+      "unchanged": 0.0
+    }
+  ],
+  "top": {
+    "gainers": [
+      {
+        "symbol": "OEIO",
+        "name_en": "Oman Emirates Ho.",
+        "name_ar": "عمان والإمارات القابضة",
+        "price_omr": 0.1,
+        "change_pct": 5.26,
+        "change_omr": 0.005,
+        "volume": 48444.0,
+        "turnover_omr": 4744.262
+      },
+      {
+        "symbol": "SUWP",
+        "name_en": "Al Suwadi Power",
+        "name_ar": "السوادي للطاقة",
+        "price_omr": 0.218,
+        "change_pct": 4.81,
+        "change_omr": 0.01,
+        "volume": 135709.0,
+        "turnover_omr": 29069.195
+      },
+      {
+        "symbol": "BATP",
+        "name_en": "Albatinah Power",
+        "name_ar": "الباطنة للطاقة",
+        "price_omr": 0.215,
+        "change_pct": 2.87,
+        "change_omr": 0.006,
+        "volume": 119074.0,
+        "turnover_omr": 25615.04
+      },
+      {
+        "symbol": "OQEP",
+        "name_en": "OQ Exploration And Production",
+        "name_ar": "أوكيو للاستكشاف و الإنتاج",
+        "price_omr": 0.417,
+        "change_pct": 2.46,
+        "change_omr": 0.01,
+        "volume": 7733729.0,
+        "turnover_omr": 3235983.567
+      },
+      {
+        "symbol": "MTMI",
+        "name_en": "Muscat Thread Mills",
+        "name_ar": "مصانع مسقط للخيوط",
+        "price_omr": 0.245,
+        "change_pct": 2.08,
+        "change_omr": 0.005,
+        "volume": 500.0,
+        "turnover_omr": 122.5
+      },
+      {
+        "symbol": "OMIF",
+        "name_en": "Omifco",
+        "name_ar": "العمانية الهندية للسماد",
+        "price_omr": 0.2,
+        "change_pct": 2.04,
+        "change_omr": 0.004,
+        "volume": 2742838.0,
+        "turnover_omr": 546882.558
+      },
+      {
+        "symbol": "AMCI",
+        "name_en": "Almaha Ceramics",
+        "name_ar": "المها للسيراميك",
+        "price_omr": 0.255,
+        "change_pct": 2.0,
+        "change_omr": 0.005,
+        "volume": 1202313.0,
+        "turnover_omr": 306589.25
+      },
+      {
+        "symbol": "OUIC",
+        "name_en": "Oman United Insurance",
+        "name_ar": "العمانية المتحدة للتأمين",
+        "price_omr": 0.305,
+        "change_pct": 1.67,
+        "change_omr": 0.005,
+        "volume": 7519.0,
+        "turnover_omr": 2260.7
+      },
+      {
+        "symbol": "BKNZ",
+        "name_en": "Bank Nizwa",
+        "name_ar": "بنك نزوى",
+        "price_omr": 0.147,
+        "change_pct": 1.38,
+        "change_omr": 0.002,
+        "volume": 15966.0,
+        "turnover_omr": 2330.894
+      },
+      {
+        "symbol": "PRFD",
+        "name_en": "The Pearl Reif",
+        "name_ar": "صندوق اللؤلؤة للاستثمار العقاري",
+        "price_omr": 0.174,
+        "change_pct": 1.16,
+        "change_omr": 0.002,
+        "volume": 8333.0,
+        "turnover_omr": 1449.242
+      }
+    ],
+    "losers": [
+      {
+        "symbol": "OETI",
+        "name_en": "Oman Education & Training Investments",
+        "name_ar": "العمانية للاستثمارات التعليمية والتدريبية",
+        "price_omr": 1.981,
+        "change_pct": -9.95,
+        "change_omr": -0.219,
+        "volume": 100.0,
+        "turnover_omr": 198.1
+      },
+      {
+        "symbol": "FINC",
+        "name_en": "Financial Corporation",
+        "name_ar": "المركز المالي",
+        "price_omr": 0.082,
+        "change_pct": -8.89,
+        "change_omr": -0.008,
+        "volume": 11425.0,
+        "turnover_omr": 946.85
+      },
+      {
+        "symbol": "AMII",
+        "name_en": "Al Madina Investment Holding",
+        "name_ar": "المدينة للاستثمار القابضة",
+        "price_omr": 0.069,
+        "change_pct": -5.48,
+        "change_omr": -0.004,
+        "volume": 566758.0,
+        "turnover_omr": 38045.012
+      },
+      {
+        "symbol": "RCCI",
+        "name_en": "Raysut Cement",
+        "name_ar": "ريسوت للاسمنت",
+        "price_omr": 0.145,
+        "change_pct": -4.67,
+        "change_omr": -0.007,
+        "volume": 27000.0,
+        "turnover_omr": 3873.0
+      },
+      {
+        "symbol": "OFCI",
+        "name_en": "Oman Fisheries",
+        "name_ar": "الأسماك العمانية",
+        "price_omr": 0.021,
+        "change_pct": -4.55,
+        "change_omr": -0.001,
+        "volume": 310253.0,
+        "turnover_omr": 6515.313
+      },
+      {
+        "symbol": "MSPW",
+        "name_en": "Musandam Power",
+        "name_ar": "مسندم للطاقة",
+        "price_omr": 0.33,
+        "change_pct": -4.35,
+        "change_omr": -0.015,
+        "volume": 11151.0,
+        "turnover_omr": 3715.085
+      },
+      {
+        "symbol": "CMII",
+        "name_en": "Construction Material Industries",
+        "name_ar": "صناعة مواد البناء",
+        "price_omr": 0.072,
+        "change_pct": -4.0,
+        "change_omr": -0.003,
+        "volume": 7000.0,
+        "turnover_omr": 514.35
+      },
+      {
+        "symbol": "OCHL",
+        "name_en": "Oman Chlorine",
+        "name_ar": "عمان كلورين",
+        "price_omr": 0.159,
+        "change_pct": -3.64,
+        "change_omr": -0.006,
+        "volume": 37931.0,
+        "turnover_omr": 5788.912
+      },
+      {
+        "symbol": "SMNP",
+        "name_en": "Smn Power Holding",
+        "name_ar": "اس ام ان باور القابضة",
+        "price_omr": 0.17,
+        "change_pct": -2.86,
+        "change_omr": -0.005,
+        "volume": 40700.0,
+        "turnover_omr": 6955.317
+      },
+      {
+        "symbol": "BDID",
+        "name_en": "Dhofar Intl Bonds",
+        "name_ar": "سندات ظفار الدولية للتنمية والاستثمار المجانية",
+        "price_omr": 0.064,
+        "change_pct": -1.54,
+        "change_omr": -0.001,
+        "volume": 18517.0,
+        "turnover_omr": 1185.418
+      }
+    ],
+    "most_active_volume": [
+      {
+        "symbol": "OQGN",
+        "name_en": "OQ Gas Networks",
+        "name_ar": "أوكيو لشبكات الغاز",
+        "price_omr": 0.206,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 36979237.0,
+        "turnover_omr": 7611226.802
+      },
+      {
+        "symbol": "BKSB",
+        "name_en": "Sohar International Bank",
+        "name_ar": "بنك صحار الدولي",
+        "price_omr": 0.176,
+        "change_pct": 1.15,
+        "change_omr": 0.002,
+        "volume": 32676844.0,
+        "turnover_omr": 5751804.752
+      },
+      {
+        "symbol": "OQBI",
+        "name_en": "OQ Base Industries (SFZ)",
+        "name_ar": "أوكيو للصناعات الأساسية- المنطقة الحرة بصلالة",
+        "price_omr": 0.224,
+        "change_pct": 0.45,
+        "change_omr": 0.001,
+        "volume": 20758332.0,
+        "turnover_omr": 4651911.17
+      },
+      {
+        "symbol": "ASCO",
+        "name_en": "Asyad Shipping",
+        "name_ar": "اسياد للنقل البحري",
+        "price_omr": 0.213,
+        "change_pct": -0.47,
+        "change_omr": -0.001,
+        "volume": 14716375.0,
+        "turnover_omr": 3149918.301
+      },
+      {
+        "symbol": "BKMB",
+        "name_en": "Bank Muscat",
+        "name_ar": "بنك مسقط",
+        "price_omr": 0.416,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 13037010.0,
+        "turnover_omr": 5424134.079
+      },
+      {
+        "symbol": "OQEP",
+        "name_en": "OQ Exploration And Production",
+        "name_ar": "أوكيو للاستكشاف و الإنتاج",
+        "price_omr": 0.417,
+        "change_pct": 2.46,
+        "change_omr": 0.01,
+        "volume": 7733729.0,
+        "turnover_omr": 3235983.567
+      },
+      {
+        "symbol": "GECS",
+        "name_en": "Galfar Engineering & Contracting",
+        "name_ar": "جلفار للهندسة والمقاولات",
+        "price_omr": 0.16,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 4500489.0,
+        "turnover_omr": 724079.592
+      },
+      {
+        "symbol": "ABRJ",
+        "name_en": "Abraj Energy Services",
+        "name_ar": "أبراج لخدمات الطاقة",
+        "price_omr": 0.435,
+        "change_pct": 1.16,
+        "change_omr": 0.005,
+        "volume": 4219146.0,
+        "turnover_omr": 1826933.158
+      },
+      {
+        "symbol": "OTEL",
+        "name_en": "Oman Telecom",
+        "name_ar": "العمانية للاتصالات",
+        "price_omr": 1.316,
+        "change_pct": 0.53,
+        "change_omr": 0.007,
+        "volume": 4125741.0,
+        "turnover_omr": 5429312.131
+      },
+      {
+        "symbol": "EDO2",
+        "name_en": "Edo Sukuk Series 2",
+        "name_ar": "صكوك لتنمية الطاقة الاصدار 2",
+        "price_omr": 1.0,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 3000000.0,
+        "turnover_omr": 3000000.0
+      }
+    ],
+    "most_active_turnover": [
+      {
+        "symbol": "OQGN",
+        "name_en": "OQ Gas Networks",
+        "name_ar": "أوكيو لشبكات الغاز",
+        "price_omr": 0.206,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 36979237.0,
+        "turnover_omr": 7611226.802
+      },
+      {
+        "symbol": "BKSB",
+        "name_en": "Sohar International Bank",
+        "name_ar": "بنك صحار الدولي",
+        "price_omr": 0.176,
+        "change_pct": 1.15,
+        "change_omr": 0.002,
+        "volume": 32676844.0,
+        "turnover_omr": 5751804.752
+      },
+      {
+        "symbol": "OTEL",
+        "name_en": "Oman Telecom",
+        "name_ar": "العمانية للاتصالات",
+        "price_omr": 1.316,
+        "change_pct": 0.53,
+        "change_omr": 0.007,
+        "volume": 4125741.0,
+        "turnover_omr": 5429312.131
+      },
+      {
+        "symbol": "BKMB",
+        "name_en": "Bank Muscat",
+        "name_ar": "بنك مسقط",
+        "price_omr": 0.416,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 13037010.0,
+        "turnover_omr": 5424134.079
+      },
+      {
+        "symbol": "OQBI",
+        "name_en": "OQ Base Industries (SFZ)",
+        "name_ar": "أوكيو للصناعات الأساسية- المنطقة الحرة بصلالة",
+        "price_omr": 0.224,
+        "change_pct": 0.45,
+        "change_omr": 0.001,
+        "volume": 20758332.0,
+        "turnover_omr": 4651911.17
+      },
+      {
+        "symbol": "OQEP",
+        "name_en": "OQ Exploration And Production",
+        "name_ar": "أوكيو للاستكشاف و الإنتاج",
+        "price_omr": 0.417,
+        "change_pct": 2.46,
+        "change_omr": 0.01,
+        "volume": 7733729.0,
+        "turnover_omr": 3235983.567
+      },
+      {
+        "symbol": "ASCO",
+        "name_en": "Asyad Shipping",
+        "name_ar": "اسياد للنقل البحري",
+        "price_omr": 0.213,
+        "change_pct": -0.47,
+        "change_omr": -0.001,
+        "volume": 14716375.0,
+        "turnover_omr": 3149918.301
+      },
+      {
+        "symbol": "EDO2",
+        "name_en": "Edo Sukuk Series 2",
+        "name_ar": "صكوك لتنمية الطاقة الاصدار 2",
+        "price_omr": 1.0,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 3000000.0,
+        "turnover_omr": 3000000.0
+      },
+      {
+        "symbol": "ABRJ",
+        "name_en": "Abraj Energy Services",
+        "name_ar": "أبراج لخدمات الطاقة",
+        "price_omr": 0.435,
+        "change_pct": 1.16,
+        "change_omr": 0.005,
+        "volume": 4219146.0,
+        "turnover_omr": 1826933.158
+      },
+      {
+        "symbol": "GECS",
+        "name_en": "Galfar Engineering & Contracting",
+        "name_ar": "جلفار للهندسة والمقاولات",
+        "price_omr": 0.16,
+        "change_pct": 0.0,
+        "change_omr": 0.0,
+        "volume": 4500489.0,
+        "turnover_omr": 724079.592
+      }
+    ]
+  },
+  "disclosures": [
+    {
+      "title": "OQ Exploration and Production SAOG Announces its Investment in the Oman Block 62 with Occidental Oman",
+      "published": "2026-12-11T10:59:05+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/OQEP-10122026-19.pdf",
+      "description": "Please refer to the attached file"
+    }
+  ],
+  "circulars": [
+    {
+      "title": "capital Increase of OMAN REIT FUND \"Close Ended Fund\" (169-2026)",
+      "published": "2026-12-10T09:37:49+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/169-2026.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing of ENERGY OMAN SUKUK SERIES TWO S.P.V (168-2026)",
+      "published": "2026-12-10T09:37:12+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/168-2026.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing the Units of United Oman Islamic Fund ( Open ended) - (167-2026)",
+      "published": "2026-12-10T09:36:47+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/167-2026.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Capital Increase of RAYSUT CEMENT Company (165-2026)",
+      "published": "2026-12-03T11:02:53+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/قرار اداري رقم (165-2026) بشأن زيادة رأسمال شركة ريسوت للاسمنت في السوق الثالثة.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Al-Kawthar Fund Units update (50-2026)",
+      "published": "2026-12-01T13:29:59+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/تعميم رقم (50-2026) بشان تحديث عدد وحدات صندوق الكوثر.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Oman Gateway Fund Units update (47-2026)",
+      "published": "2026-12-01T13:17:02+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/تعميم رقم (47-2026) بشان تحديث عدد وحدات صندوق بوابة عمان.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing of Government Development Bonds Issue No.85 (164-2026)",
+      "published": "2026-12-01T13:14:30+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/قرار اداري رقم ( 164-2026) بشان ادراج سندات التنمية الحكومية الإصدار 85 في سوق السندات والصكوك.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "United GCC Fund Units update (49-2026)",
+      "published": "2026-12-01T13:09:17+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/المتحدة.pdf",
+      "description": "Please refer to atached file"
+    },
+    {
+      "title": "De-Listing of MOHD BARWANI SUKUK 2023 (160-2026)",
+      "published": "2026-11-29T09:08:17+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/قرار رقم 160-2026.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Capital Increase of UBAR HOTELS AND RESORTS (150-2026)",
+      "published": "2026-11-23T09:34:43+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/قرار-2026 -150.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing of SUKUK AL MUDARABA TRUST CERTIFICATES OF OMINVEST in Bonds & Sukuk (144/2026)",
+      "published": "2026-11-12T09:19:37+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-144-2026.pdf",
+      "description": "Please refer to the attached file. 2.16.1.2"
+    },
+    {
+      "title": "Temporary Listing of the Rights Issue of RAYSUT CEMENT COMPANY SAOG (141/2026)",
+      "published": "2026-11-10T15:11:32+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-141-2026.pdf",
+      "description": "Please refer to the attached file. 2.16.1.2 2.16.1.2"
+    },
+    {
+      "title": "Temporary Listing of the Rights Issue of UBAR HOTELS AND RESORTS (140-2026)",
+      "published": "2026-11-03T09:46:23+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/اوبار.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing of the SOVEREIGN SUKUK- ISSUE TWELVE (139-2026)",
+      "published": "2026-11-01T09:49:02+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/قرار اداري رقم (139-2026) بشأن إدراج الصكوك السيادية - الإصدار الحادي عشر في سوق السندات والصكوك.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Alkawthar Fund Units Update (46-2026)",
+      "published": "2026-11-01T09:46:25+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/تعميم رقم (46-2026) بشان تحديث عدد وحدات صندوق الكوثر.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Gheras Endowment Investment Fund Units update (45-2026)",
+      "published": "2026-11-01T09:44:07+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/تعميم رقم (45-2026) بشان تحديث عدد وحدات صندوق غراس الوقفي الاستثماري.pdf",
+      "description": "Please refer to attached file"
+    },
+    {
+      "title": "Listing of the SOVEREIGN SUKUK- ISSUE TWELVE (139/2026)",
+      "published": "2026-10-29T20:45:53+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-139-2026.pdf",
+      "description": "Please refer to the attached file."
+    },
+    {
+      "title": "Listing of Bonds for ME Solaris Commodities Trading S.P.C (132/2026)",
+      "published": "2026-10-22T13:06:24+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-132-2026.pdf",
+      "description": "Please refer to the attached file."
+    },
+    {
+      "title": "Listing Transfer of COLLECTIVE INVESTMENT FUNDS from the parallel Market (129/2026)",
+      "published": "2026-10-15T14:49:43+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-129-2026.pdf",
+      "description": "Please refer to the attached file."
+    },
+    {
+      "title": "Capital Increase of OMAN ARAB BANK Co.SAOG (127/2026)",
+      "published": "2026-10-08T14:54:07+04:00",
+      "link": "https://www.msx.om/msmdocs/images/newsdocs/D-127-2026.pdf",
+      "description": "Please refer to the attached file."
+    }
+  ],
+  "daily_statistics": [
+    {
+      "title": "Daily Statistics 10-12-2026",
+      "published": "2026-12-10T15:31:18+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 09-12-2026",
+      "published": "2026-12-09T15:29:33+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 08-12-2026",
+      "published": "2026-12-08T16:00:08+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 07-12-2026",
+      "published": "2026-12-07T15:24:08+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 06-12-2026",
+      "published": "2026-12-06T15:27:27+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 03-12-2026",
+      "published": "2026-12-03T15:28:11+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 02-12-2026",
+      "published": "2026-12-02T15:37:15+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 01-12-2026",
+      "published": "2026-12-01T15:29:27+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 30-11-2026",
+      "published": "2026-11-30T15:26:54+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 29-11-2026",
+      "published": "2026-11-29T15:23:36+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 24-11-2026",
+      "published": "2026-11-24T15:25:10+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 23-11-2026",
+      "published": "2026-11-23T15:26:38+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 22-11-2026",
+      "published": "2026-11-22T15:49:14+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 19-11-2026",
+      "published": "2026-11-19T15:51:59+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 18-11-2026",
+      "published": "2026-11-18T15:30:15+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 17-11-2026",
+      "published": "2026-11-17T15:25:45+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 16-11-2026",
+      "published": "2026-11-16T15:31:30+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 15-11-2026",
+      "published": "2026-11-15T15:23:10+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 12-11-2026",
+      "published": "2026-11-12T15:26:42+04:00",
+      "link": null,
+      "description": null
+    },
+    {
+      "title": "Daily Statistics 11-11-2026",
+      "published": "2026-11-11T15:29:23+04:00",
+      "link": null,
+      "description": null
+    }
+  ],
+  "ticker": [
+    {
+      "symbol": "AACT",
+      "name_en": "Al Anwar Ceramic",
+      "name_ar": "الأنوار لبـلاط السـيراميك",
+      "price_omr": 0.149,
+      "change_pct": 0.68,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AAIC",
+      "name_en": "Alanwar Investment",
+      "name_ar": "الأنوار للإستثمارات",
+      "price_omr": 0.195,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "ABOB",
+      "name_en": "Ahli Bank",
+      "name_ar": "البنك الأهلي",
+      "price_omr": 0.2,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "ABRJ",
+      "name_en": "Abraj Energy Services",
+      "name_ar": "أبراج لخدمات الطاقة",
+      "price_omr": 0.435,
+      "change_pct": 1.16,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AJSS",
+      "name_en": "Aljazeera Services",
+      "name_ar": "الجزيرة للخدمات",
+      "price_omr": 0.246,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AMAN",
+      "name_en": "Aman Real Estate",
+      "name_ar": "صندوق أمان للاستثمار العقاري",
+      "price_omr": 0.055,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AMAT",
+      "name_en": "Madina Takaful",
+      "name_ar": "المدينة تكافل",
+      "price_omr": 0.103,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AMCI",
+      "name_en": "Almaha Ceramics",
+      "name_ar": "المها للسيراميك",
+      "price_omr": 0.255,
+      "change_pct": 2.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "AMII",
+      "name_en": "Al Madina Investment Holding",
+      "name_ar": "المدينة للاستثمار القابضة",
+      "price_omr": 0.069,
+      "change_pct": -5.48,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "ASCO",
+      "name_en": "Asyad Shipping",
+      "name_ar": "اسياد للنقل البحري",
+      "price_omr": 0.213,
+      "change_pct": -0.47,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "ATMI",
+      "name_en": "Jazeera Steel Products",
+      "name_ar": "الجزيرة للمنتجات الحديدية",
+      "price_omr": 0.897,
+      "change_pct": -0.22,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BACS",
+      "name_en": "Majan College",
+      "name_ar": "كلية مـجان",
+      "price_omr": 0.15,
+      "change_pct": -1.32,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BATP",
+      "name_en": "Albatinah Power",
+      "name_ar": "الباطنة للطاقة",
+      "price_omr": 0.215,
+      "change_pct": 2.87,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BDID",
+      "name_en": "Dhofar Intl Bonds",
+      "name_ar": "سندات ظفار الدولية للتنمية والاستثمار المجانية",
+      "price_omr": 0.064,
+      "change_pct": -1.54,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BKDB",
+      "name_en": "Bank Dhofar",
+      "name_ar": "بنك ظفار",
+      "price_omr": 0.224,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BKMB",
+      "name_en": "Bank Muscat",
+      "name_ar": "بنك مسقط",
+      "price_omr": 0.416,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BKNZ",
+      "name_en": "Bank Nizwa",
+      "name_ar": "بنك نزوى",
+      "price_omr": 0.147,
+      "change_pct": 1.38,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BKSB",
+      "name_en": "Sohar International Bank",
+      "name_ar": "بنك صحار الدولي",
+      "price_omr": 0.176,
+      "change_pct": 1.15,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BRDE",
+      "name_en": "Barka Desalination",
+      "name_ar": "بركاء لتحلية المياه",
+      "price_omr": 0.163,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "BWPC",
+      "name_en": "Barka Water And Power",
+      "name_ar": "بركاء للمياه والطاقة",
+      "price_omr": 0.155,
+      "change_pct": 0.65,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "CMII",
+      "name_en": "Construction Material Industries",
+      "name_ar": "صناعة مواد البناء",
+      "price_omr": 0.072,
+      "change_pct": -4.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "EDO2",
+      "name_en": "Edo Sukuk Series 2",
+      "name_ar": "صكوك لتنمية الطاقة الاصدار 2",
+      "price_omr": 1.0,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "FINC",
+      "name_en": "Financial Corporation",
+      "name_ar": "المركز المالي",
+      "price_omr": 0.082,
+      "change_pct": -8.89,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "GB68",
+      "name_en": "Gov. Bonds Iss 68",
+      "name_ar": "سندات التنمية الحكومية 68",
+      "price_omr": 100.5,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "GECS",
+      "name_en": "Galfar Engineering & Contracting",
+      "name_ar": "جلفار للهندسة والمقاولات",
+      "price_omr": 0.16,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "GFIC",
+      "name_en": "Global Financial Investment Ho.",
+      "name_ar": "الدولية للاستثمارات المالية القابضة",
+      "price_omr": 0.371,
+      "change_pct": -0.27,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "GICI",
+      "name_en": "Gulf International Chemicals",
+      "name_ar": "الخـليج الدوليـة للكيماويات",
+      "price_omr": 0.07,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "HECI",
+      "name_en": "Al Hassan Engineering (Under Liquidation)",
+      "name_ar": "(قيد التصفية) الحسن الهندسـية",
+      "price_omr": 0.005,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "JREF",
+      "name_en": "Jabal Reif",
+      "name_ar": "صندوق جبل للاستثمار العقاري",
+      "price_omr": 0.106,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "MCDE",
+      "name_en": "Muscat City Desalination",
+      "name_ar": "مدينة مسقط للتحلية",
+      "price_omr": 0.091,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "MGMC",
+      "name_en": "Muscat Gases",
+      "name_ar": "مسقـط للغازات",
+      "price_omr": 0.141,
+      "change_pct": 0.71,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "MSPW",
+      "name_en": "Musandam Power",
+      "name_ar": "مسندم للطاقة",
+      "price_omr": 0.33,
+      "change_pct": -4.35,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "MTMI",
+      "name_en": "Muscat Thread Mills",
+      "name_ar": "مصانع مسقط للخيوط",
+      "price_omr": 0.245,
+      "change_pct": 2.08,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NBOB",
+      "name_en": "National Bank Oman",
+      "name_ar": "البنك الوطني العماني",
+      "price_omr": 0.52,
+      "change_pct": 0.39,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NFCI",
+      "name_en": "National Finance",
+      "name_ar": "الوطنية للتمويل",
+      "price_omr": 0.215,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NGCI",
+      "name_en": "National Gas",
+      "name_ar": "الغاز الوطـنـية",
+      "price_omr": 0.177,
+      "change_pct": -1.12,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NS25",
+      "name_en": "Nizwa Suk Series 2",
+      "name_ar": "صكوك بنك نزوى الاصدار 2",
+      "price_omr": 0.1,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NS26",
+      "name_en": "Nizwa Suk Series 3",
+      "name_ar": "صكوك بنك نزوى الاصدار 3",
+      "price_omr": 0.1,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "NSUK",
+      "name_en": "Bank Nizwa Sukuk",
+      "name_ar": "صكوك بنك نزوى",
+      "price_omr": 0.101,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OAB",
+      "name_en": "Oman Arab Bank",
+      "name_ar": "بنك عمان العربي",
+      "price_omr": 0.277,
+      "change_pct": 1.09,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OCAI",
+      "name_en": "Oman Cables Industry",
+      "name_ar": "صناعة الكابلات العمانية",
+      "price_omr": 3.1,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OCHL",
+      "name_en": "Oman Chlorine",
+      "name_ar": "عمان كلورين",
+      "price_omr": 0.159,
+      "change_pct": -3.64,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OEIO",
+      "name_en": "Oman Emirates Ho.",
+      "name_ar": "عمان والإمارات القابضة",
+      "price_omr": 0.1,
+      "change_pct": 5.26,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OETI",
+      "name_en": "Oman Education & Training Investments",
+      "name_ar": "العمانية للاستثمارات التعليمية والتدريبية",
+      "price_omr": 1.981,
+      "change_pct": -9.95,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OFCI",
+      "name_en": "Oman Fisheries",
+      "name_ar": "الأسماك العمانية",
+      "price_omr": 0.021,
+      "change_pct": -4.55,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OFMI",
+      "name_en": "Oman Flour Mills",
+      "name_ar": "المطاحن العمانية",
+      "price_omr": 0.557,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OMIF",
+      "name_en": "Omifco",
+      "name_ar": "العمانية الهندية للسماد",
+      "price_omr": 0.2,
+      "change_pct": 2.04,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OMRF",
+      "name_en": "Oman REIT Fund",
+      "name_ar": "صندوق عمان العقاري",
+      "price_omr": 0.105,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OMVS",
+      "name_en": "Ominvest",
+      "name_ar": "العمانية العالمية للتنمية والاستثمار (أومينفست)",
+      "price_omr": 0.4,
+      "change_pct": -0.99,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OQBI",
+      "name_en": "OQ Base Industries (SFZ)",
+      "name_ar": "أوكيو للصناعات الأساسية- المنطقة الحرة بصلالة",
+      "price_omr": 0.224,
+      "change_pct": 0.45,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OQEP",
+      "name_en": "OQ Exploration And Production",
+      "name_ar": "أوكيو للاستكشاف و الإنتاج",
+      "price_omr": 0.417,
+      "change_pct": 2.46,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OQGN",
+      "name_en": "OQ Gas Networks",
+      "name_ar": "أوكيو لشبكات الغاز",
+      "price_omr": 0.206,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "ORDS",
+      "name_en": "Ooredoo",
+      "name_ar": "أُريدو",
+      "price_omr": 0.349,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OTEL",
+      "name_en": "Oman Telecom",
+      "name_ar": "العمانية للاتصالات",
+      "price_omr": 1.316,
+      "change_pct": 0.53,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "OUIC",
+      "name_en": "Oman United Insurance",
+      "name_ar": "العمانية المتحدة للتأمين",
+      "price_omr": 0.305,
+      "change_pct": 1.67,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "PHPC",
+      "name_en": "Phoenix Power",
+      "name_ar": "العنقاء للطاقة",
+      "price_omr": 0.201,
+      "change_pct": -0.5,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "PRFD",
+      "name_en": "The Pearl Reif",
+      "name_ar": "صندوق اللؤلؤة للاستثمار العقاري",
+      "price_omr": 0.174,
+      "change_pct": 1.16,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "RCCI",
+      "name_en": "Raysut Cement",
+      "name_ar": "ريسوت للاسمنت",
+      "price_omr": 0.145,
+      "change_pct": -4.67,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "RNSS",
+      "name_en": "Renaissance Services",
+      "name_ar": "النهضة للخدمات",
+      "price_omr": 0.283,
+      "change_pct": 1.07,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SBMB",
+      "name_en": "Sohar International Bank Mandatory Convertabl Bonds 2026",
+      "name_ar": "سندات بنك صحار إلزامية التحول 2026",
+      "price_omr": 0.106,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SIHC",
+      "name_en": "Al Sharqiya Investment Ho.",
+      "name_ar": "الشرقية للاستثمار القابضة",
+      "price_omr": 0.099,
+      "change_pct": -1.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SMNP",
+      "name_en": "Smn Power Holding",
+      "name_ar": "اس ام ان باور القابضة",
+      "price_omr": 0.17,
+      "change_pct": -2.86,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SPFI",
+      "name_en": "Asaffa Foods",
+      "name_ar": "الصفاء للأغذية",
+      "price_omr": 0.681,
+      "change_pct": -1.3,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SSPW",
+      "name_en": "Sembcorp Salalah",
+      "name_ar": "سيمبكورب صلالة",
+      "price_omr": 0.262,
+      "change_pct": 0.77,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "SUWP",
+      "name_en": "Al Suwadi Power",
+      "name_ar": "السوادي للطاقة",
+      "price_omr": 0.218,
+      "change_pct": 4.81,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "TAOI",
+      "name_en": "Takaful Oman",
+      "name_ar": "تكافل عمان للتأمين",
+      "price_omr": 0.065,
+      "change_pct": -1.52,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "TFCI",
+      "name_en": "Taageer Finance",
+      "name_ar": "تأجير للتمويل",
+      "price_omr": 0.104,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "UFCI",
+      "name_en": "United Finance",
+      "name_ar": "المتحدة للتمويل",
+      "price_omr": 0.09,
+      "change_pct": 0.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "UOIF",
+      "name_en": "Un.Om Islamic Fund",
+      "name_ar": "صندوق المتحدة الإسلامي",
+      "price_omr": 1.01,
+      "change_pct": 1.0,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    },
+    {
+      "symbol": "VOES",
+      "name_en": "Voltamp Energy",
+      "name_ar": "فولتامب للطاقة",
+      "price_omr": 0.183,
+      "change_pct": 0.55,
+      "change_omr": null,
+      "volume": null,
+      "turnover_omr": null
+    }
+  ]
+}

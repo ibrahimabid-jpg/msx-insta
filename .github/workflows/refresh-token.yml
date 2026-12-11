@@ -1,0 +1,27 @@
+# Instagram long-lived tokens last 60 days. This renews IG_ACCESS_TOKEN on the
+# 1st and 15th of each month and saves the new one as the repo secret.
+# Needs one extra secret, GH_PAT: a fine-grained GitHub token for this repo
+# with "Secrets: Read and write" permission.
+name: Refresh Instagram token
+
+on:
+  schedule:
+    - cron: "17 2 1,15 * *"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Renew token and store it
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          GH_TOKEN: ${{ secrets.GH_PAT }}
+        run: |
+          set -euo pipefail
+          RESP=$(curl -sS --fail-with-body "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${IG_ACCESS_TOKEN}")
+          NEW=$(echo "$RESP" | python3 -c "import sys, json; print(json.load(sys.stdin)['access_token'])")
+          echo "::add-mask::$NEW"
+          DAYS=$(echo "$RESP" | python3 -c "import sys, json; print(round(json.load(sys.stdin)['expires_in'] / 86400))")
+          gh secret set IG_ACCESS_TOKEN --body "$NEW" --repo "${{ github.repository }}"
+          echo "Token renewed; valid for about $DAYS days."

@@ -1,0 +1,199 @@
+{
+  "id": "2026-12-10-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-10T15:47:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "10 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 gained {market.change_pct|pct_abs} on Thursday.",
+          "ar": "مؤشر MSX 30 يرتفع {market.change_pct|pct_abs} يوم الخميس"
+        },
+        {
+          "type": "subhead",
+          "en": "{market.up|int} stocks rose, {market.down|int} fell and {market.unchanged|int} were flat.",
+          "ar": "ارتفع {market.up|int} سهماً، وانخفض {market.down|int}، واستقر {market.unchanged|int}."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points on the day"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Day change",
+              "label_ar": "التغير اليومي"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "market.trades",
+              "fmt": "int",
+              "label_en": "Trades",
+              "label_ar": "عدد الصفقات"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "In one line",
+          "body_en": "Services led the sectors, up {indices.SINSI.change_pct|pct_abs}, and OQ Gas Networks drew the most money.",
+          "body_ar": "تصدّر قطاع الخدمات بارتفاع {indices.SINSI.change_pct|pct_abs}، واستقطبت أوكيو لشبكات الغاز أعلى قيمة تداول."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Who moved the most",
+          "ar": "الأكثر ارتفاعاً والأكثر انخفاضاً"
+        },
+        {
+          "type": "bars",
+          "title_en": "Biggest gainers",
+          "title_ar": "الأكثر ارتفاعاً",
+          "from": "top.gainers",
+          "n": 3,
+          "field": "change_pct",
+          "fmt": "pct",
+          "toned": true
+        },
+        {
+          "type": "bars",
+          "title_en": "Biggest fallers",
+          "title_ar": "الأكثر انخفاضاً",
+          "from": "top.losers",
+          "n": 3,
+          "field": "change_pct",
+          "fmt": "pct",
+          "toned": true,
+          "diverging": false
+        },
+        {
+          "type": "callout",
+          "title_en": "Check the turnover, not just the %",
+          "body_en": "{top.losers[0].name_en} fell {top.losers[0].change_pct|pct_abs} on only {top.losers[0].turnover_omr|omr_round} of trades."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Where the money went",
+          "ar": "أين تركزت السيولة"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "{top.most_active_turnover[0].name_en} led trading with {top.most_active_turnover[0].turnover_omr|omr_m}; its price closed at {top.most_active_turnover[0].price_omr|omr_unit}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Every sector closed higher",
+          "ar": "جميع القطاعات أغلقت على ارتفاع"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "On the radar",
+          "body_en": "{disclosures[0].title}.",
+          "body_ar": "أعلنت أوكيو للاستكشاف والإنتاج عن استثمارها في المربع 62 مع أوكسيدنتال عُمان."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "MSX 30 closed at {market.msx30|index} on Thursday, up {market.change_pct|pct_abs}.\n\n{market.up|int} stocks rose and {market.down|int} fell. {top.most_active_turnover[0].name_en} was the most traded stock, with {top.most_active_turnover[0].turnover_omr|omr_m} changing hands. Every sector index finished higher, led by Services.\n\nWhich sector should we break down next?\n\nأغلق مؤشر MSX 30 عند {market.msx30|index} يوم الخميس، مرتفعاً {market.change_pct|pct_abs}. ارتفع {market.up|int} سهماً وانخفض {market.down|int}.\n\nSource: Muscat Stock Exchange, 10 Dec 2026. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings closing-bell card: MSX 30 closed at {market.msx30|index}, up {market.change_pct|pct_abs}, with top gainers, fallers, most traded stocks and sector moves."
+}

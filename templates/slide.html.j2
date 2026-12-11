@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Serif';src:url('{{ fonts }}/source-serif-4-latin-400-normal.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'Serif';src:url('{{ fonts }}/source-serif-4-latin-600-normal.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'Serif';src:url('{{ fonts }}/source-serif-4-latin-700-normal.woff2') format('woff2');font-weight:700}
+@font-face{font-family:'Sans';src:url('{{ fonts }}/inter-latin-400-normal.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'Sans';src:url('{{ fonts }}/inter-latin-500-normal.woff2') format('woff2');font-weight:500}
+@font-face{font-family:'Sans';src:url('{{ fonts }}/inter-latin-600-normal.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'Sans';src:url('{{ fonts }}/inter-latin-700-normal.woff2') format('woff2');font-weight:700}
+@font-face{font-family:'Naskh';src:url('{{ fonts }}/noto-naskh-arabic-arabic-400-normal.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'Naskh';src:url('{{ fonts }}/noto-naskh-arabic-arabic-600-normal.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'Naskh';src:url('{{ fonts }}/noto-naskh-arabic-arabic-700-normal.woff2') format('woff2');font-weight:700}
+@font-face{font-family:'ArSans';src:url('{{ fonts }}/noto-sans-arabic-arabic-400-normal.woff2') format('woff2');font-weight:400}
+@font-face{font-family:'ArSans';src:url('{{ fonts }}/noto-sans-arabic-arabic-500-normal.woff2') format('woff2');font-weight:500}
+@font-face{font-family:'ArSans';src:url('{{ fonts }}/noto-sans-arabic-arabic-600-normal.woff2') format('woff2');font-weight:600}
+@font-face{font-family:'ArSans';src:url('{{ fonts }}/noto-sans-arabic-arabic-700-normal.woff2') format('woff2');font-weight:700}
+:root{
+  --paper:{{ c.paper }};--paper-dark:{{ c.paper_dark }};--ink:{{ c.ink }};--muted:{{ c.muted }};--rule:{{ c.rule }};
+  --brand:{{ c.brand }};--brand-dark:{{ c.brand_dark }};--up:{{ c.up }};--down:{{ c.down }};--flat:{{ c.flat }};
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px}
+body{background:var(--paper);color:var(--ink);font-family:'Sans','ArSans',sans-serif;-webkit-font-smoothing:antialiased}
+.page{position:relative;width:1080px;height:1350px;padding:52px 64px 0;display:flex;flex-direction:column}
+.ar{font-family:'ArSans','Sans',sans-serif;direction:rtl;unicode-bidi:plaintext}
+.mast{display:flex;align-items:center;justify-content:space-between;padding-bottom:16px;border-bottom:3px solid var(--brand)}
+.brand{display:flex;align-items:center;gap:14px}
+.brand .name{font-family:'Serif';font-weight:700;font-size:36px;letter-spacing:-.005em}
+.brand .name-ar{font-family:'Naskh';font-weight:600;font-size:28px;color:var(--muted)}
+.brand svg{width:44px;height:44px}
+.mast .tag{font-size:18px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--brand)}
+.kick{display:flex;justify-content:space-between;align-items:baseline;margin-top:20px;font-size:20px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.kick .k{color:var(--brand)} .kick .d{color:var(--muted)}
+.body{flex:1;display:flex;flex-direction:column;gap:26px;margin:28px 0 118px;overflow:hidden}
+.body.center{justify-content:center}
+h1{font-family:'Serif';font-weight:700;font-size:70px;line-height:1.05;letter-spacing:-.012em}
+h1.sm{font-size:56px}
+.h-ar{font-family:'Naskh';font-weight:700;font-size:44px;line-height:1.45;text-align:right;margin-top:-8px}
+.sub{font-size:28px;line-height:1.38;color:var(--muted)}
+.sub-ar{font-size:25px;line-height:1.6;color:var(--muted);text-align:right;margin-top:-14px}
+.big{display:flex;align-items:center;gap:36px;background:var(--brand-dark);color:#fff;padding:34px 40px;border-radius:4px}
+.big .v{font-family:'Serif';font-weight:700;font-size:108px;line-height:.95;white-space:nowrap}
+.big > div:last-child{flex:1}
+.big .sep{width:2px;align-self:stretch;background:rgba(255,255,255,.35)}
+.big .l{font-size:31px;font-weight:600;line-height:1.25}
+.big .l-ar{font-size:25px;opacity:.85;margin-top:6px}
+.big .n{font-size:22px;opacity:.78;margin-top:10px;line-height:1.35}
+.stats{display:grid;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.stat{padding:22px 26px 24px;border-left:1px solid var(--rule)}
+.stat:first-child{border-left:0;padding-left:0}
+.stat .v{font-family:'Serif';font-weight:700;font-size:58px;line-height:1.05;white-space:nowrap}
+.stat .l{font-size:21px;color:var(--ink);margin-top:8px;font-weight:500;line-height:1.3}
+.stat .l-ar{font-size:19px;color:var(--muted);margin-top:4px;text-align:left}
+.up{color:var(--up)} .down{color:var(--down)} .flat{color:var(--flat)}
+.sec{display:flex;justify-content:space-between;align-items:baseline;gap:20px;border-bottom:2px solid var(--ink);padding-bottom:10px}
+.sec .t{font-family:'Serif';font-weight:700;font-size:32px}
+.sec .t-ar{font-family:'Naskh';font-weight:600;font-size:26px;color:var(--muted)}
+table{width:100%;border-collapse:collapse;font-size:24px;margin-top:-16px}
+th{font-size:16px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);font-weight:600;text-align:left;padding:14px 10px 10px;border-bottom:1px solid var(--rule)}
+td{padding:13px 10px;border-bottom:1px solid var(--rule);vertical-align:middle}
+th:first-child,td:first-child{padding-left:0} th:last-child,td:last-child{padding-right:0}
+td .main{font-weight:600}
+td .ar{display:block;font-size:18px;color:var(--muted);text-align:left;margin-top:2px}
+.r{text-align:right;font-variant-numeric:tabular-nums}
+.b{font-weight:700}
+.bars{display:flex;flex-direction:column;margin-top:-16px}
+.bar{display:grid;grid-template-columns:360px 1fr 128px;align-items:center;gap:18px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.bar .lab .main{font-size:22px;font-weight:600;line-height:1.2}
+.bar .lab .ar{display:block;font-size:16px;color:var(--muted);text-align:left;margin-top:2px}
+.track{position:relative;height:26px}
+.track .mid{position:absolute;left:50%;top:-8px;bottom:-8px;width:1px;background:var(--muted)}
+.track .fill{position:absolute;top:0;height:26px}
+.track .fill.up{background:var(--up)} .track .fill.down{background:var(--down)} .track .fill.flat{background:var(--flat)}
+.track .fill.brand{background:var(--brand-dark)}
+.bar .val{font-size:25px;font-weight:700;text-align:right;font-variant-numeric:tabular-nums}
+.text p{font-size:29px;line-height:1.45}
+.text .p-ar{font-family:'Naskh';font-size:29px;line-height:1.75;text-align:right;margin-top:12px;color:#2b2824}
+.list{display:flex;flex-direction:column;gap:26px}
+.item{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:start}
+.item .no{font-family:'Serif';font-weight:700;font-size:58px;line-height:.9;color:var(--brand)}
+.item .t{font-family:'Serif';font-weight:700;font-size:36px;line-height:1.15}
+.item .t-ar{font-family:'Naskh';font-weight:600;font-size:26px;color:var(--muted);text-align:right;margin-top:2px}
+.item .bd{font-size:24px;line-height:1.4;margin-top:6px}
+.note{font-size:18px;color:var(--muted);line-height:1.4;margin-top:-12px}
+.callout{border-left:6px solid var(--brand);background:var(--paper-dark);padding:22px 26px}
+.callout .t{font-family:'Serif';font-weight:700;font-size:30px}
+.callout .bd{font-size:24px;line-height:1.4;margin-top:6px}
+.callout .bd-ar{font-size:22px;line-height:1.6;margin-top:8px;color:var(--muted);text-align:right}
+footer{position:absolute;left:64px;right:64px;bottom:38px;border-top:1px solid var(--rule);padding-top:16px;display:flex;justify-content:space-between;align-items:center;font-size:18px;color:var(--muted);gap:20px}
+footer .h{font-weight:700;color:var(--ink)}
+footer .sw{color:var(--brand);font-weight:700;margin-left:18px}
+footer .pg{margin-left:14px}
+.closing{align-items:center;text-align:center;justify-content:center;gap:30px}
+.closing svg{width:150px;height:150px}
+.closing .f{font-family:'Serif';font-weight:700;font-size:66px;line-height:1.08}
+.closing .f-ar{font-family:'Naskh';font-weight:700;font-size:46px}
+.closing .hd{font-size:34px;font-weight:700;color:var(--brand)}
+.closing .disc{margin-top:26px;border:2px solid var(--brand);padding:22px 34px;font-size:25px;font-weight:600;line-height:1.5}
+.closing .disc .ar{display:block;font-size:24px;direction:rtl}
+</style>
+</head>
+<body>
+{% macro cup(color) -%}
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <path d="M26 5c-3 3 3 5 0 9M34 3c-3 3 3 6 0 11M42 5c-3 3 3 5 0 9" fill="none" stroke="{{ color }}" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M13 32c1-9 9-14 19-14s18 5 19 14z" fill="{{ color }}" fill-opacity="0.55"/>
+  <ellipse cx="32" cy="23.5" rx="4.2" ry="2.3" fill="{{ c.paper }}"/>
+  <path d="M7 32h50c-1 13-11 22-25 22S8 45 7 32z" fill="{{ color }}"/>
+  <path d="M22 59h20" stroke="{{ color }}" stroke-width="3" stroke-linecap="round"/>
+</svg>
+{%- endmacro %}
+<div class="page">
+  <div class="mast">
+    <div class="brand">{{ cup(c.brand) }}<span class="name">{{ cfg.brand_name }}</span><span class="name-ar ar">{{ cfg.brand_name_ar }}</span></div>
+    <div class="tag">{{ post.tag or cfg.tag_en }}</div>
+  </div>
+  {% if not slide.closing %}
+  <div class="kick"><span class="k">{{ slide.kicker or post.kicker }}</span><span class="d">{{ post.date_label }}</span></div>
+  <div class="body{% if slide.center %} center{% endif %}">
+  {% for b in slide.blocks %}
+    {% if b.type == "headline" %}
+      <h1 class="{{ 'sm' if b.size == 'sm' else '' }}">{{ b.en }}</h1>
+      {% if b.ar %}<div class="h-ar ar">{{ b.ar|arnum }}</div>{% endif %}
+    {% elif b.type == "subhead" %}
+      <div class="sub">{{ b.en }}</div>
+      {% if b.ar %}<div class="sub-ar ar">{{ b.ar|arnum }}</div>{% endif %}
+    {% elif b.type == "bignum" %}
+      <div class="big">
+        <div class="v">{{ b.display }}</div><div class="sep"></div>
+        <div><div class="l">{{ b.label_en }}</div>{% if b.label_ar %}<div class="l-ar ar">{{ b.label_ar|arnum }}</div>{% endif %}{% if b.note_en %}<div class="n">{{ b.note_en }}</div>{% endif %}</div>
+      </div>
+    {% elif b.type == "stats" %}
+      <div class="stats" style="grid-template-columns:repeat({{ b['items']|length }},1fr)">
+      {% for s in b['items'] %}
+        <div class="stat"><div class="v {{ s.tone }}">{{ s.display }}</div><div class="l">{{ s.label_en }}</div>{% if s.label_ar %}<div class="l-ar ar">{{ s.label_ar|arnum }}</div>{% endif %}</div>
+      {% endfor %}
+      </div>
+    {% elif b.type == "table" %}
+      <div class="sec"><span class="t">{{ b.title_en }}</span>{% if b.title_ar %}<span class="t-ar ar">{{ b.title_ar|arnum }}</span>{% endif %}</div>
+      <table>
+        <thead><tr>{% for col in b.columns %}<th class="{{ 'r' if col.align == 'right' else '' }}">{{ col.label }}</th>{% endfor %}</tr></thead>
+        <tbody>
+        {% for row in b.rows %}<tr>{% for cell in row %}
+          <td class="{{ 'r' if b.columns[loop.index0].align == 'right' else '' }} {{ cell.tone or '' }} {{ 'b' if cell.bold else '' }}"><span class="main">{{ cell.display }}</span>{% if cell.ar %}<span class="ar">{{ cell.ar|arnum }}</span>{% endif %}</td>
+        {% endfor %}</tr>{% endfor %}
+        </tbody>
+      </table>
+      {% if b.note %}<div class="note">{{ b.note }}</div>{% endif %}
+    {% elif b.type == "bars" %}
+      <div class="sec"><span class="t">{{ b.title_en }}</span>{% if b.title_ar %}<span class="t-ar ar">{{ b.title_ar|arnum }}</span>{% endif %}</div>
+      <div class="bars">
+      {% for it in b['items'] %}
+        <div class="bar">
+          <div class="lab"><span class="main">{{ it.label_en }}</span>{% if it.label_ar %}<span class="ar">{{ it.label_ar|arnum }}</span>{% endif %}</div>
+          <div class="track">{% if b.diverging %}<div class="mid"></div>{% endif %}<div class="fill {{ it.tone if b.diverging or b.toned else 'brand' }}" style="left:{{ it.left }}%;width:{{ it.width }}%"></div></div>
+          <div class="val {{ it.tone if (b.diverging or b.toned) else '' }}">{{ it.display }}</div>
+        </div>
+      {% endfor %}
+      </div>
+      {% if b.note %}<div class="note">{{ b.note }}</div>{% endif %}
+    {% elif b.type == "text" %}
+      <div class="text">{% if b.en %}<p>{{ b.en }}</p>{% endif %}{% if b.ar %}<p class="p-ar ar">{{ b.ar|arnum }}</p>{% endif %}</div>
+    {% elif b.type == "list" %}
+      <div class="list">
+      {% for it in b['items'] %}
+        <div class="item"><div class="no">{{ loop.index }}</div><div><div class="t">{{ it.title_en }}</div>{% if it.title_ar %}<div class="t-ar ar">{{ it.title_ar|arnum }}</div>{% endif %}{% if it.body_en %}<div class="bd">{{ it.body_en }}</div>{% endif %}</div></div>
+      {% endfor %}
+      </div>
+    {% elif b.type == "callout" %}
+      <div class="callout"><div class="t">{{ b.title_en }}</div>{% if b.body_en %}<div class="bd">{{ b.body_en }}</div>{% endif %}{% if b.body_ar %}<div class="bd-ar ar">{{ b.body_ar|arnum }}</div>{% endif %}</div>
+    {% elif b.type == "note" %}
+      <div class="note">{{ b.en }}</div>
+    {% endif %}
+  {% endfor %}
+  </div>
+  {% else %}
+  <div class="body closing">
+    {{ cup(c.brand) }}
+    <div class="f">{{ slide.follow_en or cfg.follow_en }}</div>
+    <div class="f-ar ar">{{ slide.follow_ar or cfg.follow_ar }}</div>
+    <div class="hd">{{ cfg.handle }}</div>
+    <div class="disc">{{ cfg.disclaimer_en }}<span class="ar">{{ cfg.disclaimer_ar }}</span></div>
+  </div>
+  {% endif %}
+  <footer>
+    <span>{{ post.source_en }}</span>
+    <span><span class="h">{{ cfg.handle }}</span>{% if index < total %}<span class="sw">Swipe &rarr;</span>{% endif %}{% if total > 1 %}<span class="pg">{{ index }}/{{ total }}</span>{% endif %}</span>
+  </footer>
+</div>
+</body>
+</html>
