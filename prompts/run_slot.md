@@ -68,21 +68,26 @@ The "Publish to Instagram" GitHub Action posts it within a minute or two.
 ```bash
 git checkout -b post/$ID
 git add posts/$ID && git commit -m "Post $ID" && git push -u origin post/$ID
-gh pr create --title "Post $ID" --body-file posts/$ID/caption.txt
+SHA=$(git rev-parse HEAD); REPO=ibrahimabid-jpg/msx-insta
+{ echo "Merge to publish to Instagram (live about two minutes later). Close to skip."; echo;
+  for f in posts/$ID/slide-*.jpg; do echo "<img src=\"https://raw.githubusercontent.com/$REPO/$SHA/$f\" width=\"360\">"; done;
+  echo; echo '```'; cat posts/$ID/caption.txt; echo '```'; } > /tmp/pr_body.md
+gh api repos/$REPO/pulls -f title="Post: $ID" -f head="post/$ID" -f base=main -F body=@/tmp/pr_body.md --jq .html_url
+git checkout main
 ```
 
-The owner reviews the slides in the pull request and merges it to publish.
+Use `gh api` (the REST API) for pull requests and issues: `gh pr create` and `gh issue create` need GitHub's GraphQL API, which these sessions cannot reach. The owner reviews the slides in the pull request and merges it to publish. Merge within 36 hours, or the publish step skips the post as stale.
 
 ## 6. Confirm (auto mode)
 
-Wait 3 minutes, `git pull`, and check that `posts/$ID/published.json` exists. If it does not, read the latest run of the "Publish to Instagram" workflow (`gh run list --workflow publish.yml -L 1`, then `gh run view <id> --log-failed`) and report the error.
+Wait 3 minutes, `git pull`, and check that `posts/$ID/published.json` exists. If it does not, read the latest run of the "Publish to Instagram" workflow with the REST API (`gh api "repos/ibrahimabid-jpg/msx-insta/actions/workflows/publish.yml/runs?per_page=1"`, then that run's jobs and job logs) and report the error. Never print the Instagram token.
 
 ## 7. When something goes wrong
 
 Do not publish a guess. If the data is missing, a check keeps failing, or a fact cannot be verified, open an issue instead:
 
 ```bash
-gh issue create --title "Needs review: $ID" --body "<what happened and what you tried>"
+gh api repos/ibrahimabid-jpg/msx-insta/issues -f title="Needs review: $ID" -f body="<what happened and what you tried>" --jq .html_url
 ```
 
 ## 8. Report
