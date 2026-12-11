@@ -1,5 +1,6 @@
-# Instagram long-lived tokens last 60 days. This renews IG_ACCESS_TOKEN on the
-# 1st and 15th of each month and saves the new one as the repo secret.
+# Instagram-login tokens (starting IG) last 60 days. This renews IG_ACCESS_TOKEN
+# on the 1st and 15th of each month and saves the new one as the repo secret.
+# System-user tokens (starting EAA) never expire, so it does nothing for them.
 # Needs one extra secret, GH_PAT: a fine-grained GitHub token for this repo
 # with "Secrets: Read and write" permission.
 name: Refresh Instagram token
@@ -19,6 +20,9 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           set -euo pipefail
+          case "$IG_ACCESS_TOKEN" in
+            EAA*) echo "System-user token: it never expires, nothing to renew."; exit 0 ;;
+          esac
           RESP=$(curl -sS --fail-with-body "https://graph.instagram.com/refresh_access_token?grant_type=ig_refresh_token&access_token=${IG_ACCESS_TOKEN}")
           NEW=$(echo "$RESP" | python3 -c "import sys, json; print(json.load(sys.stdin)['access_token'])")
           echo "::add-mask::$NEW"

@@ -48,7 +48,7 @@ In the repo: **Settings → Secrets and variables → Actions → New repository
 | --- | --- |
 | `IG_ACCESS_TOKEN` | the token from step 3 |
 | `IG_USER_ID` | from step 5 |
-| `GH_PAT` | optional, for automatic token renewal: a [fine-grained token](https://github.com/settings/personal-access-tokens) for this repo with **Secrets: Read and write** |
+| `GH_PAT` | only for a 60-day token starting `IG`: a [fine-grained token](https://github.com/settings/personal-access-tokens) for this repo with **Secrets: Read and write**, so it renews itself. Not needed for a system-user token starting `EAA`, which never expires |
 
 ### 5. Get your Instagram user ID
 Repo → **Actions → Check Instagram token → Run workflow**. Open the run; it prints `user_id`. Save it as the `IG_USER_ID` secret.

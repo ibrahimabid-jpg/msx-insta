@@ -1,5 +1,5 @@
-# Run this once by hand after saving IG_ACCESS_TOKEN as a repo secret.
-# It prints your Instagram user ID (not secret) to save as IG_USER_ID.
+# Run this by hand after saving the secrets. It checks the token can reach your
+# Instagram account and prints the account's ID and username.
 name: Check Instagram token
 
 on:
@@ -16,4 +16,5 @@ jobs:
       - run: pip install requests
       - env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
         run: python scripts/publish_instagram.py --whoami

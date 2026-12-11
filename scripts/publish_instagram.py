@@ -190,10 +190,12 @@ def main():
         if not token:
             sys.exit("Set IG_ACCESS_TOKEN first.")
         if token.startswith("EAA"):
-            me = call("GET", "me", token, fields="id,name")
-            print(json.dumps(me, indent=2))
-            print("\nThis is a Facebook/business token. Find your Instagram account ID in Meta Business Suite "
-                  "(Settings > Instagram accounts) or ask Claude, and save it as IG_USER_ID.")
+            uid = os.environ.get("IG_USER_ID", "")
+            if not uid:
+                sys.exit("System-user token: save your Instagram account ID as IG_USER_ID, then run this again.")
+            acct = call("GET", uid, token, fields="id,username,name,media_count")
+            print(json.dumps(acct, indent=2))
+            print("\nToken works: it can reach @%s." % acct.get("username"))
             return
         me = call("GET", "me", token, fields="user_id,username,account_type")
         print(json.dumps(me, indent=2))
