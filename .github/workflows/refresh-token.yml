@@ -20,6 +20,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GH_PAT }}
         run: |
           set -euo pipefail
+          IG_ACCESS_TOKEN="$(echo "$IG_ACCESS_TOKEN" | tr -d '[:space:]"')"
           case "$IG_ACCESS_TOKEN" in
             EAA*) echo "System-user token: it never expires, nothing to renew."; exit 0 ;;
           esac

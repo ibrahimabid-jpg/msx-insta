@@ -185,7 +185,9 @@ def main():
     ap.add_argument("--max-age-hours", type=float, default=36, help="with --pending, skip posts rendered longer ago")
     a = ap.parse_args()
 
-    token = os.environ.get("IG_ACCESS_TOKEN", "")
+    # Tolerate stray spaces, line breaks or quotes copied in with the secrets.
+    token = os.environ.get("IG_ACCESS_TOKEN", "").strip().strip("\"'").strip()
+    os.environ["IG_USER_ID"] = os.environ.get("IG_USER_ID", "").strip().strip("\"'").strip()
     if a.whoami:
         if not token:
             sys.exit("Set IG_ACCESS_TOKEN first.")
