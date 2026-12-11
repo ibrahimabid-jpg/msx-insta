@@ -1,0 +1,164 @@
+{
+  "id": "2026-12-12-week-in-review",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-12T00:20:00+04:00",
+  "kicker": "MSX / Week in review",
+  "date_label": "6–10 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, week of 6–10 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "A flat week in a strong year.",
+          "ar": "أسبوع مستقر في عام قوي"
+        },
+        {
+          "type": "subhead",
+          "en": "MSX 30 ended the week at {periods.week.end_close|index}, down {periods.week.change_pct|pct_abs}, and is up {periods.ytd.change_pct|pct_abs} in 2026.",
+          "ar": "أنهى مؤشر MSX 30 الأسبوع عند {periods.week.end_close|index}، وارتفع {periods.ytd.change_pct|pct_abs} منذ بداية 2026."
+        },
+        {
+          "type": "bignum",
+          "ref": "periods.ytd.change_pct",
+          "fmt": "pct",
+          "label_en": "MSX 30 in 2026",
+          "label_ar": "أداء المؤشر في 2026",
+          "note_en": "From {periods.ytd.start_close|index} at the end of 2025"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "periods.week.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Change this week",
+              "label_ar": "التغير الأسبوعي"
+            },
+            {
+              "ref": "periods.week.end_close",
+              "fmt": "index",
+              "label_en": "Thursday close",
+              "label_ar": "إغلاق الخميس"
+            },
+            {
+              "ref": "periods.week.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Traded in MSX 30 stocks",
+              "label_ar": "تداولات أسهم المؤشر"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "The week in one line",
+          "body_en": "{periods.week.sessions|int} sessions: a high of {periods.week.high|index} on Monday and a low of {periods.week.low|index} on Wednesday.",
+          "body_ar": "{periods.week.sessions|int} جلسات: أعلى إغلاق يوم الاثنين وأدنى إغلاق يوم الأربعاء."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "A dip, then a rebound",
+          "ar": "تراجع ثم ارتداد"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 close, day by day",
+          "title_ar": "إغلاق المؤشر يوماً بيوم",
+          "from": "periods.week.series",
+          "fmt": "index",
+          "show": "all",
+          "height": 400
+        },
+        {
+          "type": "callout",
+          "title_en": "What happened",
+          "body_en": "The index slipped to {periods.week.low|index} on Wednesday, then gained {market.change_pct|pct} on Thursday to end the week almost where it began.",
+          "body_ar": "تراجع المؤشر يوم الأربعاء ثم ارتفع {market.change_pct|pct_abs} يوم الخميس ليُنهي الأسبوع قرب مستوى بدايته."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "2026 so far: up, but off the peak",
+          "ar": "2026 حتى الآن: ارتفاع لكن دون القمة"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 month-end close",
+          "title_ar": "إغلاق المؤشر نهاية كل شهر",
+          "from": "periods.ytd.series",
+          "fmt": "index",
+          "show": "extremes",
+          "height": 420,
+          "start_label": "End of 2025",
+          "label_first": false
+        },
+        {
+          "type": "callout",
+          "title_en": "Still below the May high",
+          "body_en": "MSX 30 peaked at {periods.ytd.high|index} on 4 May. It is now {periods.ytd.from_high_pct|pct_abs} below that level.",
+          "body_ar": "بلغ المؤشر ذروته في 4 مايو، وهو الآن أدنى منها بنسبة {periods.ytd.from_high_pct|pct_abs}."
+        },
+        {
+          "type": "note",
+          "en": "December point is the 10 Dec close."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "On the radar",
+          "ar": "تحت المجهر"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Energy Oman sukuk listing",
+              "title_ar": "إدراج صكوك طاقة عُمان",
+              "body_en": "MSX circular 168-2026 announced the listing of Energy Oman Sukuk Series Two."
+            },
+            {
+              "title_en": "Oman REIT Fund capital increase",
+              "title_ar": "زيادة رأس مال صندوق عُمان ريت",
+              "body_en": "MSX circular 169-2026 covers a capital increase for the closed-end Oman REIT Fund."
+            },
+            {
+              "title_en": "OQ Exploration & Production",
+              "title_ar": "أوكيو للاستكشاف والإنتاج",
+              "body_en": "OQEP disclosed an investment in Oman Block 62 with Occidental Oman."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: what is a sukuk?",
+          "body_en": "A sukuk is a Sharia-compliant certificate. Holders share in the return of underlying assets and receive regular payments, much like a bond.",
+          "body_ar": "الصكوك شهادات متوافقة مع الشريعة يحصل حاملوها على عوائد دورية من أصول محددة، على غرار السندات."
+        },
+        {
+          "type": "note",
+          "en": "From MSX circulars and company disclosures, 10 to 11 Dec 2026. We'll decode these in the coming days."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "MSX 30 ended the week almost exactly where it started: {periods.week.end_close|index}, {periods.week.change_pct|pct} on the week.\n\nA Wednesday dip to {periods.week.low|index} was erased on Thursday. Zoom out and 2026 looks very different: the index is up {periods.ytd.change_pct|pct_abs} this year, though still {periods.ytd.from_high_pct|pct_abs} below its May peak.\n\nWhat should we explain next: the May peak, or the new sukuk listing?\n\nأنهى مؤشر MSX 30 الأسبوع عند {periods.week.end_close|index}، وارتفع {periods.ytd.change_pct|pct_abs} منذ بداية 2026، لكنه لا يزال أدنى من ذروة مايو بنسبة {periods.ytd.from_high_pct|pct_abs}.\n\nSource: Muscat Stock Exchange, week of 6–10 Dec 2026. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings weekly recap: MSX 30 ended the week of 6 to 10 December 2026 at {periods.week.end_close|index}, {periods.week.change_pct|pct}, and is up {periods.ytd.change_pct|pct_abs} in 2026, with charts of the week and the year."
+}
