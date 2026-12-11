@@ -191,6 +191,9 @@ def main():
     if a.whoami:
         if not token:
             sys.exit("Set IG_ACCESS_TOKEN first.")
+        uid_seen = os.environ.get("IG_USER_ID", "")
+        print(f"Token: starts with '{token[:3]}', {len(token)} characters. "
+              f"IG_USER_ID: {len(uid_seen)} characters, {'all digits' if uid_seen.isdigit() else 'not all digits'}.")
         if token.startswith("EAA"):
             uid = os.environ.get("IG_USER_ID", "")
             if not uid:
