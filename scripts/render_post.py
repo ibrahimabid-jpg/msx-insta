@@ -31,7 +31,7 @@ from msx_refs import fill, fmt, resolve, tone_of  # noqa: E402
 from msx_snapshot import launch  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
-TEXT_KEYS = ("en", "ar", "label_en", "label_ar", "note_en", "title_en", "title_ar", "body_en", "body_ar", "note", "display_text")
+TEXT_KEYS = ("en", "ar", "label_en", "label_ar", "note_en", "title_en", "title_ar", "body_en", "body_ar", "note", "display_text", "start_label")
 
 
 NUM_RUN = re.compile(r"([+\-]?\d[\d,]*(?:\.\d+)?%?|MSX ?\d+|OMR)")
@@ -145,6 +145,39 @@ def prepare(post: dict, snap: dict) -> dict:
                         cells.append(cell)
                     rows.append(cells)
                 b["rows"] = rows
+            elif t == "line":
+                rows = resolve(snap, b["from"])
+                yk, lk = b.get("y", "close"), b.get("label", "label")
+                vals = [float(row[yk]) for row in rows]
+                n = len(vals)
+                W, H = 952, int(b.get("height", 340))
+                top, bot, left, right = 50, 58, 14, 14
+                lo, hi = min(vals), max(vals)
+                pad = (hi - lo) * 0.2 or 1
+                lo, hi = lo - pad, hi + pad
+                X = lambda i: left + i * (W - left - right) / max(n - 1, 1)
+                Y = lambda v: top + (hi - v) / (hi - lo) * (H - top - bot)
+                pts = [(X(i), Y(v)) for i, v in enumerate(vals)]
+                show = b.get("show", "all")
+                imax, imin = vals.index(max(vals)), vals.index(min(vals))
+                dots = []
+                for i, (x, y) in enumerate(pts):
+                    labelled = show == "all" or i in (0, n - 1) or (show == "extremes" and i in (imax, imin))
+                    if i == 0 and not b.get("label_first", True):
+                        labelled = False
+                    dip = 0 < i < n - 1 and vals[i] < vals[i - 1] and vals[i] < vals[i + 1]
+                    dots.append({
+                        "x": round(x, 1), "y": round(y, 1), "xl": rows[i][lk],
+                        "val": fmt(vals[i], b.get("fmt", "index")) if labelled else "",
+                        "vy": round(y + 38 if dip else y - 20, 1),
+                        "anchor": "start" if i == 0 else "end" if i == n - 1 else "middle",
+                        "last": i == n - 1,
+                    })
+                b.update(W=W, H=H, dots=dots, base=H - bot,
+                         poly=" ".join(f"{x:.1f},{y:.1f}" for x, y in pts),
+                         area=f"M{pts[0][0]:.1f},{H - bot} " + " ".join(f"L{x:.1f},{y:.1f}" for x, y in pts) + f" L{pts[-1][0]:.1f},{H - bot} Z",
+                         start_y=round(pts[0][1], 1) if b.get("start_line", True) else None,
+                         uid=f"lg{id(b) % 100000}")
             elif t == "bars":
                 vals = []
                 for it in b["items"]:
@@ -190,7 +223,8 @@ def render(post_dir: Path, strict: bool = False, html_only: bool = False) -> lis
     pages = []
     for i, slide in enumerate(ready["slides"], start=1):
         html = tpl.render(post=ready, slide=slide, cfg=cfg, c=cfg["colors"], index=i, total=total,
-                          fonts=(ROOT / "assets" / "fonts").as_uri())
+                          fonts=(ROOT / "assets" / "fonts").as_uri(),
+                          logo=(ROOT / "assets" / "logo.png").as_uri())
         page = build / f"slide-{i:02d}.html"
         page.write_text(html, encoding="utf-8")
         pages.append(page)

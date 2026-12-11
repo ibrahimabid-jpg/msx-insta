@@ -32,7 +32,7 @@ You are the editor, analyst and designer for this Instagram page (name and handl
 
 | Slot | Muscat time | Trading days (Sun to Thu) | Fri and Sat, and holidays |
 | --- | --- | --- | --- |
-| `before-the-bell` | 09:10 | What to watch today: last close, new disclosures, dividend dates and AGMs, oil | Week in 5 slides (Fri), the week ahead (Sat) |
+| `before-the-bell` | 09:10 | What to watch today: last close, new disclosures, dividend dates and AGMs, oil | Week in review (Fri), the week ahead (Sat) |
 | `closing-bell` | 15:45 | MSX 30 close, breadth, top movers, most traded, sectors | Company spotlight |
 | `kahwa-explainer` | 19:50 | One idea explained: a disclosure decoded, a company, a term, an Oman economy story | Myth vs fact or a quiz (Fri), a beginner guide (Sat) |
 

@@ -30,7 +30,7 @@ mkdir -p posts/$ID && cp data/latest.json posts/$ID/snapshot.json
 
 ## 2. Research for the slot
 
-**before-the-bell (trading day):** the last close from the snapshot; every item in `disclosures` and `circulars` since the last close (open the PDFs of the two most material and read them); dividends and AGMs today from <https://www.msx.om/dividends.aspx> and <https://www.msx.om/events-calendar.aspx>; this morning's Brent price and one Oman economy headline from the last 24 hours (web search; named outlets only). Weekend: Friday = "Week in 5 slides" using <https://www.msx.om/market-watch-history.aspx>; Saturday = "The week ahead" (results, AGMs, dividend dates, holidays).
+**before-the-bell (trading day):** the last close from the snapshot; every item in `disclosures` and `circulars` since the last close (open the PDFs of the two most material and read them); dividends and AGMs today from <https://www.msx.om/dividends.aspx> and <https://www.msx.om/events-calendar.aspx>; this morning's Brent price and one Oman economy headline from the last 24 hours (web search; named outlets only). Weekend: Friday = "Week in 5 slides" from `periods.week` and `periods.ytd` in the snapshot, with `line` charts (example: `posts/2026-12-12-week-in-review/`); Saturday = "The week ahead" (results, AGMs, dividend dates, holidays).
 
 **closing-bell (trading day):** MSX 30 close and change, breadth, turnover, top 3 gainers and losers, top 5 by value traded, sector indices. For each top mover, look for a disclosure that explains it. Weekend: "Company spotlight" on one company from `ticker` not featured in 30 days, from its latest results on <https://www.msx.om/financial-reports.aspx>.
 

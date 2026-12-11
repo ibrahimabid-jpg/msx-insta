@@ -31,6 +31,7 @@ import urllib.request
 from pathlib import Path
 
 MARKET_URL = "https://www.msx.om/market-watch-custom.aspx"
+HISTORY_URL = "https://www.msx.om/trend-chart.aspx"  # MSX 30 daily closes since 2001 (the site's own chart feed)
 RSS_URL = "https://www.msx.om/rss.aspx?t={}"
 MUSCAT = dt.timezone(dt.timedelta(hours=4))
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
@@ -244,6 +245,73 @@ def read_rss(kind):
     return items
 
 
+# ---------------------------------------------------------------- history
+DAY = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"]
+MONTH = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+
+
+def read_history(days=400):
+    """Daily MSX 30 closes (and the turnover of its stocks) from the site's chart feed."""
+    req = urllib.request.Request(HISTORY_URL, headers={"User-Agent": UA})
+    try:
+        data = json.loads(urllib.request.urlopen(req, timeout=60).read().decode("utf-8", "replace"))
+    except Exception as exc:
+        return [], str(exc)
+    rows = [{"date": r["Date"][:10], "close": num(r.get("Value")), "turnover_omr": num(r.get("Volume"))}
+            for r in data if num(r.get("Value"))]
+    rows.sort(key=lambda r: r["date"])
+    return rows[-days:], None
+
+
+def _summary(prev, days):
+    start, end = prev["close"], days[-1]["close"]
+    closes = [d["close"] for d in days]
+    return {
+        "start_date": prev["date"], "start_close": start,
+        "end_date": days[-1]["date"], "end_close": end,
+        "change_pts": round(end - start, 3), "change_pct": round((end / start - 1) * 100, 4),
+        "high": max(closes), "low": min(closes),
+        "high_date": days[closes.index(max(closes))]["date"], "low_date": days[closes.index(min(closes))]["date"],
+        "from_high_pct": round((end / max(closes) - 1) * 100, 4),
+        "turnover_omr": round(sum(d["turnover_omr"] or 0 for d in days), 3),
+        "sessions": len(days),
+    }
+
+
+def build_periods(hist, as_of):
+    """Week (Sunday to the as-of day), month to date and year to date, from daily closes."""
+    rows = [r for r in hist if r["date"] <= (as_of or "9999")]
+    if len(rows) < 2:
+        return {}
+    last = dt.date.fromisoformat(rows[-1]["date"])
+    out = {}
+    week_start = (last - dt.timedelta(days=(last.weekday() + 1) % 7)).isoformat()  # back to Sunday
+    week = [r for r in rows if r["date"] >= week_start]
+    before = [r for r in rows if r["date"] < week_start]
+    if week and before:
+        prev = before[-1]
+        out["week"] = _summary(prev, week)
+        out["week"]["series"] = [
+            {"label": f"{DAY[dt.date.fromisoformat(r['date']).weekday()]} {int(r['date'][8:])}", "date": r["date"], "close": r["close"]}
+            for r in [prev] + week
+        ]
+    month = [r for r in rows if r["date"][:7] == rows[-1]["date"][:7]]
+    before = [r for r in rows if r["date"] < rows[-1]["date"][:7] + "-01"]
+    if month and before:
+        out["month"] = _summary(before[-1], month)
+    year = rows[-1]["date"][:4]
+    ytd = [r for r in rows if r["date"][:4] == year]
+    before = [r for r in rows if r["date"] < f"{year}-01-01"]
+    if ytd and before:
+        out["ytd"] = _summary(before[-1], ytd)
+        series = [{"label": "Start", "date": before[-1]["date"], "close": before[-1]["close"]}]
+        for m in sorted({r["date"][:7] for r in ytd}):
+            last_in_month = [r for r in ytd if r["date"][:7] == m][-1]
+            series.append({"label": MONTH[int(m[5:]) - 1], "date": last_in_month["date"], "close": last_in_month["close"]})
+        out["ytd"]["series"] = series
+    return out
+
+
 # ---------------------------------------------------------------- main
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
@@ -277,6 +345,9 @@ def main():
         "daily_statistics": daily,
         "ticker": ticker,
     }
+    hist, hist_err = read_history()
+    snapshot["history"] = {"source": HISTORY_URL, "msx30": hist, **({"error": hist_err} if hist_err else {})}
+    snapshot["periods"] = build_periods(hist, market["as_of_date"])
     out = Path(args.out)
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(snapshot, ensure_ascii=False, indent=2), encoding="utf-8")

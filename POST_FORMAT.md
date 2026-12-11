@@ -50,6 +50,10 @@ Useful paths in `snapshot.json`:
 | `ticker.OQEP.price_omr` | any listed company by symbol (`name_en`, `name_ar`, `price_omr`, `change_pct`) |
 | `indices.BKINV.change_pct` | sector indices: `BKINV` Financial, `INDSI` Industry, `SINSI` Services, `MSXSI` Shariah |
 | `disclosures[0].title`, `circulars[0].link` | latest MSX RSS items |
+| `periods.week.change_pct`, `.end_close`, `.high`, `.low`, `.turnover_omr`, `.sessions` | this week (Sunday to the as-of day) against last week's final close |
+| `periods.month.*`, `periods.ytd.*` | month to date and year to date; `periods.ytd.high`, `.high_date`, `.from_high_pct` |
+| `periods.week.series`, `periods.ytd.series` | points for a `line` chart (daily this week; month-end this year) |
+| `history.msx30` | the last 400 daily MSX 30 closes |
 | `extra.brent.value` | numbers you added yourself (below) |
 
 Formats: `index` 7,287.093 · `pct` +0.57% · `pct_abs` 0.57% · `pts` +40.70 · `omr` 0.417 · `omr_unit` OMR 0.417 · `omr_m` OMR 42.3m · `omr_k` OMR 4.7k · `omr_round` OMR 198 · `int` 23 · `num` 149,922,851 · `num1` 12.5 · `text` as is.
@@ -77,6 +81,7 @@ Formats: `index` 7,287.093 · `pct` +0.57% · `pct_abs` 0.57% · `pts` +40.70 ·
 | `list` | `items`: [{`title_en`, `title_ar`, `body_en`}] | numbered steps |
 | `callout` | `title_en`, `body_en`, `body_ar` | tinted box with a red rule |
 | `note` | `en` | small grey source or footnote line |
+| `line` | `title_en`, `title_ar`, `from` (a series), `fmt`, `show`: "all" or "extremes", `height`, `start_label`, `label_first` | gold line chart with a dashed start level |
 
 Tables and bars can fill themselves from a snapshot list:
 
