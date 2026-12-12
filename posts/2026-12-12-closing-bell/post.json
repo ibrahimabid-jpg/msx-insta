@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-12-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-12T15:58:00+04:00",
+  "kicker": "MSX / Company spotlight",
+  "date_label": "12 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange; Oman Cables results to 30 Sep 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Oman Cables sold a lot more. It earned a little less.",
+          "ar": "صناعة الكابلات العمانية: مبيعات أعلى بكثير وأرباح أقل قليلاً"
+        },
+        {
+          "type": "subhead",
+          "en": "Sales jumped in the first nine months of 2026, but net profit slipped {extra.ocai_np_change_pct.value|pct_abs}.",
+          "ar": "قفزت المبيعات في أول تسعة أشهر من 2026، لكن صافي الربح تراجع {extra.ocai_np_change_pct.value|pct_abs}."
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.ocai_rev_growth_pct.value",
+          "fmt": "pct",
+          "label_en": "Sales growth, January to September",
+          "label_ar": "نمو المبيعات من يناير إلى سبتمبر",
+          "note_en": "{extra.ocai_rev_9m26.value|omr_m}, up from {extra.ocai_rev_9m25.value|omr_m} a year earlier"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.ocai_np_9m26.value",
+              "fmt": "omr_m",
+              "label_en": "Net profit, nine months",
+              "label_ar": "صافي الربح لتسعة أشهر"
+            },
+            {
+              "ref": "extra.ocai_np_change_pct.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Change in net profit",
+              "label_ar": "تغير صافي الربح"
+            },
+            {
+              "ref": "ticker.OCAI.price_omr",
+              "fmt": "omr_unit",
+              "label_en": "Share price, 10 Dec close",
+              "label_ar": "سعر السهم، إغلاق 10 ديسمبر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Meet Oman Cables",
+          "ar": "تعرّف على صناعة الكابلات العمانية"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "What it makes",
+              "title_ar": "ماذا تصنع",
+              "body_en": "Low, medium and high voltage power cables, conductors and building wires."
+            },
+            {
+              "title_en": "Two subsidiaries",
+              "title_ar": "شركتان تابعتان",
+              "body_en": "An aluminium processing plant in Sohar and a cable maker in India, both fully owned."
+            },
+            {
+              "title_en": "Listed on MSX since 2002",
+              "title_ar": "مدرجة في بورصة مسقط منذ 2002",
+              "body_en": "Founded in 1984, with its head office in Rusayl, Muscat."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: market value",
+          "body_en": "Share price × shares in issue: {ticker.OCAI.price_omr|omr_unit} × {extra.ocai_shares.value|num} shares = about {extra.ocai_mcap.value|omr_m}.",
+          "body_ar": "القيمة السوقية = سعر السهم × عدد الأسهم المصدرة، أي نحو {extra.ocai_mcap_m.value|num1} مليون ريال عماني."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The nine-month scorecard",
+          "ar": "حصيلة الأشهر التسعة"
+        },
+        {
+          "type": "table",
+          "title_en": "Group results, January to September",
+          "title_ar": "نتائج المجموعة من يناير إلى سبتمبر",
+          "columns": [
+            {"label": "Item"},
+            {"label": "2025", "align": "right"},
+            {"label": "2026", "align": "right"},
+            {"label": "Change", "align": "right"}
+          ],
+          "rows": [
+            [
+              {"text": "Sales", "ar": "المبيعات"},
+              {"ref": "extra.ocai_rev_9m25.value", "fmt": "omr_m"},
+              {"ref": "extra.ocai_rev_9m26.value", "fmt": "omr_m", "bold": true},
+              {"ref": "extra.ocai_rev_growth_pct.value", "fmt": "pct", "tone": "auto"}
+            ],
+            [
+              {"text": "Gross profit", "ar": "إجمالي الربح"},
+              {"ref": "extra.ocai_gp_9m25.value", "fmt": "omr_m"},
+              {"ref": "extra.ocai_gp_9m26.value", "fmt": "omr_m", "bold": true},
+              {"ref": "extra.ocai_gp_change_pct.value", "fmt": "pct", "tone": "auto"}
+            ],
+            [
+              {"text": "Net profit", "ar": "صافي الربح"},
+              {"ref": "extra.ocai_np_9m25.value", "fmt": "omr_m"},
+              {"ref": "extra.ocai_np_9m26.value", "fmt": "omr_m", "bold": true},
+              {"ref": "extra.ocai_np_change_pct.value", "fmt": "pct", "tone": "auto"}
+            ],
+            [
+              {"text": "Earnings per share", "ar": "ربحية السهم"},
+              {"ref": "extra.ocai_eps_9m25.value", "fmt": "omr_unit"},
+              {"ref": "extra.ocai_eps_9m26.value", "fmt": "omr_unit", "bold": true},
+              {"text": ""}
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: gross vs net profit",
+          "body_en": "Gross profit is sales minus the cost of making the product. Net profit is what is left after every other cost and tax.",
+          "body_ar": "إجمالي الربح هو المبيعات ناقص تكلفة الإنتاج، وصافي الربح هو ما يتبقى بعد كل التكاليف الأخرى والضرائب."
+        },
+        {
+          "type": "note",
+          "en": "Unaudited consolidated figures, as filed with MSX on 27 Oct 2026."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Why profit did not keep up",
+          "ar": "لماذا لم تواكب الأرباح نمو المبيعات"
+        },
+        {
+          "type": "bars",
+          "title_en": "Gross margin, January to September",
+          "title_ar": "هامش الربح الإجمالي",
+          "items": [
+            {"label_en": "2025", "ref": "extra.ocai_gm_9m25.value", "fmt": "pct_abs"},
+            {"label_en": "2026", "ref": "extra.ocai_gm_9m26.value", "fmt": "pct_abs"}
+          ],
+          "note": "Gross margin is gross profit as a share of sales."
+        },
+        {
+          "type": "callout",
+          "title_en": "Costs grew faster than sales",
+          "body_en": "Cost of sales rose {extra.ocai_cos_growth_pct.value|pct_abs}, sales {extra.ocai_rev_growth_pct.value|pct_abs}. So every rial of sales left {extra.ocai_gp_per_omr_26.value|omr_unit} of gross profit, down from {extra.ocai_gp_per_omr_25.value|omr_unit}.",
+          "body_ar": "ارتفعت تكلفة المبيعات {extra.ocai_cos_growth_pct.value|pct_abs} مقابل {extra.ocai_rev_growth_pct.value|pct_abs} للمبيعات، فتراجع هامش الربح الإجمالي."
+        },
+        {
+          "type": "callout",
+          "title_en": "What the board says",
+          "body_en": "The parent company's sales grew on higher metal prices, stronger demand in Oman and more renewable energy business.",
+          "body_ar": "يعزو مجلس الإدارة نمو مبيعات الشركة الأم إلى ارتفاع أسعار المعادن وقوة الطلب المحلي وزيادة أعمال الطاقة المتجددة."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "The full-year results",
+              "title_ar": "نتائج عام 2026 كاملاً",
+              "body_en": "Do margins steady? Net profit for July to September alone was below last year's."
+            },
+            {
+              "title_en": "Metal prices",
+              "title_ar": "أسعار المعادن",
+              "body_en": "The board names higher metal prices as one driver of this year's sales growth."
+            },
+            {
+              "title_en": "The dividend",
+              "title_ar": "توزيعات الأرباح",
+              "body_en": "The payout for 2025 was a little higher than for 2024."
+            }
+          ]
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.ocai_q3_np_26.value",
+              "fmt": "omr_m",
+              "label_en": "Net profit, Jul to Sep 2026",
+              "label_ar": "صافي الربح، يوليو إلى سبتمبر"
+            },
+            {
+              "ref": "extra.ocai_q3_np_25.value",
+              "fmt": "omr_m",
+              "label_en": "Same quarter, 2025",
+              "label_ar": "الربع نفسه من 2025"
+            },
+            {
+              "ref": "extra.ocai_div_2025_baisa.value",
+              "fmt": "num1",
+              "label_en": "Dividend for 2025, baisa a share",
+              "label_ar": "توزيعات 2025، بيسة للسهم"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Oman Cables grew sales {extra.ocai_rev_growth_pct.value|pct_abs} in the first nine months of 2026, yet net profit slipped {extra.ocai_np_change_pct.value|pct_abs}.\n\nSales reached {extra.ocai_rev_9m26.value|omr_m} and net profit {extra.ocai_np_9m26.value|omr_m}. Cost of sales grew faster than sales, so gross margin fell from {extra.ocai_gm_9m25.value|pct_abs} to {extra.ocai_gm_9m26.value|pct_abs}. A good reminder that revenue and profit are not the same thing.\n\nWhich MSX company should we spotlight next?\n\nارتفعت مبيعات صناعة الكابلات العمانية {extra.ocai_rev_growth_pct.value|pct_abs} في أول تسعة أشهر من 2026، بينما تراجع صافي الربح {extra.ocai_np_change_pct.value|pct_abs}، إذ نمت التكاليف أسرع من المبيعات.\n\nSource: Muscat Stock Exchange, 12 Dec 2026 (Oman Cables unaudited results to 30 Sep 2026; share price at the 10 Dec close). Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanCables #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings company spotlight on Oman Cables Industry: sales up {extra.ocai_rev_growth_pct.value|pct_abs} and net profit down {extra.ocai_np_change_pct.value|pct_abs} for January to September 2026, with a results table, gross margin bars and what to watch next."
+}
