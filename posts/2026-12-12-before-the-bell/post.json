@@ -1,0 +1,171 @@
+{
+  "id": "2026-12-12-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-12T09:35:00+04:00",
+  "kicker": "MSX / The week ahead",
+  "date_label": "13–17 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Sources: Muscat Stock Exchange, FSA, 12 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "The week ahead: a quiet calendar",
+          "ar": "الأسبوع المقبل: روزنامة هادئة"
+        },
+        {
+          "type": "subhead",
+          "en": "No holidays, dividend cut-off dates or shareholder meetings are on the MSX and FSA calendars this week.",
+          "ar": "لا عطلات ولا تواريخ استحقاق أرباح ولا جمعيات عامة هذا الأسبوع في روزنامة بورصة مسقط وهيئة الخدمات المالية."
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.sessions_left_2026.value",
+          "fmt": "int",
+          "label_en": "Trading sessions left in 2026",
+          "label_ar": "جلسات التداول المتبقية في 2026",
+          "note_en": "Sunday to Thursday until 31 Dec. MSX lists no more holidays this year."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.msx30",
+              "fmt": "index",
+              "label_en": "MSX 30, Thursday close",
+              "label_ar": "إغلاق المؤشر يوم الخميس"
+            },
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Thursday's change",
+              "label_ar": "تغير يوم الخميس"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "In 2026 so far",
+              "label_ar": "منذ بداية 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "We checked the calendar for you",
+          "ar": "راجعنا الروزنامة نيابةً عنك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Holidays: none",
+              "title_ar": "العطلات: لا توجد",
+              "body_en": "Five sessions, Sunday to Thursday. National Day was the last MSX holiday of 2026."
+            },
+            {
+              "title_en": "Dividend cut-off dates: none",
+              "title_ar": "تواريخ استحقاق الأرباح: لا توجد",
+              "body_en": "MSX's dividend table shows no cut-off date between 13 and 17 Dec."
+            },
+            {
+              "title_en": "Shareholder meetings: none this week",
+              "title_ar": "الجمعيات العامة: لا توجد هذا الأسبوع",
+              "body_en": "Next on the FSA list: Oman Oil Marketing's ordinary general meeting, online, on 22 Dec."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Checked on msx.om and fsa.gov.om on Saturday morning, 12 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Next dates on the dividend table",
+          "ar": "المواعيد القادمة في جدول توزيعات الأرباح"
+        },
+        {
+          "type": "table",
+          "title_en": "Next cash dividend cut-off dates",
+          "title_ar": "تواريخ الاستحقاق القادمة للأرباح النقدية",
+          "from": "extra.next_dividends",
+          "n": 3,
+          "columns": [
+            {"label": "Company", "field": "name_en", "ar_field": "name_ar"},
+            {"label": "Cut-off date", "field": "cutoff", "align": "right", "bold": true}
+          ],
+          "note": "January dates are expected dates, as the companies disclosed them to MSX."
+        },
+        {
+          "type": "callout",
+          "title_en": "What is a cut-off date?",
+          "body_en": "It decides who receives the dividend: the shareholders on the company's register on that date.",
+          "body_ar": "هو التاريخ الذي يحدد مستحقي الأرباح: المساهمون المسجلون في سجل الشركة في ذلك اليوم."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "One disclosure to know: Raysut Cement",
+          "ar": "إفصاح يستحق المتابعة: ريسوت للأسمنت"
+        },
+        {
+          "type": "subhead",
+          "en": "On 10 Dec, Raysut signed with China's SINOMA to restart and complete its waste heat recovery project at the Salalah plant.",
+          "ar": "اتفقت ريسوت مع شركة سينوما الصينية على استئناف مشروع استرداد الحرارة المهدرة في مصنعها بصلالة واستكمال تشغيله."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.rcci_whr_mw.value",
+              "fmt": "int",
+              "suffix": " MW",
+              "label_en": "Power capacity",
+              "label_ar": "القدرة الكهربائية"
+            },
+            {
+              "ref": "extra.rcci_whr_cost_omr.value",
+              "fmt": "omr_m",
+              "label_en": "Total investment, approx.",
+              "label_ar": "إجمالي الاستثمار تقريباً"
+            },
+            {
+              "ref": "extra.rcci_credit_years.value",
+              "fmt": "int",
+              "suffix": " years",
+              "label_en": "Supplier credit repaid over",
+              "label_ar": "مدة سداد ائتمان المورد"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: waste heat recovery",
+          "body_en": "It turns heat left over from making cement into electricity. Raysut expects lower power costs and emissions once it runs.",
+          "body_ar": "يحوّل الحرارة المتبقية من صناعة الأسمنت إلى كهرباء، وتتوقع الشركة خفض تكاليف الكهرباء والانبعاثات عند تشغيله."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "{extra.sessions_left_2026.value|int} trading sessions are left in 2026, and the first week looks quiet.\n\nWe checked the MSX and FSA calendars for 13–17 Dec: no holidays, no dividend cut-off dates and no shareholder meetings. The disclosure to know: Raysut Cement is restarting a {extra.rcci_whr_mw.value|int} MW waste heat recovery project in Salalah.\n\nWhat should we explain before the year ends?\n\nتبقّت {extra.sessions_left_2026.value|int} جلسة تداول في 2026، والأسبوع المقبل هادئ: لا عطلات ولا تواريخ استحقاق أرباح ولا جمعيات عامة بين 13 و17 ديسمبر.\n\nSource: Muscat Stock Exchange and Financial Services Authority, 12 Dec 2026. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #Dividends #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings week-ahead post for 13 to 17 December 2026: no MSX holidays, dividend cut-off dates or shareholder meetings this week, {extra.sessions_left_2026.value|int} trading sessions left in 2026, the next dividend dates, and Raysut Cement's waste heat recovery project."
+}
