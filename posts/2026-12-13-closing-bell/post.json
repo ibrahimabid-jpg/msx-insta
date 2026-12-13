@@ -1,0 +1,412 @@
+{
+  "id": "2026-12-13-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-13T15:58:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "13 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 rose {market.change_pct|pct_abs}, but fallers beat risers.",
+          "ar": "مؤشر MSX 30 يرتفع {market.change_pct|pct_abs} رغم تفوق المتراجعين"
+        },
+        {
+          "type": "subhead",
+          "en": "{market.up|int} securities rose, {market.down|int} fell and {market.unchanged|int} were flat.",
+          "ar": "ارتفعت {market.up|int} ورقة مالية، وانخفضت {market.down|int}، واستقرت {market.unchanged|int}."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points on the day"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Day change",
+              "label_ar": "التغير اليومي"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "market.traded_securities",
+              "fmt": "int",
+              "label_en": "Securities traded",
+              "label_ar": "الأوراق المتداولة"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "In one line",
+          "body_en": "The highest close since {extra.prev_higher_close.date_label}, with {top.most_active_turnover[0].name_en} drawing the most money.",
+          "body_ar": "أعلى إغلاق منذ {extra.prev_higher_close.date_label_ar}، واستقطبت العمانية للاتصالات أعلى قيمة تداول."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "So how did the index rise?",
+          "ar": "فكيف ارتفع المؤشر؟"
+        },
+        {
+          "type": "text",
+          "en": "Breadth (risers vs fallers) counts every security traded. The MSX 30 weights its members by size, so a few big risers can lift it.",
+          "ar": "اتساع السوق يحصي كل الأوراق المتداولة، أما مؤشر MSX 30 فيزن مكوناته بحجمها، لذا قد ترفعه بضع شركات كبرى."
+        },
+        {
+          "type": "bars",
+          "title_en": "Five big members, all up",
+          "title_ar": "خمس شركات كبرى مرتفعة",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "OQ Base Industries",
+              "label_ar": "أوكيو للصناعات الأساسية",
+              "ref": "ticker.OQBI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "OQ Exploration and Production",
+              "label_ar": "أوكيو للاستكشاف والإنتاج",
+              "ref": "ticker.OQEP.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Oman Telecom",
+              "label_ar": "العمانية للاتصالات",
+              "ref": "ticker.OTEL.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Sohar International Bank",
+              "label_ar": "بنك صحار الدولي",
+              "ref": "ticker.BKSB.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "OQ Gas Networks",
+              "label_ar": "أوكيو لشبكات الغاز",
+              "ref": "ticker.OQGN.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Together these five carry {extra.lifters_weight.value|pct_abs} of the index weight. Inside the MSX 30, {indices.MSX30.up|int} members rose and {indices.MSX30.down|int} fell."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Big % moves, tiny trades",
+          "ar": "تحركات كبيرة بتداولات ضئيلة"
+        },
+        {
+          "type": "table",
+          "title_en": "Top gainers and fallers",
+          "title_ar": "الأكثر ارتفاعاً وانخفاضاً",
+          "columns": [
+            {
+              "label": "Company"
+            },
+            {
+              "label": "Price (OMR)",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            },
+            {
+              "label": "Traded",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ref": "top.gainers[0].name_en",
+                "fmt": "text",
+                "ar": "{top.gainers[0].name_ar}"
+              },
+              {
+                "ref": "top.gainers[0].price_omr",
+                "fmt": "omr"
+              },
+              {
+                "ref": "top.gainers[0].change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers[0].turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.gainers[1].name_en",
+                "fmt": "text",
+                "ar": "{top.gainers[1].name_ar}"
+              },
+              {
+                "ref": "top.gainers[1].price_omr",
+                "fmt": "omr"
+              },
+              {
+                "ref": "top.gainers[1].change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers[1].turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.gainers[2].name_en",
+                "fmt": "text",
+                "ar": "{top.gainers[2].name_ar}"
+              },
+              {
+                "ref": "top.gainers[2].price_omr",
+                "fmt": "omr"
+              },
+              {
+                "ref": "top.gainers[2].change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers[2].turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers[0].name_en",
+                "fmt": "text",
+                "ar": "{top.losers[0].name_ar}"
+              },
+              {
+                "ref": "top.losers[0].price_omr",
+                "fmt": "omr"
+              },
+              {
+                "ref": "top.losers[0].change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers[0].turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers[1].name_en",
+                "fmt": "text",
+                "ar": "{top.losers[1].name_ar}"
+              },
+              {
+                "ref": "top.losers[1].price_omr",
+                "fmt": "omr"
+              },
+              {
+                "ref": "top.losers[1].change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers[1].turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers[2].name_en",
+                "fmt": "text",
+                "ar": "{top.losers[2].name_ar}"
+              },
+              {
+                "ref": "top.losers[2].price_omr",
+                "fmt": "omr"
+              },
+              {
+                "ref": "top.losers[2].change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers[2].turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Check the Traded column",
+          "body_en": "Five of six traded under {extra.thin_trade_omr.value|omr_round}. No disclosure explains the moves."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Where the money went",
+          "ar": "أين تركزت السيولة"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Four of the five closed higher. {top.most_active_turnover[0].name_en} led with {top.most_active_turnover[0].turnover_omr|omr_m}, closing at {top.most_active_turnover[0].price_omr|omr_unit}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Services led the sectors",
+          "ar": "قطاع الخدمات يتصدر القطاعات"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Barely moved",
+          "body_en": "Financial and Industry ended almost flat, at {indices.BKINV.change_pct|pct} and {indices.INDSI.change_pct|pct}.",
+          "body_ar": "أنهى القطاعان المالي والصناعي اليوم شبه مستقرين، عند {indices.BKINV.change_pct|pct} و{indices.INDSI.change_pct|pct}."
+        }
+      ]
+    },
+    {
+      "kicker": "MSX / On the radar",
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Disclosures worth a read",
+          "ar": "إفصاحات تستحق القراءة"
+        },
+        {
+          "type": "callout",
+          "title_en": "Raysut Cement",
+          "body_en": "Signed deals with China's SINOMA to restart its {extra.rcci_whr_mw.value|int} MW waste-heat power project in Salalah, about {extra.rcci_whr_investment.value|omr_m} in total.",
+          "body_ar": "وقّعت اتفاقيات مع شركة سينوما الصينية لاستئناف مشروع استرداد الحرارة المهدرة بقدرة {extra.rcci_whr_mw.value|int} ميجاواط في صلالة، باستثمار نحو {extra.rcci_whr_investment.value_m|num1} مليون ريال عُماني."
+        },
+        {
+          "type": "callout",
+          "title_en": "Oman Arab Bank",
+          "body_en": "Ali Al Mani has resigned as CEO of alizz islamic bank to become Oman Arab Bank's CEO, the bank disclosed.",
+          "body_ar": "أفصح بنك عمان العربي عن استقالة علي المعني من منصب الرئيس التنفيذي لبنك العز الإسلامي ليتولى منصب الرئيس التنفيذي لبنك عمان العربي."
+        },
+        {
+          "type": "note",
+          "en": "Source: company disclosures on the MSX website."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "MSX 30 rose {market.change_pct|pct_abs} on Sunday to {market.msx30|index}, its highest close since {extra.prev_higher_close.date_label}. Yet {market.down|int} securities fell and only {market.up|int} rose.\n\nThe gap comes from weighting. Five big members, including OQ Base Industries and Oman Telecom, all rose, and together they carry {extra.lifters_weight.value|pct_abs} of the index. {top.most_active_turnover[0].name_en} drew the most money, {top.most_active_turnover[0].turnover_omr|omr_m}.\n\nDo you check breadth (how many rose vs fell), or just the index?\n\nارتفع مؤشر MSX 30 بنسبة {market.change_pct|pct_abs} يوم الأحد إلى {market.msx30|index}، وهو أعلى إغلاق منذ {extra.prev_higher_close.date_label_ar}، رغم انخفاض {market.down|int} ورقة مالية مقابل ارتفاع {market.up|int}. السبب أن خمس شركات كبرى ارتفعت، ووزنها معاً {extra.lifters_weight.value|pct_abs} من المؤشر.\n\nSource: Muscat Stock Exchange, 13 Dec 2026. Education, not investment advice.\n\n#MSX #MSX30 #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings closing-bell card: MSX 30 closed at {market.msx30|index}, up {market.change_pct|pct_abs}, while {market.down|int} securities fell and {market.up|int} rose; with the five big index members that rose, top gainers and fallers with their traded value, the most traded stocks, sector moves and two company disclosures."
+}
