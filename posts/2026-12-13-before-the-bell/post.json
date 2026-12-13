@@ -1,0 +1,232 @@
+{
+  "id": "2026-12-13-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-13T09:40:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "13 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 10 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: what changed since Thursday?",
+          "ar": "قبل الافتتاح: ما الذي تغيّر منذ الخميس؟"
+        },
+        {
+          "type": "subhead",
+          "en": "MSX 30 ended Thursday up {market.change_pct|pct_abs}. Since then: fresh company news and a sharp drop in oil.",
+          "ar": "أغلق مؤشر MSX 30 يوم الخميس مرتفعاً {market.change_pct|pct_abs}. ومنذ ذلك الحين: إفصاحات جديدة من الشركات وتراجع حاد في النفط."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30, Thursday close",
+          "label_ar": "إغلاق مؤشر MSX 30 يوم الخميس",
+          "note_en": "{market.change_pts|pts} points on the day"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.up",
+              "fmt": "int",
+              "label_en": "Stocks up",
+              "label_ar": "أسهم مرتفعة"
+            },
+            {
+              "ref": "market.down",
+              "fmt": "int",
+              "label_en": "Stocks down",
+              "label_ar": "أسهم منخفضة"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Disclosures to know since Thursday",
+          "ar": "إفصاحات تستحق المتابعة منذ الخميس"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Raysut Cement",
+              "title_ar": "ريسوت للأسمنت",
+              "body_en": "Signed deals to restart and finish its waste heat power project in Salalah."
+            },
+            {
+              "title_en": "Majan College",
+              "title_ar": "كلية مجان",
+              "body_en": "Shareholders approved a cash dividend and bonus shares at Thursday's AGM."
+            },
+            {
+              "title_en": "Fund NAV reports",
+              "title_ar": "تقارير صافي قيمة أصول الصناديق",
+              "body_en": "Routine updates. NAV is what a fund's holdings are worth, per unit."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "No new MSX circulars since Thursday's close. AGM: a company's annual general meeting of shareholders."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Raysut Cement restarts a power-from-heat project",
+          "ar": "ريسوت للأسمنت تستأنف مشروع الكهرباء من الحرارة المهدرة"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.rcci_whr_cost.value",
+          "fmt": "omr_m",
+          "label_en": "Approximate total investment",
+          "label_ar": "إجمالي الاستثمار التقريبي",
+          "note_en": "A {extra.rcci_whr_mw.value|int} MW unit at the Salalah plant, with China's SINOMA"
+        },
+        {
+          "type": "callout",
+          "title_en": "What is waste heat recovery?",
+          "body_en": "Cement kilns give off hot gas. A WHR unit turns that heat into electricity. Raysut expects lower power costs and emissions.",
+          "body_ar": "تطلق أفران الأسمنت غازات ساخنة، وتحوّل وحدة استرداد الحرارة هذه الحرارة إلى كهرباء. وتتوقع الشركة خفض تكاليف الكهرباء والانبعاثات."
+        },
+        {
+          "type": "note",
+          "en": "Paid with supplier credit from SINOMA; the main contract is repaid over {extra.rcci_whr_years.value|int} years. Source: Raysut Cement disclosure, 10 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Majan College: cash plus free shares",
+          "ar": "كلية مجان: أرباح نقدية وأسهم مجانية"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.bacs_cash_baiza.value",
+              "fmt": "num1",
+              "label_en": "Baiza cash per share",
+              "label_ar": "بيسة نقداً لكل سهم"
+            },
+            {
+              "value": "{extra.bacs_bonus_new.value|int} for {extra.bacs_bonus_held.value|int}",
+              "label_en": "Bonus shares",
+              "label_ar": "أسهم مجانية"
+            },
+            {
+              "ref": "extra.bacs_bonus_pct.value",
+              "fmt": "pct_abs",
+              "label_en": "More shares in issue",
+              "label_ar": "زيادة عدد الأسهم"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "What is a bonus share?",
+          "body_en": "Free new shares for existing shareholders. You own more shares, but the company is the same size, so each is a smaller slice.",
+          "body_ar": "أسهم جديدة تُمنح مجاناً للمساهمين الحاليين. يزداد عدد أسهمك، لكن حجم الشركة لا يتغير، فتصبح حصة كل سهم أصغر."
+        },
+        {
+          "type": "note",
+          "en": "{extra.bacs_cash_baiza.value|num1} baiza = OMR {extra.bacs_cash_omr.value|text}. For shareholders as of the AGM date, 10 Dec. Source: Majan College disclosure."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Oil slid on Friday",
+          "ar": "النفط يتراجع يوم الجمعة"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.brent.value",
+          "fmt": "text",
+          "prefix": "$",
+          "label_en": "Brent, Friday settlement, per barrel",
+          "label_ar": "خام برنت، سعر التسوية يوم الجمعة للبرميل",
+          "note_en": "{extra.brent.change_pct|pct} on the day"
+        },
+        {
+          "type": "callout",
+          "title_en": "Oman economy headline",
+          "body_en": "Oman's oil output to the end of October was up {extra.oman_oil_output.change_pct|pct_abs} on a year earlier, NCSI data show.",
+          "body_ar": "ارتفع إنتاج سلطنة عُمان من النفط حتى نهاية أكتوبر بنسبة {extra.oman_oil_output.change_pct|pct_abs} مقارنة بالفترة نفسها من العام الماضي، وفق بيانات المركز الوطني للإحصاء والمعلومات."
+        },
+        {
+          "type": "note",
+          "en": "Brent: EnergyNow, citing Reuters and WSJ, 11 Dec. Oil output: Times of Oman, 12 Dec. NCSI: National Centre for Statistics and Information."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "On today's calendar",
+          "ar": "على جدول اليوم"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Dividends",
+              "title_ar": "توزيعات الأرباح",
+              "body_en": "No cut-off dates today. Next expected: Barka Water and Power and Phoenix Power, Jan 2027."
+            },
+            {
+              "title_en": "AGMs",
+              "title_ar": "الجمعيات العامة",
+              "body_en": "None today. Next on the FSA's list: Oman Oil Marketing, 22 Dec, online."
+            },
+            {
+              "title_en": "Trading",
+              "title_ar": "التداول",
+              "body_en": "A normal session: today is not an MSX holiday."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: cut-off date",
+          "body_en": "Shareholders on the register on the cut-off date are the ones who receive the dividend.",
+          "body_ar": "المساهمون المسجلون في سجل الشركة في تاريخ الاستحقاق هم من يحصلون على الأرباح."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for today's closing bell",
+      "follow_ar": "تابعنا لجرس إغلاق اليوم"
+    }
+  ],
+  "caption": "Oil fell {extra.brent.change_pct|pct_abs} on Friday. Here is what else changed before MSX opens today.\n\nMSX 30 ended Thursday at {market.msx30|index}, up {market.change_pct|pct_abs}. Since then, Raysut Cement signed deals to restart its {extra.rcci_whr_mw.value|int} MW waste heat power project, and Majan College shareholders approved a cash dividend plus bonus shares.\n\nWhat should we explain next: bonus shares or waste heat recovery?\n\nأغلق مؤشر MSX 30 يوم الخميس عند {market.msx30|index}، مرتفعاً {market.change_pct|pct_abs}. ومنذ ذلك الحين، وقّعت ريسوت للأسمنت اتفاقيات لاستئناف مشروع الكهرباء من الحرارة المهدرة بقدرة {extra.rcci_whr_mw.value|int} ميجاواط، ووافق مساهمو كلية مجان على توزيع أرباح نقدية وأسهم مجانية. وتراجع خام برنت {extra.brent.change_pct|pct_abs} يوم الجمعة.\n\nSource: Muscat Stock Exchange, close of 10 Dec 2026, and company disclosures. Brent: EnergyNow. Oman oil output: Times of Oman (NCSI data). Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 13 Dec 2026: MSX 30 last closed at {market.msx30|index}, plus Raysut Cement's waste heat power project, Majan College's dividend and bonus shares, Brent oil and today's calendar."
+}
