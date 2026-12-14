@@ -1,0 +1,114 @@
+{
+  "about": "Songs the owner adds in the Instagram app (Add music) when posting. Every post gets one, from scripts/song_options.py. Rules are in prompts/run_slot.md step 3b.",
+  "refreshed_on": "2026-12-14",
+  "songs": [
+    {
+      "title": "Time",
+      "artist": "Pink Floyd",
+      "slots": ["closing-bell", "week-in-review"],
+      "fits": "then-and-now: a new high, a milestone, a big week",
+      "trend": "then-and-now photo trend (Later, 4 Dec 2026); before-and-after growth (Dash Social, Nov 2026)",
+      "sources": ["https://later.com/blog/instagram-reels-trends/", "https://www.dashsocial.com/blog/trending-instagram-reels-songs"],
+      "added": "2026-12-14"
+    },
+    {
+      "title": "Them Changes",
+      "artist": "Thundercat",
+      "slots": ["closing-bell", "before-the-bell"],
+      "fits": "mixed or turning days, sector moves",
+      "trend": "transitions and aesthetic edits (CreatorDB, week of 9 Dec 2026; SocialBee, 10 Dec 2026)",
+      "sources": ["https://creatordb.app/free-tools/trending-instagram-audio/", "https://socialbee.com/blog/trending-instagram-songs-this-week/"],
+      "added": "2026-12-14"
+    },
+    {
+      "title": "Let Me Think About It (Club Mix)",
+      "artist": "Fedde Le Grand, Ida Corr",
+      "slots": ["kahwa-explainer"],
+      "fits": "quiz, myth vs fact, a question answered",
+      "trend": "quirky reveal trend (Later, 11 Dec 2026)",
+      "sources": ["https://later.com/blog/instagram-reels-trends/"],
+      "added": "2026-12-14"
+    },
+    {
+      "title": "Upside Down",
+      "artist": "Diana Ross",
+      "slots": ["closing-bell"],
+      "fits": "a reversal: the market flips after a run, or the losers lead",
+      "trend": "transformations (SocialBee, autumn 2026; Later, Oct 2026)",
+      "sources": ["https://socialbee.com/blog/trending-instagram-songs-this-week/", "https://later.com/blog/instagram-reels-trends/"],
+      "added": "2026-12-14"
+    },
+    {
+      "title": "Funkytown",
+      "artist": "Lipps Inc.",
+      "slots": ["before-the-bell", "closing-bell"],
+      "fits": "upbeat green days, busy trading",
+      "trend": "upbeat montages (SocialBee, autumn 2026)",
+      "sources": ["https://socialbee.com/blog/trending-instagram-songs-this-week/"],
+      "added": "2026-12-14"
+    },
+    {
+      "title": "Pump It",
+      "artist": "The Black Eyed Peas",
+      "slots": ["before-the-bell"],
+      "fits": "morning run-down, timestamps, what to watch today",
+      "trend": "vlog timestamps trend (Later, Oct 2026)",
+      "sources": ["https://later.com/blog/instagram-reels-trends/"],
+      "added": "2026-12-14"
+    },
+    {
+      "title": "Training Season",
+      "artist": "Dua Lipa",
+      "slots": ["kahwa-explainer"],
+      "fits": "beginner guides, how investing on MSX works",
+      "trend": "'refuse to be limited by a single niche' trend (Later, Oct 2026)",
+      "sources": ["https://later.com/blog/instagram-reels-trends/"],
+      "added": "2026-12-14"
+    },
+    {
+      "title": "golden hour (piano instrumental)",
+      "artist": "Chilled Pig",
+      "slots": ["kahwa-explainer", "week-ahead"],
+      "fits": "calm evening explainer, no vocals",
+      "trend": "used in 2.2M Reels (Dash Social, May 2026)",
+      "sources": ["https://www.dashsocial.com/blog/trending-instagram-reels-songs"],
+      "added": "2026-12-14"
+    },
+    {
+      "title": "Every Breath You Take",
+      "artist": "The Police",
+      "slots": ["before-the-bell", "week-ahead"],
+      "fits": "watch list: dividends, AGMs, results due",
+      "trend": "on SocialBee's and Later's 2026 trending lists",
+      "sources": ["https://socialbee.com/blog/trending-instagram-songs-this-week/", "https://later.com/blog/instagram-reels-trends/"],
+      "added": "2026-12-14"
+    },
+    {
+      "title": "Only Time",
+      "artist": "Enya",
+      "slots": ["kahwa-explainer", "company-spotlight"],
+      "fits": "long-term ideas: compounding, dividends over years",
+      "trend": "on SocialBee's 2026 trending list",
+      "sources": ["https://socialbee.com/blog/trending-instagram-songs-this-week/"],
+      "added": "2026-12-14"
+    },
+    {
+      "title": "Break My Stride",
+      "artist": "Matthew Wilder",
+      "slots": ["closing-bell", "week-in-review"],
+      "fits": "a winning streak, several up days in a row",
+      "trend": "on SocialBee's 2026 trending list",
+      "sources": ["https://socialbee.com/blog/trending-instagram-songs-this-week/"],
+      "added": "2026-12-14"
+    },
+    {
+      "title": "Easy",
+      "artist": "Commodores",
+      "slots": ["before-the-bell", "company-spotlight"],
+      "fits": "Sunday, the first trading day of the MSX week",
+      "trend": "on SocialBee's 2026 trending list",
+      "sources": ["https://socialbee.com/blog/trending-instagram-songs-this-week/"],
+      "added": "2026-12-14"
+    }
+  ]
+}

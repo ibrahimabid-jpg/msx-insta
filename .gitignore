@@ -5,3 +5,4 @@ __pycache__/
 .env
 data/*.json
 !data/.gitkeep
+!data/songs.json

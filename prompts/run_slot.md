@@ -42,6 +42,33 @@ Every number not in the MSX snapshot goes into `posts/$ID/snapshot.json` under `
 
 Follow `POST_FORMAT.md` and the example in `posts/2026-12-10-closing-bell/`. Set `created_at` to now (ISO, +04:00). Use `ref` and `{path|format}` for every number. Headlines in English and Arabic. Caption: hook, 2 to 3 short lines, a question to readers, the Arabic version, the source line, 5 to 8 hashtags.
 
+## 3b. Pick the song
+
+Every post gets a trending song. The owner adds it in the Instagram app ("Add music", on the last screen before Share). Songs rotate: none repeats within 7 days, and the three posts of a day never share one.
+
+```bash
+git fetch -q origin                                   # post branches hold most past song.txt files
+python scripts/song_options.py --slot $SLOT [--kind week-in-review|week-ahead|company-spotlight]
+```
+
+From the songs it prints, pick the `[fits]` one whose "fits" note best matches today's story (a new high, a red day, a reversal, a quiz), and a second as backup. Write `posts/$ID/song.txt`, exactly these three lines (the first line's format is how the next run spots repeats):
+
+```
+Song: <title> – <artist>
+Backup: <title> – <artist>
+Why: <one short line on how it fits today's post>
+```
+
+The song never goes in the caption or on a slide. Never write song lyrics anywhere.
+
+**Refresh the pool weekly.** If `song_options.py` says REFRESH IT (pool 7 or more days old), first web search this week's trending Instagram Reels audio from named trend trackers (Later, CreatorDB, Virlo, SocialBee, Dash Social), open the pages, and add up to 5 songs to `data/songs.json` that pass all of these rules:
+
+- Its trend format suits market posts: recaps, then-and-now, countdowns, text reveals, explainers, calm instrumentals.
+- Clean: no explicit lyrics. You know the song well enough to be sure, or it is an instrumental. If unsure, leave it out.
+- Fits the house voice: nothing about getting rich, money flexing or luck (house rule: no hype). No Christmas or other religious-holiday songs, nothing that mocks a group, nothing political.
+
+Give each new song `title`, `artist`, `slots`, `fits`, `trend` (what the tracker said, with its date), `sources` (the URLs you opened) and `added`. Keep at most 20 songs: drop the oldest `added` first. Set `refreshed_on` to today. Commit only that file straight to main, on its own, before the post: `git add data/songs.json && git commit -m "Refresh song pool" && git push origin HEAD:main`. This never publishes anything: the publish action runs only when a `caption.txt` changes.
+
 ## 4. Render, check, look
 
 ```bash
@@ -61,7 +88,7 @@ Commit only the post folder.
 git add posts/$ID && git commit -m "Post $ID" && git push origin HEAD:main
 ```
 
-The "Publish to Instagram" GitHub Action posts it within a minute or two.
+The "Publish to Instagram" GitHub Action posts it within a minute or two. It cannot add the song: Instagram's API attaches music only to Reels, not to carousels.
 
 **mode = approval**
 
@@ -70,6 +97,7 @@ git checkout -b post/$ID
 git add posts/$ID && git commit -m "Post $ID" && git push -u origin post/$ID
 SHA=$(git rev-parse HEAD); REPO=ibrahimabid-jpg/msx-insta
 { echo "Merge to publish to Instagram (live about two minutes later). Close to skip."; echo;
+  echo "**Song** (add it in the Instagram app with Add music; a merge publishes without it):"; echo; sed 's/^/- /' posts/$ID/song.txt; echo;
   for f in posts/$ID/slide-*.jpg; do echo "<img src=\"https://raw.githubusercontent.com/$REPO/$SHA/$f\" width=\"360\">"; done;
   echo; echo '```'; cat posts/$ID/caption.txt; echo '```'; } > /tmp/pr_body.md
 gh api repos/$REPO/pulls -f title="Post: $ID" -f head="post/$ID" -f base=main -F body=@/tmp/pr_body.md --jq .html_url
@@ -92,4 +120,4 @@ gh api repos/ibrahimabid-jpg/msx-insta/issues -f title="Needs review: $ID" -f bo
 
 ## 8. Report
 
-End with three lines: what you posted (or why not), the commit or pull-request link, anything you were unsure of.
+End with three lines: what you posted (or why not) and its song, the commit or pull-request link, anything you were unsure of.

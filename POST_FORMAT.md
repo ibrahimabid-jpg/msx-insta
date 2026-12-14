@@ -8,6 +8,7 @@ A post is a folder: `posts/<YYYY-MM-DD>-<slot>/` holding
 | `post.json` | the agent writes it (format below) |
 | `slide-01.jpg`, `caption.txt`, `alt.txt` | `scripts/render_post.py` |
 | `factcheck.md` | the agent: every number not taken from the snapshot, with its source |
+| `song.txt` | the agent: the song to add in the Instagram app, plus a backup (`prompts/run_slot.md` step 3b) |
 | `published.json` | the GitHub Action, after Instagram accepts the post |
 
 See `posts/2026-12-10-closing-bell/post.json` for a complete example.
