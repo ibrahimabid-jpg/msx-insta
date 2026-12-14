@@ -1,0 +1,246 @@
+{
+  "id": "2026-12-14-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-14T09:25:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "14 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 13 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 starts Monday at its best close since 17 Nov.",
+          "ar": "مؤشر MSX 30 يبدأ الاثنين عند أعلى إغلاق منذ 17 نوفمبر"
+        },
+        {
+          "type": "subhead",
+          "en": "The index gained {market.change_pct|pct_abs} in Sunday's session.",
+          "ar": "ارتفع المؤشر {market.change_pct|pct_abs} في جلسة الأحد."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Sunday's close",
+          "label_ar": "إغلاق الأحد",
+          "note_en": "{market.change_pts|pts} points on the day"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Day change",
+              "label_ar": "التغير اليومي"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "market.trades",
+              "fmt": "int",
+              "label_en": "Trades",
+              "label_ar": "عدد الصفقات"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Three company disclosures, no new circulars, no dividend cut-offs or AGMs, oil a little firmer.",
+          "body_ar": "ثلاثة إفصاحات للشركات، ولا تعاميم جديدة، ولا توزيعات أو جمعيات عامة، والنفط أقوى قليلاً."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The index rose, but more securities fell",
+          "ar": "المؤشر ارتفع لكن الأوراق المتراجعة كانت أكثر"
+        },
+        {
+          "type": "text",
+          "en": "Breadth counts how many securities rose or fell across the whole market.",
+          "ar": "اتساع السوق هو عدد الأوراق المالية التي ارتفعت أو تراجعت في السوق كله."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.up",
+              "fmt": "int",
+              "tone": "up",
+              "label_en": "Rose",
+              "label_ar": "ارتفعت"
+            },
+            {
+              "ref": "market.down",
+              "fmt": "int",
+              "tone": "down",
+              "label_en": "Fell",
+              "label_ar": "تراجعت"
+            },
+            {
+              "ref": "market.unchanged",
+              "fmt": "int",
+              "label_en": "Unchanged",
+              "label_ar": "دون تغيير"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "How can both be true?",
+          "body_en": "MSX 30 tracks 30 companies, and bigger ones weigh more. Inside it, {indices.MSX30.up|int} rose and {indices.MSX30.down|int} fell, so the size of each move mattered more than the count.",
+          "body_ar": "يضم مؤشر MSX 30 ثلاثين شركة، وللشركات الأكبر وزن أكبر. داخل المؤشر ارتفع {indices.MSX30.up|int} سهماً وتراجع {indices.MSX30.down|int}، فكان حجم التحركات أهم من عددها."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Sunday's most traded",
+          "ar": "الأكثر تداولاً يوم الأحد"
+        },
+        {
+          "type": "table",
+          "title_en": "Top 5 by value traded",
+          "title_ar": "الأعلى من حيث قيمة التداول",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "{top.most_active_turnover[0].name_en} led with {top.most_active_turnover[0].turnover_omr|omr_m} traded and closed at {top.most_active_turnover[0].price_omr|omr_unit}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "New since Sunday's close",
+          "ar": "الجديد منذ إغلاق الأحد"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Salalah Mills",
+              "title_ar": "مطاحن صلالة",
+              "body_en": "Set up Salasil Trading and Distribution SPC, a wholly owned unit for its trading and distribution work."
+            },
+            {
+              "title_en": "A'Saffa Foods",
+              "title_ar": "الصفاء للأغذية",
+              "body_en": "Board approved the 2027 budget and five-year projections."
+            },
+            {
+              "title_en": "Liva Group",
+              "title_ar": "مجموعة ليفا",
+              "body_en": "Board approved the group's 2027 operations plan."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: wholly owned subsidiary",
+          "body_en": "A separate company that another company owns outright. Salalah Mills says the new unit clarifies responsibilities and supports good governance.",
+          "body_ar": "شركة مستقلة تملكها شركة أخرى بالكامل. وتقول مطاحن صلالة إن الخطوة توضّح المسؤوليات وتدعم مبادئ الحوكمة."
+        },
+        {
+          "type": "note",
+          "en": "From company disclosures on MSX, published 14 Dec 2026. No new MSX circulars since 10 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Also on the radar today",
+          "ar": "أيضاً على رادار اليوم"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Dividends",
+              "title_ar": "التوزيعات",
+              "body_en": "No dividend cut-off (record) dates fall today on MSX's dividends list."
+            },
+            {
+              "title_en": "General meetings",
+              "title_ar": "الجمعيات العامة",
+              "body_en": "None today. Next on the FSA list: Oman Oil Marketing, 22 Dec."
+            }
+          ]
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.brent.value",
+          "fmt": "num1",
+          "prefix": "$",
+          "label_en": "Brent crude, per barrel",
+          "label_ar": "خام برنت، دولار للبرميل",
+          "note_en": "Early Monday, rebounding from a four-month low"
+        },
+        {
+          "type": "callout",
+          "title_en": "Why oil matters here",
+          "body_en": "Oil and gas are a big part of Oman's economy and state revenue, so investors here watch oil prices closely.",
+          "body_ar": "يشكّل النفط والغاز جزءاً كبيراً من اقتصاد عُمان وإيرادات الدولة، لذا يتابع المستثمرون هنا أسعار النفط عن كثب."
+        },
+        {
+          "type": "note",
+          "en": "Brent: Trading Economics, 08:05 Muscat time. Meetings: Financial Services Authority."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "MSX 30 starts Monday at {market.msx30|index}, its highest close since 17 Nov, after gaining {market.change_pct|pct_abs} on Sunday.\n\nThe twist: across the market, {market.down|int} securities fell and {market.up|int} rose. In MSX 30, bigger companies weigh more, so a few large moves can outweigh many small ones.\n\nOvernight, Salalah Mills set up a wholly owned trading unit, and A'Saffa Foods and Liva Group approved their 2027 plans. No dividend cut-offs or AGMs today. Brent was near ${extra.brent.value|num1} a barrel early this morning.\n\nShould we explain how MSX 30 decides each company's weight?\n\nيبدأ مؤشر MSX 30 تداولات الاثنين عند {market.msx30|index}، وهو أعلى إغلاق منذ 17 نوفمبر، بعد ارتفاعه {market.change_pct|pct_abs} يوم الأحد، رغم تراجع {market.down|int} ورقة مالية مقابل ارتفاع {market.up|int}.\n\nSource: Muscat Stock Exchange, 13 Dec 2026. Brent: Trading Economics. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط #BeforeTheBell",
+  "alt_text": "Halwa & Holdings before-the-bell card for 14 December 2026: MSX 30 last closed at {market.msx30|index}, up {market.change_pct|pct_abs}, with market breadth, the most traded stocks, overnight company disclosures, today's calendar and the Brent oil price."
+}
