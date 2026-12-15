@@ -1,0 +1,202 @@
+{
+  "id": "2026-12-15-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-15T09:25:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "15 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 14 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 heads into Tuesday after three straight gains.",
+          "ar": "مؤشر MSX 30 يدخل جلسة الثلاثاء بعد ثلاث جلسات ارتفاع متتالية"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Monday's close",
+          "label_ar": "إغلاق الاثنين",
+          "note_en": "{market.change_pts|pts} points, the largest of the three gains"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Monday",
+              "label_ar": "الاثنين"
+            },
+            {
+              "ref": "extra.streak.gain_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Since Wednesday",
+              "label_ar": "منذ الأربعاء"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "One new notice from a listed fund, no new circulars, no dividend cut-offs or AGMs, a wage headline, and oil a little softer.",
+          "body_ar": "إشعار جديد من صندوق مدرج، ولا تعاميم جديدة، ولا توزيعات أو جمعيات عامة اليوم، وخبر عن الأجور، والنفط أضعف قليلاً."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Three steps up since Wednesday's dip",
+          "ar": "ثلاث خطوات صعوداً منذ تراجع الأربعاء"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 close, day by day",
+          "title_ar": "إغلاق المؤشر يوماً بيوم",
+          "from": "extra.streak.series",
+          "fmt": "index",
+          "show": "all",
+          "height": 360
+        },
+        {
+          "type": "text",
+          "en": "Over the three sessions the index added {extra.streak.gain_pts|pts} points, or {extra.streak.gain_pct|pct_abs}.",
+          "ar": "خلال الجلسات الثلاث أضاف المؤشر {extra.streak.gain_pts|pts} نقطة، أي {extra.streak.gain_pct|pct_abs}."
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: winning streak",
+          "body_en": "A run of sessions that each close higher than the one before. It describes the past, not the next session.",
+          "body_ar": "سلسلة جلسات يغلق كل منها أعلى من سابقتها. وهي تصف ما مضى، لا ما ستكون عليه الجلسة التالية."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "New since Monday's close",
+          "ar": "الجديد منذ إغلاق الاثنين"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Jabal Real Estate Investment Fund",
+              "title_ar": "صندوق جبل للاستثمار العقاري",
+              "body_en": "Called an extraordinary and an ordinary general meeting for 29 Dec, online. If too few holders attend, they move to 30 Dec."
+            },
+            {
+              "title_en": "On the agenda",
+              "title_ar": "جدول الأعمال",
+              "body_en": "Issuing new units in a secondary public offering to fund property purchases, plus related-party deals."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: secondary public offering",
+          "body_en": "An already-listed company or fund offers new shares or units to the public to raise money. Holders who do not take part own a smaller slice afterwards.",
+          "body_ar": "تطرح شركة أو صندوق مدرج أصلاً أسهماً أو وحدات جديدة للجمهور لجمع أموال، ومن لا يشارك من المالكين تصبح حصته أصغر بعد ذلك."
+        },
+        {
+          "type": "note",
+          "en": "From the fund's meeting notice on MSX, 15 Dec 2026. No new MSX circulars since Monday's close."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Oman's headline: a wider minimum wage",
+          "ar": "خبر اقتصادي: توسيع الحد الأدنى للأجور"
+        },
+        {
+          "type": "text",
+          "en": "Oman will extend the minimum wage to both the public and private sectors, the Ministry of Labour's undersecretary said on Monday.",
+          "ar": "أعلن وكيل وزارة العمل يوم الاثنين أن سلطنة عُمان ستوسّع الحد الأدنى للأجور ليشمل القطاعين العام والخاص."
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "What comes next",
+              "title_ar": "الخطوة التالية",
+              "body_en": "Cabinet-approved proposals go to the Joint Dialogue Committee on 30 Dec. The new minimum wage is to be announced after that."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Why investors watch it",
+          "body_en": "Wages are a cost for every listed company, so pay rules can matter for profits. No new figure has been announced yet.",
+          "body_ar": "الأجور تكلفة على كل شركة مدرجة، لذا قد تؤثر قواعد الأجور في أرباحها. ولم يُعلن أي رقم جديد بعد."
+        },
+        {
+          "type": "note",
+          "en": "Source: Times of Oman, 14 Dec 2026."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The rest of today's watch list",
+          "ar": "بقية قائمة المتابعة اليوم"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Dividends",
+              "title_ar": "التوزيعات",
+              "body_en": "No dividend cut-off (record) dates fall today on MSX's dividends list."
+            },
+            {
+              "title_en": "General meetings",
+              "title_ar": "الجمعيات العامة",
+              "body_en": "None today. Next on the FSA list: Oman Oil Marketing, 22 Dec."
+            }
+          ]
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.brent.value",
+          "fmt": "num1",
+          "prefix": "$",
+          "label_en": "Brent crude, per barrel",
+          "label_ar": "خام برنت، دولار للبرميل",
+          "note_en": "Early Tuesday, a little lower on worries about extra supply in 2027"
+        },
+        {
+          "type": "note",
+          "en": "Brent: HDFC Sky, 15 Dec. Meetings: Financial Services Authority."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Three up days in a row: MSX 30 closed Monday at {market.msx30|index}, up {market.change_pct|pct_abs}, and each day's rise was bigger than the one before.\n\nSince Wednesday's dip the index has added {extra.streak.gain_pct|pct_abs}. A streak describes the past, not the next session.\n\nNew this morning: Jabal Real Estate Investment Fund called meetings for 29 Dec to vote on issuing new units in a secondary public offering. Oman also plans to extend the minimum wage to the public and private sectors. No dividend cut-offs or AGMs today, and Brent was near ${extra.brent.value|num1} a barrel early today.\n\nDo you read the meeting agendas of the companies and funds you own?\n\nارتفع مؤشر MSX 30 للجلسة الثالثة على التوالي وأغلق يوم الاثنين عند {market.msx30|index}، بزيادة {market.change_pct|pct_abs}. ودعا صندوق جبل للاستثمار العقاري إلى اجتماعين في 29 ديسمبر للتصويت على إصدار وحدات جديدة عبر اكتتاب عام ثانوي.\n\nSource: Muscat Stock Exchange, 14 Dec 2026. Brent: HDFC Sky. Minimum wage: Times of Oman. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط #BeforeTheBell",
+  "alt_text": "Halwa & Holdings before-the-bell card for 15 December 2026: MSX 30 closed Monday at {market.msx30|index} after three straight gains, with a five-day line chart, Jabal Real Estate Investment Fund's meeting notice, Oman's minimum wage news, today's calendar and the Brent oil price."
+}
