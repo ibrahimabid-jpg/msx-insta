@@ -1,0 +1,240 @@
+{
+  "id": "2026-12-15-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-15T16:05:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "15 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 rose for a fourth straight session.",
+          "ar": "مؤشر MSX 30 يرتفع للجلسة الرابعة على التوالي"
+        },
+        {
+          "type": "subhead",
+          "en": "Of {market.traded_securities|int} securities traded, {market.up|int} rose, {market.down|int} fell and {market.unchanged|int} were flat.",
+          "ar": "من {market.traded_securities|int} ورقة مالية متداولة، ارتفعت {market.up|int} وانخفضت {market.down|int} واستقرت {market.unchanged|int}."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points on Tuesday"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Day change",
+              "label_ar": "التغير اليومي"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "market.trades",
+              "fmt": "int",
+              "label_en": "Trades",
+              "label_ar": "عدد الصفقات"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "In one line",
+          "body_en": "Services led the sectors, up {indices.SINSI.change_pct|pct_abs}. Power firms led the gainers.",
+          "body_ar": "تصدّر قطاع الخدمات بارتفاع {indices.SINSI.change_pct|pct_abs}، وقادت شركات الكهرباء الأكثر ارتفاعاً."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Power companies led the gainers",
+          "ar": "شركات الكهرباء تتصدّر الأكثر ارتفاعاً"
+        },
+        {
+          "type": "bars",
+          "title_en": "Biggest gainers",
+          "title_ar": "الأكثر ارتفاعاً",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "SMN Power Holding",
+              "label_ar": "{top.gainers.SMNP.name_ar|text}",
+              "ref": "top.gainers.SMNP.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{top.gainers.DGEN.name_en|text}",
+              "label_ar": "{top.gainers.DGEN.name_ar|text}",
+              "ref": "top.gainers.DGEN.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{top.gainers.BATP.name_en|text}",
+              "label_ar": "{top.gainers.BATP.name_ar|text}",
+              "ref": "top.gainers.BATP.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title_en": "Biggest fallers",
+          "title_ar": "الأكثر انخفاضاً",
+          "from": "top.losers",
+          "n": 3,
+          "field": "change_pct",
+          "fmt": "pct",
+          "toned": true,
+          "diverging": false
+        },
+        {
+          "type": "callout",
+          "title_en": "Read the turnover too",
+          "body_en": "No MSX disclosure explains these moves. {top.losers.TFCI.name_en} fell on just {top.losers.TFCI.turnover_omr|omr_round} of trades, and {top.losers.BACS.name_en} on {top.losers.BACS.turnover_omr|omr_round}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Where the money went",
+          "ar": "أين تركزت السيولة"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "{top.most_active_turnover.BKMB.name_en} closed unchanged, yet {top.most_active_turnover.BKMB.turnover_omr|omr_m} changed hands. Busy trading does not always move a price."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Services led the sectors",
+          "ar": "قطاع الخدمات يتصدّر القطاعات"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "What is a sector index?",
+          "body_en": "It tracks one part of the market, such as banks and finance firms (Financial), so you can see which part moved.",
+          "body_ar": "يتتبع مؤشر القطاع جزءاً واحداً من السوق، مثل البنوك وشركات التمويل (القطاع المالي)، لتعرف أي جزء تحرّك."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Four up days, after a dip",
+          "ar": "أربع جلسات صعود بعد تراجع"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 close, last six sessions",
+          "title_ar": "إغلاق المؤشر في آخر ست جلسات",
+          "from": "extra.recent.series",
+          "fmt": "index",
+          "show": "extremes",
+          "height": 400
+        },
+        {
+          "type": "callout",
+          "title_en": "Keep it in context",
+          "body_en": "Highest close since {extra.last_higher_close.label_en|text}, yet still {extra.from_ytd_high.value|pct_abs} below the {extra.from_ytd_high.label_en|text} peak. A streak shows what happened, not what comes next.",
+          "body_ar": "أعلى إغلاق منذ {extra.last_higher_close.label_ar|text}، لكنه لا يزال أدنى من ذروة {extra.from_ytd_high.label_ar|text} بنسبة {extra.from_ytd_high.value|pct_abs}. سلسلة الارتفاع تصف ما حدث، لا ما سيأتي."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "MSX 30 rose for a fourth straight session on Tuesday, closing at {market.msx30|index}, up {market.change_pct|pct_abs}. That is its highest close since {extra.last_higher_close.label_en|text}.\n\n{market.up|int} securities rose and {market.down|int} fell. Power companies took four of the top five gainer spots, though no MSX disclosure explains the moves. {top.most_active_turnover[0].name_en} drew the most money, {top.most_active_turnover[0].turnover_omr|omr_m}.\n\nA streak shows what happened, not what comes next. Do you check the longer chart when you see one?\n\nأغلق مؤشر MSX 30 عند {market.msx30|index} يوم الثلاثاء، مرتفعاً {market.change_pct|pct_abs} للجلسة الرابعة على التوالي، في أعلى إغلاق له منذ {extra.last_higher_close.label_ar|text}. ارتفعت {market.up|int} ورقة مالية وانخفضت {market.down|int}.\n\nSource: Muscat Stock Exchange, 15 Dec 2026. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #ClosingBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings closing-bell card: MSX 30 closed at {market.msx30|index}, up {market.change_pct|pct_abs}, its fourth straight gain, with top gainers led by power companies, fallers, most traded stocks, sector moves and a six-session chart."
+}
