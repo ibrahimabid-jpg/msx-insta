@@ -1,0 +1,254 @@
+{
+  "id": "2026-12-16-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-16T15:58:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "16 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "A fifth straight gain for MSX 30, but a small one.",
+          "ar": "مكسب خامس على التوالي لمؤشر MSX 30، لكنه صغير"
+        },
+        {
+          "type": "subhead",
+          "en": "Of {market.traded_securities|int} securities traded, {market.up|int} rose, {market.down|int} fell and {market.unchanged|int} were flat.",
+          "ar": "من {market.traded_securities|int} ورقة مالية متداولة، ارتفعت {market.up|int} وانخفضت {market.down|int} واستقرت {market.unchanged|int}."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points on Wednesday"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Day change",
+              "label_ar": "التغير اليومي"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "market.trades",
+              "fmt": "int",
+              "label_en": "Trades",
+              "label_ar": "عدد الصفقات"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "In one line",
+          "body_en": "Services and Industry rose, Financial slipped, and Oman Telecom drew the most money.",
+          "body_ar": "ارتفع قطاعا الخدمات والصناعة، وتراجع القطاع المالي، واستقطبت العمانية للاتصالات أعلى قيمة تداول."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Five gains in a row, each a different size",
+          "ar": "خمس جلسات ارتفاع متتالية بأحجام مختلفة"
+        },
+        {
+          "type": "bars",
+          "title_en": "MSX 30 change, day by day",
+          "title_ar": "تغير مؤشر MSX 30 يوماً بيوم",
+          "toned": true,
+          "diverging": false,
+          "items": [
+            {
+              "label_en": "{extra.streak.days[0].label_en|text}",
+              "label_ar": "{extra.streak.days[0].label_ar|text}",
+              "ref": "extra.streak.days[0].change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{extra.streak.days[1].label_en|text}",
+              "label_ar": "{extra.streak.days[1].label_ar|text}",
+              "ref": "extra.streak.days[1].change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{extra.streak.days[2].label_en|text}",
+              "label_ar": "{extra.streak.days[2].label_ar|text}",
+              "ref": "extra.streak.days[2].change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{extra.streak.days[3].label_en|text}",
+              "label_ar": "{extra.streak.days[3].label_ar|text}",
+              "ref": "extra.streak.days[3].change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{extra.streak.days[4].label_en|text}",
+              "label_ar": "{extra.streak.days[4].label_ar|text}",
+              "ref": "extra.streak.days[4].change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Keep it in context",
+          "body_en": "Together they added {extra.five_session.value|pct_abs}. Highest close since {extra.last_higher_close.label_en|text}, yet still {extra.from_ytd_high.value|pct_abs} below the {extra.from_ytd_high.label_en|text} peak.",
+          "body_ar": "أضافت الجلسات الخمس معاً {extra.five_session.value|pct_abs}. أعلى إغلاق منذ {extra.last_higher_close.label_ar|text}، لكنه لا يزال أدنى من ذروة {extra.from_ytd_high.label_ar|text} بنسبة {extra.from_ytd_high.value|pct_abs}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Who moved the most",
+          "ar": "الأكثر ارتفاعاً والأكثر انخفاضاً"
+        },
+        {
+          "type": "bars",
+          "title_en": "Biggest gainers",
+          "title_ar": "الأكثر ارتفاعاً",
+          "from": "top.gainers",
+          "n": 3,
+          "field": "change_pct",
+          "fmt": "pct",
+          "toned": true
+        },
+        {
+          "type": "bars",
+          "title_en": "Biggest fallers",
+          "title_ar": "الأكثر انخفاضاً",
+          "from": "top.losers",
+          "n": 3,
+          "field": "change_pct",
+          "fmt": "pct",
+          "toned": true,
+          "diverging": false
+        },
+        {
+          "type": "callout",
+          "title_en": "Read the turnover too",
+          "body_en": "No MSX disclosure explains these moves. Three came on very little trading: {top.gainers.CMII.name_en} ({top.gainers.CMII.turnover_omr|omr_round}), {top.gainers.OFCI.name_en} ({top.gainers.OFCI.turnover_omr|omr_round}) and {top.losers.OPCI.name_en} ({top.losers.OPCI.turnover_omr|omr_round})."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Where the money went",
+          "ar": "أين تركزت السيولة"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "These five drew {extra.top5_value_share.value|pct_abs} of the {market.turnover_omr|omr_m} traded on MSX today: a few names took most of the money."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Financial was the only sector to slip",
+          "ar": "القطاع المالي الوحيد الذي تراجع"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "On the radar",
+          "body_en": "MSX named {extra.shariah_list.value|int} Shariah-compliant companies and funds for the third quarter, each with a purification amount: the slice of income from non-compliant sources that some investors give away.",
+          "body_ar": "أعلنت بورصة مسقط قائمة {extra.shariah_list.value|int} شركة وصندوقاً متوافقة مع الشريعة للربع الثالث، مع نسبة التطهير لكلٍّ منها، وهي حصة الدخل من مصادر غير متوافقة التي يتبرع بها بعض المستثمرين."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "MSX 30 rose for a fifth straight session on Wednesday, but only just: up {market.change_pct|pct_abs} to {market.msx30|index}, its highest close since {extra.last_higher_close.label_en|text}.\n\n{market.up|int} securities rose and {market.down|int} fell. Services and Industry gained while Financial slipped. {top.most_active_turnover[0].name_en} drew the most money, {top.most_active_turnover[0].turnover_omr|omr_m}.\n\nThe five rising sessions added {extra.five_session.value|pct_abs} in all, and today's step was the smallest. Do you look at the size of a move, or just its direction?\n\nارتفع مؤشر MSX 30 للجلسة الخامسة على التوالي يوم الأربعاء، لكن بنسبة {market.change_pct|pct_abs} فقط، ليغلق عند {market.msx30|index}، في أعلى إغلاق له منذ {extra.last_higher_close.label_ar|text}. ارتفعت {market.up|int} ورقة مالية وانخفضت {market.down|int}.\n\nSource: Muscat Stock Exchange, 16 Dec 2026. Shariah list: MSX Circular 52/2026. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #ClosingBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings closing-bell card: MSX 30 closed at {market.msx30|index}, up {market.change_pct|pct_abs}, its fifth straight gain, with each day's change in the streak, top gainers and fallers, most traded stocks, sector moves and MSX's new Shariah-compliant list."
+}
