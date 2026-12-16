@@ -1,0 +1,330 @@
+{
+  "id": "2026-12-16-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-16T09:35:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "16 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 15 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: results, bonus shares and new bonds.",
+          "ar": "قبل الافتتاح: نتائج وأسهم منحة وسندات جديدة"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Tuesday's close",
+          "label_ar": "إغلاق الثلاثاء",
+          "note_en": "{market.change_pts|pts} points on the day"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Tuesday",
+              "label_ar": "الثلاثاء"
+            },
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December so far",
+              "label_ar": "منذ بداية ديسمبر"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Two results, Majan College's bonus shares, a zakat list from MSX, two government bonds opening, and oil a little firmer.",
+          "body_ar": "نتيجتان ماليتان، وأسهم منحة لكلية مجان، وقائمة الزكاة من البورصة، وطرح سندات حكومية، والنفط أعلى قليلاً."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Two sets of results this morning",
+          "ar": "نتائج مالية لشركتين هذا الصباح"
+        },
+        {
+          "type": "table",
+          "title_en": "Net profit, initial and unaudited",
+          "title_ar": "صافي الربح، أولي وغير مدقق",
+          "columns": [
+            {
+              "label": "Company"
+            },
+            {
+              "label": "Period"
+            },
+            {
+              "label": "Profit",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Sahara Hospitality",
+                "ar": "ضيافة الصحراء"
+              },
+              "Year to Nov",
+              {
+                "ref": "extra.sahs.net_profit",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.sahs.net_profit_chg_pct",
+                "fmt": "pct",
+                "tone": "auto",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Majan College, group",
+                "ar": "كلية مجان، المجمعة"
+              },
+              "Sep to Nov",
+              {
+                "ref": "extra.bacs.net_profit_consolidated",
+                "fmt": "omr_k"
+              },
+              {
+                "ref": "extra.bacs.net_profit_consolidated_chg_pct",
+                "fmt": "pct",
+                "tone": "auto",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Majan College, parent only",
+                "ar": "كلية مجان، المنفردة"
+              },
+              "Sep to Nov",
+              {
+                "ref": "extra.bacs.net_profit_standalone",
+                "fmt": "omr_k"
+              },
+              {
+                "ref": "extra.bacs.net_profit_standalone_chg_pct",
+                "fmt": "pct",
+                "tone": "auto",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: group vs parent only",
+          "body_en": "Parent-only (standalone) figures cover the listed company alone. Group (consolidated) figures add the companies it controls.",
+          "body_ar": "الأرقام المنفردة تخص الشركة المدرجة وحدها، أما المجمعة فتضيف إليها الشركات التابعة التي تسيطر عليها."
+        },
+        {
+          "type": "note",
+          "en": "Sahara's revenue fell {extra.sahs.revenue_chg_pct|pct_abs} to {extra.sahs.revenue|omr_m}. From company disclosures on MSX, 16 Dec 2026."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Majan College's bonus shares are listed from today",
+          "ar": "إدراج أسهم المنحة لكلية مجان اعتباراً من اليوم"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.bacs.bonus_shares",
+          "fmt": "num",
+          "label_en": "New bonus shares",
+          "label_ar": "أسهم المنحة الجديدة",
+          "note_en": "{extra.bacs.bonus_pct|pct_abs} more shares than before"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.bacs.shares_before",
+              "fmt": "num",
+              "label_en": "Shares before",
+              "label_ar": "الأسهم قبل الزيادة"
+            },
+            {
+              "ref": "extra.bacs.shares_after",
+              "fmt": "num",
+              "label_en": "Shares from today",
+              "label_ar": "الأسهم اعتباراً من اليوم"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: bonus shares",
+          "body_en": "Free new shares for existing shareholders, in proportion to what they own. The company is no bigger, so each share is a smaller slice.",
+          "body_ar": "أسهم جديدة مجانية للمساهمين الحاليين بنسبة ما يملكونه. حجم الشركة لا يتغير، لذا تصبح حصة كل سهم أصغر."
+        },
+        {
+          "type": "note",
+          "en": "MSX decision 171/2026, effective 16 Dec. Shareholders approved the bonus at the AGM on 10 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Oman's headline: two government bonds open today",
+          "ar": "خبر اقتصادي: سندات حكومية جديدة اليوم"
+        },
+        {
+          "type": "table",
+          "title_en": "Government Development Bonds",
+          "title_ar": "سندات التنمية الحكومية",
+          "columns": [
+            {
+              "label": "Issue"
+            },
+            {
+              "label": "Size",
+              "align": "right"
+            },
+            {
+              "label": "Term",
+              "align": "right"
+            },
+            {
+              "label": "Coupon",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "No. 86",
+                "ar": "الإصدار 86"
+              },
+              {
+                "ref": "extra.gdb.issue86_omr",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.gdb.issue86_years",
+                "fmt": "int",
+                "suffix": " years"
+              },
+              {
+                "ref": "extra.gdb.issue86_coupon_pct",
+                "fmt": "pct_abs",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "No. 87",
+                "ar": "الإصدار 87"
+              },
+              {
+                "ref": "extra.gdb.issue87_omr",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.gdb.issue87_years",
+                "fmt": "int",
+                "suffix": " years"
+              },
+              {
+                "ref": "extra.gdb.issue87_coupon_pct",
+                "fmt": "pct_abs",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Bids close on 22 Dec and the auction is on 23 Dec. After that, the bonds can trade on MSX.",
+          "ar": "يُغلق الاكتتاب في 22 ديسمبر والمزاد في 23 ديسمبر، ثم يمكن تداولها في البورصة."
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: coupon",
+          "body_en": "The fixed interest a bond pays each year, as a share of its face value. These two pay it twice a year.",
+          "body_ar": "الفائدة الثابتة التي يدفعها السند سنوياً كنسبة من قيمته الاسمية، وتُدفع هنا على دفعتين."
+        },
+        {
+          "type": "note",
+          "en": "Source: Times of Oman, citing the Central Bank of Oman, 16 Dec 2026."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The rest of today's watch list",
+          "ar": "بقية قائمة المتابعة اليوم"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Zakat list",
+              "title_ar": "قائمة الزكاة",
+              "body_en": "MSX published the zakat amounts for listed shares and fund units, based on third-quarter accounts and AAOIFI standards."
+            },
+            {
+              "title_en": "Dividends and meetings",
+              "title_ar": "التوزيعات والجمعيات العامة",
+              "body_en": "No dividend cut-off dates or general meetings today. Next on the FSA list: Oman Oil Marketing, 22 Dec."
+            }
+          ]
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.brent.value",
+          "fmt": "num1",
+          "prefix": "$",
+          "label_en": "Brent crude, per barrel",
+          "label_ar": "خام برنت، دولار للبرميل",
+          "note_en": "Early Wednesday, a small rebound after oil's four-month low on Tuesday"
+        },
+        {
+          "type": "note",
+          "en": "Brent: Reuters, early 16 Dec. Zakat: MSX circular 51/2026. Meetings: Financial Services Authority."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "MSX 30 is up {periods.month.change_pct|pct_abs} so far in December. It closed Tuesday at {market.msx30|index}, up {market.change_pct|pct_abs}.\n\nNew this morning: Sahara Hospitality's full-year profit fell {extra.sahs.net_profit_chg_pct|pct_abs}. Majan College's quarterly profit rose {extra.bacs.net_profit_consolidated_chg_pct|pct_abs} for the group but fell {extra.bacs.net_profit_standalone_chg_pct|pct_abs} for the parent alone, and its new bonus shares are listed from today. MSX also published its zakat list for listed shares.\n\nTwo Government Development Bonds open for subscription today, with coupons of {extra.gdb.issue86_coupon_pct|pct_abs} and {extra.gdb.issue87_coupon_pct|pct_abs}. No dividend cut-offs or AGMs today, and Brent was near ${extra.brent.value|num1} a barrel early this morning.\n\nWhich should we explain next: bonus shares, zakat on shares, or how government bonds work?\n\nارتفع مؤشر MSX 30 بنسبة {periods.month.change_pct|pct_abs} منذ بداية ديسمبر، وأغلق يوم الثلاثاء عند {market.msx30|index}. وجديد اليوم: نتائج ضيافة الصحراء وكلية مجان، وإدراج أسهم المنحة لكلية مجان، وقائمة الزكاة من بورصة مسقط، وطرح إصدارين من سندات التنمية الحكومية للاكتتاب.\n\nSource: Muscat Stock Exchange, close of 15 Dec 2026, and company disclosures. Bonds: Times of Oman. Brent: Reuters. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط #BeforeTheBell",
+  "alt_text": "Halwa & Holdings before-the-bell card for 16 Dec 2026: MSX 30's Tuesday close of {market.msx30|index}, results from Sahara Hospitality and Majan College, Majan College's bonus share listing, two new Government Development Bonds, MSX's zakat list and the Brent oil price."
+}
