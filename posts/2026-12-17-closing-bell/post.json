@@ -1,0 +1,321 @@
+{
+  "id": "2026-12-17-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-17T16:25:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "17 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 slips after five straight gains.",
+          "ar": "مؤشر MSX 30 يتراجع بعد خمس جلسات من الارتفاع"
+        },
+        {
+          "type": "subhead",
+          "en": "Of {market.traded_securities|int} securities traded, {market.up|int} rose, {market.down|int} fell and {market.unchanged|int} were flat.",
+          "ar": "من {market.traded_securities|int} ورقة مالية متداولة، ارتفعت {market.up|int} وانخفضت {market.down|int} واستقرت {market.unchanged|int}."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points on Thursday"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Day change",
+              "label_ar": "التغير اليومي"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "market.trades",
+              "fmt": "int",
+              "label_en": "Trades",
+              "label_ar": "عدد الصفقات"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "In one line",
+          "body_en": "Heavy trading, one stock took the biggest slice of the money, and only the Financial sector index rose.",
+          "body_ar": "تداولات نشطة، واستحوذ سهم واحد على الحصة الأكبر من السيولة، والقطاع المالي وحده ارتفع."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Five up days, then a dip",
+          "ar": "خمس جلسات ارتفاع، ثم تراجع"
+        },
+        {
+          "type": "bars",
+          "title_en": "MSX 30 change, day by day",
+          "title_ar": "تغير مؤشر MSX 30 يوماً بيوم",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "{extra.run.days[0].label_en|text}",
+              "label_ar": "{extra.run.days[0].label_ar|text}",
+              "ref": "extra.run.days[0].change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{extra.run.days[1].label_en|text}",
+              "label_ar": "{extra.run.days[1].label_ar|text}",
+              "ref": "extra.run.days[1].change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{extra.run.days[2].label_en|text}",
+              "label_ar": "{extra.run.days[2].label_ar|text}",
+              "ref": "extra.run.days[2].change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{extra.run.days[3].label_en|text}",
+              "label_ar": "{extra.run.days[3].label_ar|text}",
+              "ref": "extra.run.days[3].change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{extra.run.days[4].label_en|text}",
+              "label_ar": "{extra.run.days[4].label_ar|text}",
+              "ref": "extra.run.days[4].change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{extra.run.days[5].label_en|text}",
+              "label_ar": "{extra.run.days[5].label_ar|text}",
+              "ref": "market.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Zoom out to the week",
+          "body_en": "Even after today, MSX 30 ended the week {extra.week.value|pct_abs} above last Thursday's close of {extra.week.from_close|index}.",
+          "body_ar": "رغم تراجع اليوم، أنهى المؤشر الأسبوع أعلى بنسبة {extra.week.value|pct_abs} من إغلاق الخميس الماضي البالغ {extra.week.from_close|index}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "One stock took almost a quarter of the money",
+          "ar": "سهم واحد استحوذ على نحو ربع السيولة"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.oqbi_share.value",
+          "fmt": "pct_abs",
+          "label_en": "OQ Base Industries' share of all MSX trading",
+          "label_ar": "حصة أوكيو للصناعات الأساسية من إجمالي التداول",
+          "note_en": "{top.most_active_turnover.OQBI.turnover_omr|omr_m} of {market.turnover_omr|omr_m} traded today"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "top.most_active_turnover.OQBI.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Price change",
+              "label_ar": "تغير السعر"
+            },
+            {
+              "ref": "top.most_active_turnover.OQBI.volume",
+              "fmt": "num",
+              "label_en": "Shares traded",
+              "label_ar": "الأسهم المتداولة"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Why did it fall?",
+          "body_en": "No MSX disclosure explains the move. Heavy trading shows that many shares changed hands, not why.",
+          "body_ar": "لا يوجد إفصاح في بورصة مسقط يفسر هذه الحركة. كثافة التداول تُظهر أن أسهماً كثيرة انتقلت من يد إلى يد، لا سبب ذلك."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Busiest MSX 30 trading since {extra.last_busier.label_en|text}",
+          "ar": "أعلى قيمة تداول لأسهم MSX 30 منذ {extra.last_busier.label_ar|text}"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "MSX 30 stocks traded {indices.MSX30.turnover_omr|omr_m} today, the most since {extra.last_busier.label_en|text}. Four of these five fell."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Who moved the most",
+          "ar": "الأكثر ارتفاعاً والأكثر انخفاضاً"
+        },
+        {
+          "type": "bars",
+          "title_en": "Biggest gainers",
+          "title_ar": "الأكثر ارتفاعاً",
+          "toned": true,
+          "diverging": false,
+          "items": [
+            {
+              "label_en": "{top.gainers.MCDE.name_en}",
+              "label_ar": "{top.gainers.MCDE.name_ar}",
+              "ref": "top.gainers.MCDE.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{top.gainers.OFBS.name_en} (bond)",
+              "label_ar": "{top.gainers.OFBS.name_ar}",
+              "ref": "top.gainers.OFBS.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{top.gainers.OUIC.name_en}",
+              "label_ar": "{top.gainers.OUIC.name_ar}",
+              "ref": "top.gainers.OUIC.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title_en": "Biggest fallers",
+          "title_ar": "الأكثر انخفاضاً",
+          "from": "top.losers",
+          "n": 3,
+          "field": "change_pct",
+          "fmt": "pct",
+          "toned": true,
+          "diverging": false
+        },
+        {
+          "type": "callout",
+          "title_en": "Read the turnover too",
+          "body_en": "No disclosure explains these. Tiny trades, under OMR 5,000, except Almaha.",
+          "body_ar": "لا إفصاح يفسرها، وجاءت كلها على تداولات ضئيلة دون 5,000 ريال، عدا المها."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Only Financial ended higher",
+          "ar": "القطاع المالي وحده أغلق مرتفعاً"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Look beneath the index",
+          "body_en": "Financial rose even though Bank Muscat, the most traded bank, fell {top.most_active_turnover.BKMB.change_pct|pct_abs}. One stock rarely tells a whole sector's story.",
+          "body_ar": "ارتفع القطاع المالي رغم تراجع بنك مسقط، البنك الأكثر تداولاً، بنسبة {top.most_active_turnover.BKMB.change_pct|pct_abs}. نادراً ما يروي سهم واحد قصة قطاع كامل."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for Sunday's open",
+      "follow_ar": "تابعنا لافتتاح الأحد"
+    }
+  ],
+  "caption": "MSX 30's five-day rise ended on Thursday: down {market.change_pct|pct_abs} to {market.msx30|index}, as MSX 30 stocks saw their busiest trading since {extra.last_busier.label_en|text}.\n\n{market.down|int} securities fell and {market.up|int} rose. {top.most_active_turnover[0].name_en} drew {extra.oqbi_share.value|pct_abs} of all money traded and fell {top.most_active_turnover[0].change_pct|pct_abs}; no MSX disclosure explains the move. Financial was the only sector index to rise.\n\nEven after today, MSX 30 ended the week {extra.week.value|pct_abs} higher. When a run ends, do you look at the day or the week?\n\nأنهى مؤشر MSX 30 سلسلة ارتفاع استمرت خمس جلسات، متراجعاً {market.change_pct|pct_abs} يوم الخميس إلى {market.msx30|index}، مع أعلى قيمة تداول لأسهم المؤشر منذ {extra.last_busier.label_ar|text}. واستحوذت أوكيو للصناعات الأساسية على {extra.oqbi_share.value|pct_abs} من قيمة التداول. ورغم تراجع اليوم، ارتفع المؤشر {extra.week.value|pct_abs} خلال الأسبوع.\n\nSource: Muscat Stock Exchange, 17 Dec 2026. Education, not investment advice.\n\n#MSX #MSX30 #MuscatStockExchange #OmanInvesting #Oman #ClosingBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings closing-bell card: MSX 30 closed at {market.msx30|index}, down {market.change_pct|pct_abs}, ending a five-day rise, with each day's change, OQ Base Industries' share of trading, the most traded stocks, top gainers and fallers, and sector moves."
+}
