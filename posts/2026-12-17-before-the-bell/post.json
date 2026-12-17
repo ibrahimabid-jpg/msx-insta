@@ -1,0 +1,212 @@
+{
+  "id": "2026-12-17-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-17T09:40:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "17 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 16 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: a bank bond lists and oil climbs.",
+          "ar": "قبل الافتتاح: إدراج سندات بنكية وصعود النفط"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Wednesday's close",
+          "label_ar": "إغلاق الأربعاء",
+          "note_en": "A fifth straight rise, and the highest close since 20 Oct"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Wednesday",
+              "label_ar": "الأربعاء"
+            },
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December so far",
+              "label_ar": "منذ بداية ديسمبر"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Bank Dhofar's new bonds list on MSX, an engineering firm lands a PDO deal, no dividends or AGMs, and Brent is higher.",
+          "body_ar": "إدراج سندات بنك ظفار الجديدة، واتفاقية من تنمية نفط عمان، ولا توزيعات أو جمعيات عامة اليوم، وارتفاع خام برنت."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Bank Dhofar's new bonds join MSX today",
+          "ar": "سندات بنك ظفار الجديدة تُدرج في البورصة اليوم"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.bkdb_at1.size_omr",
+          "fmt": "omr_m",
+          "label_en": "Raised privately",
+          "label_ar": "اكتتاب خاص",
+          "note_en": "Listed under the code BDB3"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.bkdb_at1.interest_pct",
+              "fmt": "pct_abs",
+              "label_en": "Interest a year",
+              "label_ar": "الفائدة السنوية"
+            },
+            {
+              "ref": "extra.bkdb_at1.bonds",
+              "fmt": "num",
+              "label_en": "Bonds issued",
+              "label_ar": "عدد السندات"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "MSX decision 172/2026, effective 17 Dec. Bank Dhofar says the FSA and the Central Bank of Oman approved the issue."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Term: AT1 perpetual bond",
+          "ar": "مصطلح: سندات دائمة من الفئة الأولى الإضافية"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Perpetual",
+              "title_ar": "دائمة",
+              "body_en": "There is no fixed date when the money is paid back."
+            },
+            {
+              "title_en": "Additional Tier 1 (AT1)",
+              "title_ar": "الفئة الأولى الإضافية",
+              "body_en": "Counts toward the capital a bank must keep under Central Bank of Oman rules."
+            },
+            {
+              "title_en": "Subordinated",
+              "title_ar": "ثانوية",
+              "body_en": "If the bank fails, holders are paid after depositors and ordinary creditors."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Why it matters",
+          "body_en": "A higher interest rate usually comes with more risk. The terms matter as much as the rate.",
+          "body_ar": "الفائدة الأعلى تأتي عادةً مع مخاطر أعلى، والشروط لا تقل أهمية عن سعر الفائدة."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Also overnight: a five-year deal from PDO",
+          "ar": "أيضاً: اتفاقية لخمس سنوات من تنمية نفط عمان"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Oman National Engineering & Investment",
+              "title_ar": "الوطنية العمانية للهندسة والاستثمار",
+              "body_en": "Won a framework deal for 132 and 33 kV power lines and substations in north and south Oman. No value given."
+            },
+            {
+              "title_en": "Oman Cement",
+              "title_ar": "أسمنت عمان",
+              "body_en": "Named Abdullah Al Siyabi as its investor relations manager."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: framework agreement",
+          "body_en": "It sets the terms for future jobs. Revenue depends on the work orders issued under it.",
+          "body_ar": "تحدد شروط الأعمال المستقبلية، ويعتمد الإيراد على أوامر العمل التي تصدر بموجبها."
+        },
+        {
+          "type": "note",
+          "en": "Company disclosures on MSX, 16 Dec 2026. PDO is Petroleum Development Oman."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The rest of today's watch list",
+          "ar": "بقية قائمة المتابعة اليوم"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.brent.value",
+          "fmt": "num1",
+          "prefix": "$",
+          "label_en": "Brent crude, per barrel",
+          "label_ar": "خام برنت، دولار للبرميل",
+          "note_en": "Up {extra.brent.change_pct|pct_abs} early Thursday on supply worries after tanker attacks in the Middle East"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Oman headline",
+              "title_ar": "خبر اقتصادي",
+              "body_en": "British hedge fund ProMeritum is opening its first office outside the UK at IFC Oman."
+            },
+            {
+              "title_en": "Dividends and meetings",
+              "title_ar": "التوزيعات والجمعيات العامة",
+              "body_en": "None today. Next on the FSA list: Oman Oil Marketing, 22 Dec."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Brent: Reuters, early 17 Dec. Hedge fund: ONA via Times of Oman, 16 Dec. Meetings: Financial Services Authority."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "MSX 30 rose for a fifth straight session on Wednesday, to {market.msx30|index}, its highest close since 20 Oct. This morning, a different kind of security joins the market.\n\nBank Dhofar's {extra.bkdb_at1.size_omr|omr_m} of AT1 perpetual bonds list on MSX from today, paying {extra.bkdb_at1.interest_pct|pct_abs} a year. Perpetual means no fixed repayment date, and holders are paid after depositors if the bank fails. A higher rate usually comes with more risk.\n\nAlso overnight: PDO awarded Oman National Engineering & Investment a {extra.ones_pdo.years|int}-year framework deal for power lines and substations, with no value given. No dividend cut-offs or AGMs today, and Brent was near ${extra.brent.value|num1} a barrel early this morning.\n\nShould we explain how bonds and sukuk trade on MSX next?\n\nارتفع مؤشر MSX 30 للجلسة الخامسة على التوالي يوم الأربعاء ليغلق عند {market.msx30|index}. واعتباراً من اليوم تُدرج في البورصة سندات بنك ظفار الدائمة من الفئة الأولى الإضافية بقيمة 154 مليون ريال عُماني وبفائدة سنوية {extra.bkdb_at1.interest_pct|pct_abs}، ويأتي حاملوها بعد المودعين في ترتيب السداد.\n\nSource: Muscat Stock Exchange, close of 16 Dec 2026, MSX decision 172/2026 and company disclosures. Brent: Reuters. Hedge fund: ONA. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #Bonds #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 17 Dec 2026: MSX 30's Wednesday close of {market.msx30|index}, Bank Dhofar's new AT1 perpetual bonds listing on MSX, what an AT1 perpetual bond is, a PDO framework deal for Oman National Engineering & Investment, Oman Cement's new investor relations manager, the Brent oil price and an Oman economy headline."
+}
