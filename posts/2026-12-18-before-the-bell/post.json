@@ -1,0 +1,155 @@
+{
+  "id": "2026-12-18-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-18T09:15:00+04:00",
+  "kicker": "MSX / Week in review",
+  "date_label": "13–17 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, week of 13–17 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30's best week since early October.",
+          "ar": "أفضل أسبوع لمؤشر MSX 30 منذ أوائل أكتوبر"
+        },
+        {
+          "type": "subhead",
+          "en": "The index rose {periods.week.change_pct|pct_abs} in five sessions to {periods.week.end_close|index}, even after a dip on Thursday.",
+          "ar": "ارتفع المؤشر {periods.week.change_pct|pct_abs} في خمس جلسات ليغلق عند {periods.week.end_close|index}، رغم تراجعه يوم الخميس."
+        },
+        {
+          "type": "bignum",
+          "ref": "periods.week.change_pct",
+          "fmt": "pct",
+          "label_en": "MSX 30 this week",
+          "label_ar": "أداء المؤشر هذا الأسبوع",
+          "note_en": "From {periods.week.start_close|index} at last Thursday's close"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "periods.week.end_close",
+              "fmt": "index",
+              "label_en": "Thursday close",
+              "label_ar": "إغلاق الخميس"
+            },
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December so far",
+              "label_ar": "منذ بداية ديسمبر"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2026 so far",
+              "label_ar": "منذ بداية 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Four up days, then a dip",
+          "ar": "أربعة أيام من الارتفاع ثم تراجع"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 close, day by day",
+          "title_ar": "إغلاق المؤشر يوماً بيوم",
+          "from": "periods.week.series",
+          "fmt": "index",
+          "show": "all",
+          "height": 400
+        },
+        {
+          "type": "callout",
+          "title_en": "What happened",
+          "body_en": "Gains from Sunday to Wednesday lifted MSX 30 to {periods.week.high|index}, its highest close since {extra.high_since.label_en|text}. Thursday gave back {market.change_pct|pct_abs}.",
+          "body_ar": "رفعت مكاسب الأحد إلى الأربعاء المؤشر إلى {periods.week.high|index}، وهو أعلى إغلاق منذ {extra.high_since.label_ar|text}، ثم تراجع {market.change_pct|pct_abs} يوم الخميس."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "More money changed hands",
+          "ar": "سيولة أعلى هذا الأسبوع"
+        },
+        {
+          "type": "subhead",
+          "en": "{periods.week.turnover_omr|omr_m} traded in MSX 30 stocks, up {extra.turnover_change.value|pct_abs} on last week and the most since {extra.busiest_week_since.label_en|text}.",
+          "ar": "قيمة تداول أسهم المؤشر هي الأعلى منذ {extra.busiest_week_since.label_ar|text}، بزيادة {extra.turnover_change.value|pct_abs} عن الأسبوع الماضي."
+        },
+        {
+          "type": "bars",
+          "title_en": "MSX 30 stocks traded, OMR m",
+          "title_ar": "قيمة التداول اليومية (مليون ريال)",
+          "toned": false,
+          "items": [
+            {"label_en": "{extra.week_days.days[0].label_en|text}", "label_ar": "{extra.week_days.days[0].label_ar|text}", "ref": "extra.week_days.days[0].turnover_omr_m", "fmt": "num1"},
+            {"label_en": "{extra.week_days.days[1].label_en|text}", "label_ar": "{extra.week_days.days[1].label_ar|text}", "ref": "extra.week_days.days[1].turnover_omr_m", "fmt": "num1"},
+            {"label_en": "{extra.week_days.days[2].label_en|text}", "label_ar": "{extra.week_days.days[2].label_ar|text}", "ref": "extra.week_days.days[2].turnover_omr_m", "fmt": "num1"},
+            {"label_en": "{extra.week_days.days[3].label_en|text}", "label_ar": "{extra.week_days.days[3].label_ar|text}", "ref": "extra.week_days.days[3].turnover_omr_m", "fmt": "num1"},
+            {"label_en": "{extra.week_days.days[4].label_en|text}", "label_ar": "{extra.week_days.days[4].label_ar|text}", "ref": "extra.week_days.days[4].turnover_omr_m", "fmt": "num1"}
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: turnover",
+          "body_en": "Turnover is the value of shares that changed hands. It shows how much money was behind the price moves.",
+          "body_ar": "قيمة التداول هي قيمة الأسهم المتداولة، وتُظهر حجم الأموال وراء تحركات الأسعار."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "2026 so far: up over a quarter",
+          "ar": "ارتفاع بأكثر من الربع منذ بداية 2026"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 month-end close",
+          "title_ar": "إغلاق المؤشر نهاية كل شهر",
+          "from": "periods.ytd.series",
+          "fmt": "index",
+          "show": "extremes",
+          "height": 420,
+          "start_label": "End of 2025",
+          "label_first": false
+        },
+        {
+          "type": "callout",
+          "title_en": "Still below the May high",
+          "body_en": "MSX 30 peaked at {periods.ytd.high|index} on 4 May. It is now {periods.ytd.from_high_pct|pct_abs} below that level, but up {periods.month.change_pct|pct_abs} in December.",
+          "body_ar": "بلغ المؤشر ذروته في 4 مايو، وهو الآن أدنى منها بنسبة {periods.ytd.from_high_pct|pct_abs}، لكنه ارتفع {periods.month.change_pct|pct_abs} في ديسمبر."
+        },
+        {
+          "type": "note",
+          "en": "Points are month-end closes, so the 4 May peak sits between them. December point is the 17 Dec close."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for Sunday's open",
+      "follow_ar": "تابعنا لافتتاح الأحد"
+    }
+  ],
+  "caption": "MSX 30 just had its best week since early October: {periods.week.change_pct|pct} to {periods.week.end_close|index}.\n\nFour straight gains took it to its highest close since {extra.high_since.label_en|text} before Thursday's dip. Trading picked up too: {periods.week.turnover_omr|omr_m} changed hands in MSX 30 stocks, the most in a week since late October.\n\nZoom out and 2026 is up {periods.ytd.change_pct|pct_abs}, still {periods.ytd.from_high_pct|pct_abs} below the May peak.\n\nDo you follow the market week by week, or just the year?\n\nحقق مؤشر MSX 30 أفضل أسبوع له منذ أوائل أكتوبر، مرتفعاً {periods.week.change_pct|pct_abs} ليغلق عند {periods.week.end_close|index}، مع أعلى قيمة تداول أسبوعية لأسهم المؤشر منذ أواخر أكتوبر. ومنذ بداية 2026 ارتفع المؤشر {periods.ytd.change_pct|pct_abs}، لكنه لا يزال أدنى من ذروة مايو بنسبة {periods.ytd.from_high_pct|pct_abs}.\n\nSource: Muscat Stock Exchange, week of 13–17 Dec 2026. Education, not investment advice.\n\n#MSX #MSX30 #MuscatStockExchange #OmanInvesting #Oman #WeekInReview #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings weekly recap: MSX 30 rose {periods.week.change_pct|pct_abs} in the week of 13 to 17 December 2026 to {periods.week.end_close|index}, its best week since early October, with charts of the week's closes, daily value traded and the 2026 month-end closes."
+}
