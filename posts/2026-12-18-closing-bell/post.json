@@ -1,0 +1,334 @@
+{
+  "id": "2026-12-18-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-18T15:52:00+04:00",
+  "kicker": "MSX / Company spotlight",
+  "date_label": "18 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange; Abraj results to 30 Sep 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Abraj has years of drilling work already signed",
+          "ar": "أبراج: سنوات من أعمال الحفر موقّعة مسبقاً"
+        },
+        {
+          "type": "subhead",
+          "en": "Its backlog of signed work equals about {extra.abrj_book_to_bill.value|num1} times its revenue over the last twelve months.",
+          "ar": "تعادل عقودها الموقّعة نحو {extra.abrj_book_to_bill.value|num1} أضعاف إيراداتها في آخر اثني عشر شهراً."
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.abrj_backlog.value",
+          "fmt": "omr_m",
+          "label_en": "Backlog, end of Sep 2026",
+          "label_ar": "العقود المتراكمة"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.abrj_rev_growth_pct.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Revenue growth, Jan to Sep",
+              "label_ar": "نمو الإيرادات، يناير إلى سبتمبر"
+            },
+            {
+              "ref": "extra.abrj_np_change_pct.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Net profit growth, Jan to Sep",
+              "label_ar": "نمو صافي الربح، يناير إلى سبتمبر"
+            },
+            {
+              "ref": "ticker.ABRJ.price_omr",
+              "fmt": "omr_unit",
+              "label_en": "Share price, 17 Dec close",
+              "label_ar": "سعر السهم، إغلاق 17 ديسمبر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Meet Abraj Energy Services",
+          "ar": "تعرّف على أبراج لخدمات الطاقة"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "What it does",
+              "title_ar": "ماذا تفعل",
+              "body_en": "Drills new onshore oil and gas wells and services existing ones, including repairs (workover) and fracturing."
+            },
+            {
+              "title_en": "Where it works",
+              "title_ar": "أين تعمل",
+              "body_en": "Mostly in Oman, plus rigs in Kuwait. Clients include PDO, Shell, Chevron and Occidental."
+            },
+            {
+              "title_en": "Part of the OQ group",
+              "title_ar": "جزء من مجموعة أوكيو",
+              "body_en": "A subsidiary of OQ, controlled by the Oman Investment Authority. Listed on MSX since March 2023."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: market value",
+          "body_en": "Share price × shares in issue: {ticker.ABRJ.price_omr|omr_unit} × {extra.abrj_shares.value|num} shares = about {extra.abrj_mcap.value|omr_m}.",
+          "body_ar": "القيمة السوقية = سعر السهم × عدد الأسهم المصدرة، أي نحو {extra.abrj_mcap_m.value|num1} مليون ريال عماني."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The nine-month scorecard",
+          "ar": "حصيلة الأشهر التسعة"
+        },
+        {
+          "type": "table",
+          "title_en": "Results, January to September",
+          "title_ar": "النتائج من يناير إلى سبتمبر",
+          "columns": [
+            {
+              "label": "Item"
+            },
+            {
+              "label": "2025",
+              "align": "right"
+            },
+            {
+              "label": "2026",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Revenue",
+                "ar": "الإيرادات"
+              },
+              {
+                "ref": "extra.abrj_rev_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.abrj_rev_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.abrj_rev_growth_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ],
+            [
+              {
+                "text": "Revenue, Jul to Sep",
+                "ar": "إيرادات يوليو إلى سبتمبر"
+              },
+              {
+                "ref": "extra.abrj_rev_q3_25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.abrj_rev_q3_26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.abrj_rev_q3_growth_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ],
+            [
+              {
+                "text": "Net profit",
+                "ar": "صافي الربح"
+              },
+              {
+                "ref": "extra.abrj_np_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.abrj_np_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.abrj_np_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ],
+            [
+              {
+                "text": "Capital spending",
+                "ar": "الإنفاق الرأسمالي"
+              },
+              {
+                "ref": "extra.abrj_capex_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.abrj_capex_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.abrj_capex_change_pct.value",
+                "fmt": "pct",
+                "tone": "plain"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Where the growth came from",
+          "body_en": "Three rigs that sat idle for most of 2025 went back to work, a third rig started in Kuwait, and fracturing work grew.",
+          "body_ar": "عادت إلى العمل ثلاث منصات كانت متوقفة معظم عام 2025، وبدأت منصة ثالثة العمل في الكويت، وزادت أعمال التكسير الهيدروليكي."
+        },
+        {
+          "type": "note",
+          "en": "Unaudited figures, as filed with MSX on 27 Oct 2026."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Quick explainer: backlog",
+          "ar": "ما هي العقود المتراكمة؟"
+        },
+        {
+          "type": "text",
+          "en": "Backlog is the value of signed contracts still to be delivered. It shows work lined up, not profit already made.",
+          "ar": "العقود المتراكمة هي قيمة العقود الموقّعة التي لم يُنفَّذ عملها بعد، وهي تُظهر العمل المنتظر لا أرباحاً تحققت."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.abrj_backlog_dw.value",
+              "fmt": "omr_m",
+              "label_en": "Drilling and workover backlog",
+              "label_ar": "عقود الحفر وصيانة الآبار"
+            },
+            {
+              "ref": "extra.abrj_backlog_ws.value",
+              "fmt": "omr_m",
+              "label_en": "Well services backlog",
+              "label_ar": "عقود خدمات الآبار"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Not all of it is certain",
+          "body_en": "Most of the drilling backlog is firm. The rest covers optional extensions that clients may or may not take up.",
+          "body_ar": "معظم عقود الحفر المتراكمة مؤكدة، والباقي فترات تمديد اختيارية قد يستخدمها العملاء أو لا."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "New rigs cost money before they earn",
+          "ar": "المنصات الجديدة تكلّف قبل أن تُدرّ دخلاً"
+        },
+        {
+          "type": "subhead",
+          "en": "Capital spending (capex) is money spent on long-lasting assets such as rigs. Abraj's more than doubled this year.",
+          "ar": "الإنفاق الرأسمالي هو المال المنفق على أصول طويلة العمر مثل منصات الحفر، وقد زاد لدى أبراج إلى أكثر من الضعف هذا العام."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.abrj_capex_9m26.value",
+              "fmt": "omr_m",
+              "label_en": "Capex, Jan to Sep 2026",
+              "label_ar": "الإنفاق الرأسمالي، يناير إلى سبتمبر"
+            },
+            {
+              "ref": "extra.abrj_net_debt_sep26.value",
+              "fmt": "omr_m",
+              "label_en": "Net debt, end of Sep 2026",
+              "label_ar": "صافي الدين، نهاية سبتمبر 2026"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: net debt",
+          "body_en": "Net debt is borrowing minus cash. Abraj's rose from {extra.abrj_net_debt_sep25.value|omr_m} a year earlier, as it took bank loans for new rigs that earn only once they start work.",
+          "body_ar": "صافي الدين هو القروض ناقص النقد. وارتفع لدى أبراج من {extra.abrj_net_debt_sep25_m.value|num1} مليون ريال عماني قبل عام، إذ اقترضت من البنوك لتمويل منصات جديدة لا تُدرّ دخلاً إلا بعد بدء عملها."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "New rigs starting work",
+              "title_ar": "بدء تشغيل المنصات الجديدة",
+              "body_en": "Six new rigs for PDO: the first two started in September and October, and the last is due in early 2028."
+            },
+            {
+              "title_en": "A new PDO contract",
+              "title_ar": "عقد جديد مع تنمية نفط عُمان",
+              "body_en": "PDO signed Abraj for nine workover rigs over five years. The deal is not in the backlog figure yet."
+            },
+            {
+              "title_en": "The full-year results",
+              "title_ar": "نتائج العام كاملاً",
+              "body_en": "Abraj has raised its forecast for 2026 revenue twice this year."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "In numbers",
+          "body_en": "New PDO workover contract: about {extra.abrj_wo_contract.value|omr_m}. Abraj's 2026 revenue forecast: {extra.abrj_guidance_low.value|omr_m} to {extra.abrj_guidance_high.value|omr_m}.",
+          "body_ar": "عقد صيانة الآبار الجديد مع تنمية نفط عُمان: نحو {extra.abrj_wo_contract_m.value|int} مليون ريال عماني. وتتوقع أبراج إيرادات بين {extra.abrj_guidance_low_m.value|int} و{extra.abrj_guidance_high_m.value|int} مليون ريال عماني لعام 2026."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Abraj Energy Services has {extra.abrj_backlog.value|omr_m} of signed work it has not yet earned. That is its backlog.\n\nIt equals about {extra.abrj_book_to_bill.value|num1} times its revenue over the last twelve months. Revenue rose {extra.abrj_rev_growth_pct.value|pct_abs} in the first nine months of 2026, while net debt climbed to {extra.abrj_net_debt_sep26.value|omr_m} as it borrowed to pay for new rigs.\n\nWhen you look at a company, do you check its backlog or only its profit?\n\nلدى أبراج لخدمات الطاقة عقود موقّعة لم تتحول بعد إلى إيرادات بقيمة نحو {extra.abrj_backlog_m.value|int} مليون ريال عماني، أي نحو {extra.abrj_book_to_bill.value|num1} أضعاف إيراداتها في آخر اثني عشر شهراً. وارتفعت إيراداتها {extra.abrj_rev_growth_pct.value|pct_abs} في أول تسعة أشهر من 2026، بينما زاد صافي ديونها مع الاقتراض لتمويل منصات حفر جديدة.\n\nSource: Muscat Stock Exchange, 18 Dec 2026 (Abraj unaudited results to 30 Sep 2026 and company disclosures; share price at the 17 Dec close). Education, not investment advice.\n\n#MSX #MuscatStockExchange #Abraj #OmanOilAndGas #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings company spotlight on Abraj Energy Services: a backlog of {extra.abrj_backlog.value|omr_m} at the end of September 2026, nine-month revenue up {extra.abrj_rev_growth_pct.value|pct_abs}, higher capital spending and net debt as it adds rigs, and what to watch next."
+}
