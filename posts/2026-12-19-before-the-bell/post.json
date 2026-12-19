@@ -1,0 +1,175 @@
+{
+  "id": "2026-12-19-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-19T09:40:00+04:00",
+  "kicker": "MSX / The week ahead",
+  "date_label": "20–24 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Sources: Muscat Stock Exchange, FSA, Fitch · 19 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "The week ahead: {extra.sessions_week.value|int} sessions, one meeting",
+          "ar": "الأسبوع المقبل: {extra.sessions_week.value|int} جلسات تداول وجمعية عامة واحدة"
+        },
+        {
+          "type": "subhead",
+          "en": "No holidays and no dividend cut-off dates this week. Then just {extra.sessions_after_week.value|int} more sessions remain in 2026.",
+          "ar": "لا عطلات ولا تواريخ استحقاق أرباح هذا الأسبوع، وبعده تتبقى {extra.sessions_after_week.value|int} جلسات فقط في 2026."
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.sessions_left_2026.value",
+          "fmt": "int",
+          "label_en": "Trading sessions left in 2026",
+          "label_ar": "جلسات التداول المتبقية في 2026",
+          "note_en": "Sunday to Thursday, 20 Dec to 31 Dec. MSX lists no more holidays this year."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.msx30",
+              "fmt": "index",
+              "label_en": "MSX 30, Thursday close",
+              "label_ar": "إغلاق المؤشر يوم الخميس"
+            },
+            {
+              "ref": "periods.week.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Last week",
+              "label_ar": "الأسبوع الماضي"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "In 2026 so far",
+              "label_ar": "منذ بداية 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "We checked this week's calendar",
+          "ar": "راجعنا روزنامة هذا الأسبوع"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Holidays: none",
+              "title_ar": "العطلات: لا توجد",
+              "body_en": "Five sessions, Sunday to Thursday. National Day was the last MSX holiday of 2026."
+            },
+            {
+              "title_en": "Dividend cut-off dates: none",
+              "title_ar": "تواريخ استحقاق الأرباح: لا توجد",
+              "body_en": "Next on MSX's table: Barka Water and Power and Phoenix Power, both expected in Jan 2027."
+            },
+            {
+              "title_en": "Shareholder meetings: one",
+              "title_ar": "الجمعيات العامة: جمعية واحدة",
+              "body_en": "Oman Oil Marketing's ordinary general meeting, Tuesday 22 Dec, online. We found no agenda for it on MSX."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Checked on msx.om and fsa.gov.om on Saturday morning, 19 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "One disclosure to know: Oman Re",
+          "ar": "إفصاح يستحق المتابعة: العمانية لإعادة التأمين"
+        },
+        {
+          "type": "subhead",
+          "en": "On Thursday, Oman Reinsurance told MSX that Fitch moved its outlook from stable to positive and kept its rating at BBB.",
+          "ar": "أفصحت العمانية لإعادة التأمين يوم الخميس بأن فيتش عدّلت نظرتها المستقبلية من مستقرة إلى إيجابية وأبقت تصنيفها عند BBB."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.oric_ifs_rating.value",
+              "fmt": "text",
+              "label_en": "Fitch rating, unchanged",
+              "label_ar": "تصنيف فيتش، دون تغيير"
+            },
+            {
+              "ref": "extra.oric_outlook_before.value",
+              "fmt": "text",
+              "label_en": "Outlook before",
+              "label_ar": "النظرة السابقة"
+            },
+            {
+              "ref": "extra.oric_outlook_now.value",
+              "fmt": "text",
+              "label_en": "Outlook now",
+              "label_ar": "النظرة الحالية"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: reinsurance",
+          "body_en": "Insurance for insurance companies. Insurers pass part of the risks they cover to a reinsurer such as Oman Re.",
+          "body_ar": "تأمين لشركات التأمين: تنقل شركات التأمين جزءاً من المخاطر التي تغطيها إلى شركة إعادة تأمين مثل العمانية لإعادة التأمين."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "How to read a credit rating",
+          "ar": "كيف تقرأ التصنيف الائتماني"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Financial strength rating",
+              "title_ar": "تصنيف القوة المالية",
+              "body_en": "Fitch's view of how able an insurer is to pay what it owes its policyholders."
+            },
+            {
+              "title_en": "BBB means “good”",
+              "title_ar": "تصنيف BBB يعني: جيد",
+              "body_en": "Fitch calls the ability to pay on time adequate, but bad times are more likely to strain it."
+            },
+            {
+              "title_en": "A positive outlook",
+              "title_ar": "النظرة المستقبلية الإيجابية",
+              "body_en": "Where the rating may head over the next one to two years. Fitch says a change is not inevitable."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Definitions: Fitch Ratings, \"Rating Definitions\", 11 Jun 2024."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "{extra.sessions_left_2026.value|int} trading sessions are left in 2026, and this week's calendar is light.\n\nFrom Sunday to Thursday: no MSX holidays, no dividend cut-off dates and one shareholder meeting, Oman Oil Marketing's, on Tuesday. MSX 30 starts the week at {market.msx30|index}, after rising {periods.week.change_pct|pct_abs} last week.\n\nThe disclosure to know: Fitch moved Oman Reinsurance's outlook from stable to positive and kept its financial strength rating at {extra.oric_ifs_rating.value|text}. An outlook shows where a rating may head over one to two years. It is not a promise.\n\nDo you check a company's credit rating, or only its share price?\n\nتتبقى {extra.sessions_left_2026.value|int} جلسات تداول في 2026، وروزنامة الأسبوع المقبل هادئة: لا عطلات ولا تواريخ استحقاق أرباح، وجمعية عامة واحدة للنفط العمانية للتسويق يوم الثلاثاء. وعدّلت فيتش نظرتها المستقبلية للعمانية لإعادة التأمين من مستقرة إلى إيجابية مع إبقاء تصنيفها عند {extra.oric_ifs_rating.value|text}.\n\nSource: Muscat Stock Exchange (close of 17 Dec 2026; calendars checked 19 Dec 2026), Financial Services Authority, and Oman Reinsurance's disclosure to MSX, 17 Dec 2026. Definitions: Fitch Ratings. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #WeekAhead #CreditRating #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings week-ahead post for 20 to 24 December 2026: {extra.sessions_left_2026.value|int} trading sessions left in 2026, no MSX holidays or dividend cut-off dates this week, one shareholder meeting for Oman Oil Marketing, Fitch's positive outlook on Oman Reinsurance, and a short guide to reading a credit rating."
+}
