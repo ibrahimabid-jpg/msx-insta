@@ -1,0 +1,447 @@
+{
+  "id": "2026-12-19-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-19T16:05:00+04:00",
+  "kicker": "MSX / Company spotlight",
+  "date_label": "19 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange; NBO results to 30 Sep 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "NBO's profit grew. Its earnings per share did not.",
+          "ar": "أرباح البنك الوطني العماني نمت، وربحية السهم لم تتغير"
+        },
+        {
+          "type": "subhead",
+          "en": "Net profit rose {extra.nbob_np_change_pct.value|pct_abs} in the first nine months of 2026, yet each share earned the same as a year earlier.",
+          "ar": "ارتفع صافي الربح {extra.nbob_np_change_pct.value|pct_abs} في أول تسعة أشهر من 2026، وربحية السهم بلا تغيير."
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.nbob_eps_9m26.value",
+          "fmt": "omr_unit",
+          "label_en": "Earnings per share, Jan to Sep 2026",
+          "label_ar": "ربحية السهم، يناير إلى سبتمبر 2026",
+          "note_en": "Jan to Sep 2025: {extra.nbob_eps_9m25.value|omr_unit}"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.nbob_np_9m26.value",
+              "fmt": "omr_m",
+              "label_en": "Net profit, Jan to Sep",
+              "label_ar": "صافي الربح، يناير إلى سبتمبر"
+            },
+            {
+              "ref": "extra.nbob_np_change_pct.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Net profit growth",
+              "label_ar": "نمو صافي الربح"
+            },
+            {
+              "ref": "ticker.NBOB.price_omr",
+              "fmt": "omr",
+              "label_en": "Share price (OMR), 17 Dec",
+              "label_ar": "سعر السهم (ريال)، 17 ديسمبر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Meet National Bank of Oman",
+          "ar": "تعرّف على البنك الوطني العماني"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "What it does",
+              "title_ar": "ماذا يفعل",
+              "body_en": "Banking for people, companies and the government, plus Islamic banking through Muzn."
+            },
+            {
+              "title_en": "Where it works",
+              "title_ar": "أين يعمل",
+              "body_en": "Mainly Oman, with branches in the UAE. It is closing its operations in Egypt."
+            },
+            {
+              "title_en": "Who owns it",
+              "title_ar": "من يملكه",
+              "body_en": "Commercial Bank of Qatar is the largest shareholder, followed by Suhail Bahwan. The bank was founded in 1973."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: market value",
+          "body_en": "Share price × shares in issue: {ticker.NBOB.price_omr|omr_unit} × {extra.nbob_shares.value|num} shares = about {extra.nbob_mcap.value|omr_m}.",
+          "body_ar": "القيمة السوقية = سعر السهم × عدد الأسهم المصدرة، أي نحو {extra.nbob_mcap_m.value|num1} مليون ريال عماني."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The nine-month scorecard",
+          "ar": "حصيلة الأشهر التسعة"
+        },
+        {
+          "type": "table",
+          "title_en": "Results, January to September",
+          "title_ar": "النتائج من يناير إلى سبتمبر",
+          "columns": [
+            {
+              "label": "Item"
+            },
+            {
+              "label": "2025",
+              "align": "right"
+            },
+            {
+              "label": "2026",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Net interest income",
+                "ar": "صافي إيرادات الفوائد"
+              },
+              {
+                "ref": "extra.nbob_nii_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.nbob_nii_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.nbob_nii_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ],
+            [
+              {
+                "text": "Fees and other income",
+                "ar": "الرسوم والإيرادات الأخرى"
+              },
+              {
+                "ref": "extra.nbob_other_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.nbob_other_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.nbob_other_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ],
+            [
+              {
+                "text": "Running costs",
+                "ar": "تكاليف التشغيل"
+              },
+              {
+                "ref": "extra.nbob_opex_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.nbob_opex_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.nbob_opex_change_pct.value",
+                "fmt": "pct",
+                "tone": "plain"
+              }
+            ],
+            [
+              {
+                "text": "Bad-loan charges",
+                "ar": "مخصصات خسائر القروض"
+              },
+              {
+                "ref": "extra.nbob_impair_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.nbob_impair_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.nbob_impair_change_pct.value",
+                "fmt": "pct",
+                "tone": "plain"
+              }
+            ],
+            [
+              {
+                "text": "Net profit",
+                "ar": "صافي الربح"
+              },
+              {
+                "ref": "extra.nbob_np_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.nbob_np_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.nbob_np_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: net interest income",
+          "body_en": "Interest earned on loans minus interest paid to depositors. NBO's biggest source of income.",
+          "body_ar": "ما يكسبه البنك من فوائد القروض ناقص ما يدفعه للمودعين، وهو أكبر مصدر لدخله."
+        },
+        {
+          "type": "note",
+          "en": "Unaudited. Net interest income includes Islamic financing."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Why earnings per share stood still",
+          "ar": "لماذا لم تتغير ربحية السهم؟"
+        },
+        {
+          "type": "text",
+          "en": "Earnings per share (EPS) = profit left for ordinary shareholders ÷ number of shares. Perpetual bond interest comes out first.",
+          "ar": "ربحية السهم = ربح المساهمين العاديين ÷ عدد الأسهم، بعد خصم فوائد السندات الدائمة."
+        },
+        {
+          "type": "table",
+          "title_en": "Where the profit went, Jan to Sep",
+          "title_ar": "أين ذهب الربح",
+          "columns": [
+            {
+              "label": "Item"
+            },
+            {
+              "label": "2025",
+              "align": "right"
+            },
+            {
+              "label": "2026",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Net profit",
+                "ar": "صافي الربح"
+              },
+              {
+                "ref": "extra.nbob_np_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.nbob_np_9m26.value",
+                "fmt": "omr_m"
+              }
+            ],
+            [
+              {
+                "text": "Perpetual bond interest",
+                "ar": "فوائد السندات الدائمة"
+              },
+              {
+                "ref": "extra.nbob_at1_int_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.nbob_at1_int_9m26.value",
+                "fmt": "omr_m"
+              }
+            ],
+            [
+              {
+                "text": "Left for shareholders",
+                "ar": "المتبقي للمساهمين"
+              },
+              {
+                "ref": "extra.nbob_sh_profit_9m25.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.nbob_sh_profit_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: perpetual bonds",
+          "body_en": "Bonds with no repayment date, ranking just above shareholders. NBO issued USD {extra.nbob_at1_new_usd_m.value|int}m in Nov 2025 and redeemed USD {extra.nbob_at1_redeemed_usd_m.value|int}m in Apr 2026.",
+          "body_ar": "سندات بلا تاريخ سداد، تأتي مباشرة قبل المساهمين. أصدر البنك منها {extra.nbob_at1_new_usd_m.value|int} مليون دولار في نوفمبر 2025 واسترد {extra.nbob_at1_redeemed_usd_m.value|int} مليون دولار في أبريل 2026."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Three health checks for a bank",
+          "ar": "ثلاثة مؤشرات لصحة أي بنك"
+        },
+        {
+          "type": "table",
+          "title_en": "How NBO scores",
+          "title_ar": "أين يقف البنك",
+          "columns": [
+            {
+              "label": "Check"
+            },
+            {
+              "label": "2025",
+              "align": "right"
+            },
+            {
+              "label": "2026",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Non-performing loans",
+                "ar": "القروض المتعثرة"
+              },
+              {
+                "ref": "extra.nbob_npl_pct_sep25.value",
+                "fmt": "pct_abs"
+              },
+              {
+                "ref": "extra.nbob_npl_pct_sep26.value",
+                "fmt": "pct_abs",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Capital adequacy",
+                "ar": "كفاية رأس المال"
+              },
+              {
+                "ref": "extra.nbob_car_sep25.value",
+                "fmt": "pct_abs"
+              },
+              {
+                "ref": "extra.nbob_car_sep26.value",
+                "fmt": "pct_abs",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Cost-to-income",
+                "ar": "التكلفة إلى الدخل"
+              },
+              {
+                "ref": "extra.nbob_cti_9m25.value",
+                "fmt": "pct_abs"
+              },
+              {
+                "ref": "extra.nbob_cti_9m26.value",
+                "fmt": "pct_abs",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Non-performing loans: borrowers well behind on payments. Capital adequacy: the bank's capital cushion against losses. Cost-to-income: running costs ÷ income.",
+          "ar": "القروض المتعثرة: قروض تأخر أصحابها كثيراً في السداد. كفاية رأس المال: وسادة رأس المال لامتصاص الخسائر. التكلفة إلى الدخل: تكاليف التشغيل ÷ الدخل."
+        },
+        {
+          "type": "note",
+          "en": "Loans and capital at 30 Sep; cost-to-income for Jan to Sep. Our calculation from NBO's filing."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "A new chief executive",
+              "title_ar": "رئيس تنفيذي جديد",
+              "body_en": "CEO Abdullah Al Hinai resigned for personal reasons, effective 31 Mar 2027. The board says it will carry out its succession plan."
+            },
+            {
+              "title_en": "Full-year results",
+              "title_ar": "نتائج العام كاملاً",
+              "body_en": "Last year, NBO's preliminary full-year figures came out on 13 Jan, and the board's dividend proposal on 28 Jan."
+            },
+            {
+              "title_en": "Bad-loan charges",
+              "title_ar": "مخصصات خسائر القروض",
+              "body_en": "They grew faster than profit in the first nine months. The full-year report will show the whole of 2026."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "The last dividend",
+          "body_en": "For 2025, NBO paid {extra.nbob_div_2025_baisa.value|num1} baisa a share in cash, after {extra.nbob_div_2024_baisa.value|num1} baisa for 2024. It needed approval from the Central Bank of Oman and shareholders.",
+          "body_ar": "وزّع البنك {extra.nbob_div_2025_baisa.value|num1} بيسة نقداً للسهم عن عام 2025، بعد {extra.nbob_div_2024_baisa.value|num1} بيسة عن 2024، وتطلّب ذلك موافقة البنك المركزي العُماني والمساهمين."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "National Bank of Oman's net profit rose {extra.nbob_np_change_pct.value|pct_abs} in the first nine months of 2026. Its earnings per share did not move: {extra.nbob_eps_9m26.value|omr_unit}, the same as a year earlier.\n\nThe reason: NBO pays interest on its perpetual bonds before ordinary shareholders get their share, and that bill rose from {extra.nbob_at1_int_9m25.value|omr_m} to {extra.nbob_at1_int_9m26.value|omr_m}. What was left for shareholders was {extra.nbob_sh_profit_9m26.value|omr_m} in both years.\n\nWhen a company reports results, do you check net profit or earnings per share first?\n\nارتفع صافي ربح البنك الوطني العماني {extra.nbob_np_change_pct.value|pct_abs} في أول تسعة أشهر من 2026، لكن ربحية السهم بقيت عند {extra.nbob_eps_9m26.value|omr} ريال عماني كما كانت قبل عام، لأن الفوائد المدفوعة على السندات الدائمة ارتفعت من {extra.nbob_at1_int_9m25_m.value|num1} إلى {extra.nbob_at1_int_9m26_m.value|num1} مليون ريال عماني.\n\nSource: Muscat Stock Exchange, 19 Dec 2026 (NBO unaudited results to 30 Sep 2026 and company disclosures; share price at the 17 Dec close). Education, not investment advice.\n\n#MSX #MuscatStockExchange #NBO #NationalBankOfOman #OmanBanks #OmanInvesting #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings company spotlight on National Bank of Oman: net profit up {extra.nbob_np_change_pct.value|pct_abs} in the first nine months of 2026 while earnings per share stayed at {extra.nbob_eps_9m26.value|omr_unit}, because interest on its perpetual bonds rose; plus its nine-month results, three bank health checks and what to watch next."
+}
