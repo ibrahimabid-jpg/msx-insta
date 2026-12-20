@@ -1,0 +1,178 @@
+{
+  "id": "2026-12-20-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-20T09:26:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "20 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 17 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: a quiet weekend, and one dividend.",
+          "ar": "قبل الافتتاح: عطلة هادئة وتوزيع أرباح واحد"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Thursday's close",
+          "label_ar": "إغلاق الخميس",
+          "note_en": "Where MSX 30 starts the week"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Thursday",
+              "label_ar": "الخميس"
+            },
+            {
+              "ref": "periods.week.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Last week",
+              "label_ar": "الأسبوع الماضي"
+            },
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December so far",
+              "label_ar": "منذ بداية ديسمبر"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Barka Water and Power declared a dividend, no record dates or AGMs fall today, and Brent ended last week higher.",
+          "body_ar": "بركاء للمياه والطاقة تعلن توزيع أرباح، ولا تواريخ سجل أو جمعيات عامة اليوم، وبرنت أنهى الأسبوع مرتفعاً."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Barka Water and Power declares an interim dividend",
+          "ar": "بركاء للمياه والطاقة تعلن توزيع أرباح نقدية مرحلية"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.bwpc_div.baiza",
+          "fmt": "text",
+          "label_en": "Baiza cash per share",
+          "label_ar": "بيسة نقداً للسهم",
+          "note_en": "Approved by the board on 16 Dec. 1,000 baiza make OMR 1."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.bwpc_div.record_date",
+              "fmt": "text",
+              "label_en": "Record date",
+              "label_ar": "تاريخ السجل"
+            },
+            {
+              "ref": "extra.bwpc_div.pay_from",
+              "fmt": "text",
+              "label_en": "Payments start",
+              "label_ar": "بدء تحويل الأرباح"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Company disclosure on MSX, posted 20 Dec. Paid under authority shareholders gave at the 12 Mar 2026 AGM."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Term: record date",
+          "ar": "مصطلح: تاريخ السجل"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Record date",
+              "title_ar": "تاريخ السجل",
+              "body_en": "Shareholders on the company's register that day get the dividend. For Barka: 14 Jan 2027."
+            },
+            {
+              "title_en": "Settlement (T+2)",
+              "title_ar": "التسوية",
+              "body_en": "Since 15 Nov 2026, an MSX trade settles two business days after it is made."
+            },
+            {
+              "title_en": "Payment date",
+              "title_ar": "تاريخ الدفع",
+              "body_en": "When the cash starts moving to shareholders. For Barka: 24 Jan 2027."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Why it matters",
+          "body_en": "A purchase on the record date itself settles too late for that dividend. Your broker can confirm the last trading day.",
+          "body_ar": "الشراء في تاريخ السجل نفسه يُسوّى بعد فوات الموعد. ويمكن لوسيطك تأكيد آخر يوم تداول."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The rest of today's watch list",
+          "ar": "بقية قائمة المتابعة اليوم"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.brent.value",
+          "fmt": "num1",
+          "prefix": "$",
+          "label_en": "Brent crude, Friday's settle",
+          "label_ar": "خام برنت، دولار للبرميل",
+          "note_en": "Up {extra.brent.week_change_pct|pct_abs} last week after attacks on tankers in the Middle East"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Oman headline",
+              "title_ar": "خبر اقتصادي",
+              "body_en": "Capital in Oman's investment funds, REITs included, rose 44.40% in a year to OMR 1.51bn."
+            },
+            {
+              "title_en": "Dividends and meetings",
+              "title_ar": "التوزيعات والجمعيات العامة",
+              "body_en": "No record dates or meetings today. Oman Oil Marketing's AGM is on Tuesday, 22 Dec."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Brent: Reuters, 18 Dec. Funds: Times of Oman, citing FSA data to end-September. Meetings: Financial Services Authority."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Only one company posted news over the weekend, apart from fund prices: Barka Water and Power declared an interim dividend of {extra.bwpc_div.baiza|text} baiza a share.\n\nTo get it, you need to be on the shareholder register on the record date, {extra.bwpc_div.record_date|text}. MSX trades now settle in two business days (T+2), so a purchase on the record date itself is too late. Payments start {extra.bwpc_div.pay_from|text}.\n\nMSX 30 starts the week at {market.msx30|index}, after a {periods.week.change_pct|pct_abs} gain last week. No record dates or AGMs today, and Brent settled Friday at ${extra.brent.value|num1} a barrel.\n\nDo you check the record date, or only the dividend amount?\n\nأعلنت بركاء للمياه والطاقة توزيع أرباح نقدية مرحلية بقيمة {extra.bwpc_div.baiza|text} بيسة للسهم للمساهمين المسجلين في {extra.bwpc_div.record_date_ar|text}، ويبدأ تحويل الأرباح في {extra.bwpc_div.pay_from_ar|text}. ومنذ {extra.t2.effective_ar|text} تُسوّى صفقات البورصة خلال يومي عمل (T+2)، لذا فإن الشراء في تاريخ السجل نفسه يأتي متأخراً.\n\nSource: Muscat Stock Exchange, close of 17 Dec 2026, and Barka Water and Power's disclosure, 20 Dec 2026. Brent: Reuters. Settlement cycle: ONA. Funds: Times of Oman. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #Dividends #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 20 Dec 2026: MSX 30's Thursday close of {market.msx30|index}, Barka Water and Power's interim dividend of {extra.bwpc_div.baiza|text} baiza a share with its record and payment dates, what a record date and T+2 settlement mean, the Brent oil price, growth in Oman's investment fund capital, and today's meetings."
+}
