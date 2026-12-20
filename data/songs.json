@@ -1,6 +1,6 @@
 {
   "about": "Songs the owner adds in the Instagram app (Add music) when posting. Every post gets one, from scripts/song_options.py. Rules are in prompts/run_slot.md step 3b.",
-  "refreshed_on": "2026-12-14",
+  "refreshed_on": "2026-12-20",
   "songs": [
     {
       "title": "Time",
@@ -109,6 +109,42 @@
       "trend": "on SocialBee's 2026 trending list",
       "sources": ["https://socialbee.com/blog/trending-instagram-songs-this-week/"],
       "added": "2026-12-14"
+    },
+    {
+      "title": "I'm With You",
+      "artist": "Avril Lavigne",
+      "slots": ["closing-bell"],
+      "fits": "a red day that looks bigger than it is: dramatic music for a small dip",
+      "trend": "dramatic slow-motion lip-syncs, used ironically for small frustrations (SocialBee, 17 Dec 2026)",
+      "sources": ["https://socialbee.com/blog/trending-instagram-songs-this-week/"],
+      "added": "2026-12-20"
+    },
+    {
+      "title": "Somewhere I Belong",
+      "artist": "Linkin Park",
+      "slots": ["before-the-bell", "week-in-review"],
+      "fits": "progress montages: a climb back, a year-to-date recap",
+      "trend": "progress montages and motivation videos (SocialBee, 17 Dec 2026)",
+      "sources": ["https://socialbee.com/blog/trending-instagram-songs-this-week/"],
+      "added": "2026-12-20"
+    },
+    {
+      "title": "The Blue Danube Waltz",
+      "artist": "Royal Symphony Orchestra",
+      "slots": ["kahwa-explainer", "company-spotlight"],
+      "fits": "calm classical instrumental for an unhurried explainer or spotlight",
+      "trend": "\"every girl for absolutely no reason\" haul trend (Later, 6 Nov 2026)",
+      "sources": ["https://later.com/blog/instagram-reels-trends/"],
+      "added": "2026-12-20"
+    },
+    {
+      "title": "Autumn Colors",
+      "artist": "LuLuMusic",
+      "slots": ["kahwa-explainer", "week-ahead"],
+      "fits": "soft acoustic instrumental, no vocals: guides and quiet weeks",
+      "trend": "soft acoustic instrumental for fall routines and baking videos (Dash Social, Oct 2026, updated 15 Dec 2026)",
+      "sources": ["https://www.dashsocial.com/blog/trending-instagram-reels-songs"],
+      "added": "2026-12-20"
     }
   ]
 }
