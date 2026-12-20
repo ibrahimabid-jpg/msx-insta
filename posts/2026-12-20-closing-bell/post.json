@@ -1,0 +1,320 @@
+{
+  "id": "2026-12-20-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-20T16:35:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "20 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 starts the week lower.",
+          "ar": "مؤشر MSX 30 يبدأ الأسبوع على انخفاض"
+        },
+        {
+          "type": "subhead",
+          "en": "Of {market.traded_securities|int} securities traded, {market.down|int} fell, {market.up|int} rose and {market.unchanged|int} were flat.",
+          "ar": "من {market.traded_securities|int} ورقة مالية متداولة، انخفضت {market.down|int} وارتفعت {market.up|int} واستقرت {market.unchanged|int}."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points on Sunday, a second straight fall"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Day change",
+              "label_ar": "التغير اليومي"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "market.trades",
+              "fmt": "int",
+              "label_en": "Trades",
+              "label_ar": "عدد الصفقات"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "In one line",
+          "body_en": "A small dip, but a wide one: over twice as many fell as rose.",
+          "body_ar": "تراجع محدود لكنه واسع: المنخفضة أكثر من ضعف المرتفعة."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Inside MSX 30: {indices.MSX30.down|int} down, {indices.MSX30.up|int} up",
+          "ar": "أسهم مؤشر MSX 30: {indices.MSX30.down|int} منخفضة مقابل {indices.MSX30.up|int} مرتفعة"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "indices.MSX30.down",
+              "fmt": "int",
+              "tone": "down",
+              "label_en": "Fell",
+              "label_ar": "انخفضت"
+            },
+            {
+              "ref": "indices.MSX30.up",
+              "fmt": "int",
+              "tone": "up",
+              "label_en": "Rose",
+              "label_ar": "ارتفعت"
+            },
+            {
+              "ref": "indices.MSX30.unchanged",
+              "fmt": "int",
+              "label_en": "Flat",
+              "label_ar": "دون تغيير"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "This count is called breadth: how many stocks rose against how many fell. The index dip was small, but the selling was spread wide.",
+          "ar": "يُسمّى هذا العدّ «اتساع السوق»: عدد الأسهم المرتفعة مقابل المنخفضة. كان تراجع المؤشر محدوداً، لكن الانخفاض كان واسع الانتشار."
+        },
+        {
+          "type": "callout",
+          "title_en": "Zoom out",
+          "body_en": "MSX 30 is still {extra.month.value|pct_abs} higher in December, above the 30 Nov close of {extra.month.from_close|index}.",
+          "body_ar": "لا يزال المؤشر مرتفعاً {extra.month.value|pct_abs} منذ بداية ديسمبر، فوق إغلاق نهاية نوفمبر البالغ {extra.month.from_close|index}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Every sector index fell",
+          "ar": "تراجعت جميع مؤشرات القطاعات"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Services: not one riser",
+          "body_en": "In the Services index, {indices.SINSI.down|int} stocks fell, {indices.SINSI.unchanged|int} were flat and none rose. It fell the most of the sector indices.",
+          "body_ar": "في مؤشر الخدمات انخفض {indices.SINSI.down|int} سهماً واستقر {indices.SINSI.unchanged|int} ولم يرتفع أي سهم، وكان الأكثر تراجعاً بين مؤشرات القطاعات."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The most traded names slipped too",
+          "ar": "الأسهم الأكثر تداولاً تراجعت أيضاً"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Oman Telecom alone drew {extra.otel_share.value|pct_abs} of the {market.turnover_omr|omr_m} traded today. Four of these five fell; OQ Exploration and Production was flat."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Biggest moves, and the money behind them",
+          "ar": "أكبر التحركات، وحجم التداول خلفها"
+        },
+        {
+          "type": "table",
+          "title_en": "Top gainers and fallers",
+          "title_ar": "الأكثر ارتفاعاً وانخفاضاً",
+          "columns": [
+            {
+              "label": "Security"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            },
+            {
+              "label": "Traded",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {"ref": "top.gainers.ABMB.name_en", "fmt": "text", "ar": "{top.gainers.ABMB.name_ar}"},
+              {"ref": "top.gainers.ABMB.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.ABMB.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.gainers.OFCI.name_en", "fmt": "text", "ar": "{top.gainers.OFCI.name_ar}"},
+              {"ref": "top.gainers.OFCI.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.OFCI.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.gainers.OCHL.name_en", "fmt": "text", "ar": "{top.gainers.OCHL.name_ar}"},
+              {"ref": "top.gainers.OCHL.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.OCHL.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.losers.OAB.name_en", "fmt": "text", "ar": "{top.losers.OAB.name_ar}"},
+              {"ref": "top.losers.OAB.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.OAB.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.losers.OQIC.name_en", "fmt": "text", "ar": "{top.losers.OQIC.name_ar}"},
+              {"ref": "top.losers.OQIC.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.OQIC.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.losers.OFMI.name_en", "fmt": "text", "ar": "{top.losers.OFMI.name_ar}"},
+              {"ref": "top.losers.OFMI.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.OFMI.turnover_omr", "fmt": "omr_round", "bold": true}
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "en": "No MSX disclosure explains these moves. Oman Chlorine, Oman Qatar Insurance and Oman Flour Mills moved on very little trading, under OMR 5,000 each."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "One baiza, {top.gainers.OFCI.change_pct|pct_abs}",
+          "ar": "بيسة واحدة تساوي {top.gainers.OFCI.change_pct|pct_abs}"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.ofci.prev_close",
+              "fmt": "omr",
+              "label_en": "Previous close (OMR)",
+              "label_ar": "الإغلاق السابق"
+            },
+            {
+              "ref": "extra.ofci.close",
+              "fmt": "omr",
+              "label_en": "Today's close (OMR)",
+              "label_ar": "إغلاق اليوم"
+            },
+            {
+              "ref": "top.gainers.OFCI.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Change",
+              "label_ar": "التغير"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Oman Fisheries rose by a single baiza. At such a low price, one baiza is a big percentage.",
+          "ar": "ارتفع سهم الأسماك العمانية بيسة واحدة فقط، وعند سعر منخفض كهذا تبدو البيسة الواحدة نسبة كبيرة."
+        },
+        {
+          "type": "callout",
+          "title_en": "Read the % with the price",
+          "body_en": "A % change compares the move with the starting price. Check the price and the money traded beside it.",
+          "body_ar": "تقيس النسبة المئوية الحركة مقارنة بسعر البداية، لذا انظر إلى السعر وقيمة التداول بجانبها."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for Monday's open",
+      "follow_ar": "تابعنا لافتتاح الاثنين"
+    }
+  ],
+  "caption": "Inside MSX 30 on Sunday, {indices.MSX30.down|int} stocks fell and only {indices.MSX30.up|int} rose. The index lost {market.change_pct|pct_abs} to {market.msx30|index}, its second straight fall.\n\nAcross the market, {market.down|int} securities fell and {market.up|int} rose, and every sector index slipped. That count of risers and fallers is called breadth. Oman Telecom drew {extra.otel_share.value|pct_abs} of all money traded.\n\nOman Arab Bank had the day's biggest % fall, {top.losers.OAB.change_pct|pct_abs}; no MSX disclosure explains the move. Oman Fisheries rose {top.gainers.OFCI.change_pct|pct_abs} on a one-baiza step.\n\nMSX 30 is still up {extra.month.value|pct_abs} in December. Do you check breadth, or only the index?\n\nداخل مؤشر MSX 30 يوم الأحد، انخفض {indices.MSX30.down|int} سهماً مقابل ارتفاع {indices.MSX30.up|int} فقط، وتراجع المؤشر {market.change_pct|pct_abs} إلى {market.msx30|index} في ثاني انخفاض على التوالي. وتراجعت جميع مؤشرات القطاعات، وهبط سهم بنك عمان العربي {top.losers.OAB.change_pct|pct_abs} دون إفصاح يفسر الحركة. ولا يزال المؤشر مرتفعاً {extra.month.value|pct_abs} منذ بداية ديسمبر.\n\nSource: Muscat Stock Exchange, 20 Dec 2026. Education, not investment advice.\n\n#MSX #MSX30 #MuscatStockExchange #OmanInvesting #Oman #ClosingBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings closing-bell card: MSX 30 closed at {market.msx30|index}, down {market.change_pct|pct_abs}, with breadth inside the index, every sector index lower, the most traded stocks, the biggest moves with the money traded, and how a one-baiza step became a {top.gainers.OFCI.change_pct|pct_abs} gain for Oman Fisheries."
+}
