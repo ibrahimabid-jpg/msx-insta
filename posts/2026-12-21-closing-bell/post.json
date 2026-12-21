@@ -1,0 +1,286 @@
+{
+  "id": "2026-12-21-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-21T16:03:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "21 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 ends a two-day fall.",
+          "ar": "مؤشر MSX 30 ينهي تراجعاً دام جلستين"
+        },
+        {
+          "type": "subhead",
+          "en": "One stock did most of the lifting: Bank Muscat, up {top.gainers.BKMB.change_pct|pct_abs}.",
+          "ar": "سهم واحد قاد معظم الصعود: بنك مسقط، مرتفعاً {top.gainers.BKMB.change_pct|pct_abs}."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points on Monday"
+        },
+        {
+          "type": "callout",
+          "title_en": "In one line",
+          "body_en": "A small gain for the index, carried mostly by one big bank.",
+          "body_ar": "مكسب محدود للمؤشر، حمله في معظمه بنك كبير واحد."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {"ref": "market.change_pct", "fmt": "pct", "tone": "auto", "label_en": "Day change", "label_ar": "التغير اليومي"},
+            {"ref": "market.turnover_omr", "fmt": "omr_m", "label_en": "Value traded", "label_ar": "قيمة التداول"},
+            {"ref": "market.trades", "fmt": "int", "label_en": "Trades", "label_ar": "عدد الصفقات"}
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Bank Muscat: the biggest weight, the biggest push",
+          "ar": "بنك مسقط: الوزن الأكبر والدفعة الأكبر"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {"ref": "extra.bkmb_weight.value", "fmt": "pct_abs", "label_en": "Weight in MSX 30", "label_ar": "وزنه في المؤشر"},
+            {"ref": "top.gainers.BKMB.change_pct", "fmt": "pct", "tone": "auto", "label_en": "Day change", "label_ar": "التغير اليومي"},
+            {"ref": "top.gainers.BKMB.turnover_omr", "fmt": "omr_m", "label_en": "Traded", "label_ar": "قيمة التداول"}
+          ]
+        },
+        {
+          "type": "text",
+          "en": "MSX 30 gives bigger companies more weight. Bank Muscat has the most, so its rise counted for more than any other move today.",
+          "ar": "يمنح مؤشر MSX 30 الشركات الأكبر وزناً أكبر. ولبنك مسقط الوزن الأعلى، لذا كان لارتفاعه الأثر الأكبر اليوم."
+        },
+        {
+          "type": "callout",
+          "title_en": "Under the surface",
+          "body_en": "Inside the index, {indices.MSX30.up|int} members rose and {indices.MSX30.down|int} fell. Across the market, {market.down|int} securities fell and {market.up|int} rose.",
+          "body_ar": "داخل المؤشر ارتفع {indices.MSX30.up|int} أسهم وانخفض {indices.MSX30.down|int}. وفي السوق كله انخفضت {market.down|int} ورقة مالية وارتفعت {market.up|int}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Two names drew almost half the money",
+          "ar": "سهمان استحوذا على نحو نصف قيمة التداول"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "columns": [
+            {"label": "Company"},
+            {"label": "Close (OMR)", "align": "right"},
+            {"label": "Change", "align": "right"},
+            {"label": "Traded", "align": "right"}
+          ],
+          "rows": [
+            [
+              {"ref": "top.most_active_turnover.OTEL.name_en", "fmt": "text", "ar": "{top.most_active_turnover.OTEL.name_ar}"},
+              {"ref": "extra.close.OTEL", "fmt": "omr"},
+              {"ref": "top.most_active_turnover.OTEL.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.most_active_turnover.OTEL.turnover_omr", "fmt": "omr_m", "bold": true}
+            ],
+            [
+              {"ref": "top.most_active_turnover.BKMB.name_en", "fmt": "text", "ar": "{top.most_active_turnover.BKMB.name_ar}"},
+              {"ref": "extra.close.BKMB", "fmt": "omr"},
+              {"ref": "top.most_active_turnover.BKMB.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.most_active_turnover.BKMB.turnover_omr", "fmt": "omr_m", "bold": true}
+            ],
+            [
+              {"ref": "top.most_active_turnover.OQEP.name_en", "fmt": "text", "ar": "{top.most_active_turnover.OQEP.name_ar}"},
+              {"ref": "extra.close.OQEP", "fmt": "omr"},
+              {"ref": "top.most_active_turnover.OQEP.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.most_active_turnover.OQEP.turnover_omr", "fmt": "omr_m", "bold": true}
+            ],
+            [
+              {"ref": "top.most_active_turnover.BKSB.name_en", "fmt": "text", "ar": "{top.most_active_turnover.BKSB.name_ar}"},
+              {"ref": "extra.close.BKSB", "fmt": "omr"},
+              {"ref": "top.most_active_turnover.BKSB.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.most_active_turnover.BKSB.turnover_omr", "fmt": "omr_m", "bold": true}
+            ],
+            [
+              {"ref": "top.most_active_turnover.OQBI.name_en", "fmt": "text", "ar": "{top.most_active_turnover.OQBI.name_ar}"},
+              {"ref": "extra.close.OQBI", "fmt": "omr"},
+              {"ref": "top.most_active_turnover.OQBI.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.most_active_turnover.OQBI.turnover_omr", "fmt": "omr_m", "bold": true}
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Oman Telecom and Bank Muscat together drew {extra.top2_share.value|pct_abs} of the {market.turnover_omr|omr_m} traded today."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Sector indices split",
+          "ar": "مؤشرات القطاعات متباينة"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {"label_en": "Financial", "label_ar": "المالي", "ref": "indices.BKINV.change_pct", "fmt": "pct"},
+            {"label_en": "Industry", "label_ar": "الصناعة", "ref": "indices.INDSI.change_pct", "fmt": "pct"},
+            {"label_en": "Services", "label_ar": "الخدمات", "ref": "indices.SINSI.change_pct", "fmt": "pct"},
+            {"label_en": "Shariah index", "label_ar": "المؤشر الشرعي", "ref": "indices.MSXSI.change_pct", "fmt": "pct"}
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Industry fell the most",
+          "body_en": "Industry lost {indices.INDSI.change_pct|pct_abs} and the Shariah index slipped too. Services and Financial edged up.",
+          "body_ar": "تراجع مؤشر الصناعة {indices.INDSI.change_pct|pct_abs} وانخفض المؤشر الشرعي أيضاً، بينما ارتفع مؤشرا الخدمات والقطاع المالي ارتفاعاً طفيفاً."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Biggest moves, and the money behind them",
+          "ar": "أكبر التحركات، وحجم التداول خلفها"
+        },
+        {
+          "type": "table",
+          "title_en": "Top gainers and fallers",
+          "title_ar": "الأكثر ارتفاعاً وانخفاضاً",
+          "columns": [
+            {"label": "Security"},
+            {"label": "Change", "align": "right"},
+            {"label": "Traded", "align": "right"}
+          ],
+          "rows": [
+            [
+              {"ref": "top.gainers.RCCI.name_en", "fmt": "text", "ar": "{top.gainers.RCCI.name_ar}"},
+              {"ref": "top.gainers.RCCI.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.RCCI.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.gainers.BMPB.name_en", "fmt": "text", "ar": "{top.gainers.BMPB.name_ar}"},
+              {"ref": "top.gainers.BMPB.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.BMPB.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.gainers.MGMC.name_en", "fmt": "text", "ar": "{top.gainers.MGMC.name_ar}"},
+              {"ref": "top.gainers.MGMC.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.MGMC.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.losers.OCHL.name_en", "fmt": "text", "ar": "{top.losers.OCHL.name_ar}"},
+              {"ref": "top.losers.OCHL.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.OCHL.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.losers.OMCB.name_en", "fmt": "text", "ar": "{top.losers.OMCB.name_ar}"},
+              {"ref": "top.losers.OMCB.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.OMCB.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.losers.AMII.name_en", "fmt": "text", "ar": "{top.losers.AMII.name_ar}"},
+              {"ref": "top.losers.AMII.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.AMII.turnover_omr", "fmt": "omr_round", "bold": true}
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Four of these six moved on very little trading, under OMR 5,000 each. Two are bonds, not shares. No disclosure explains these moves; Raysut Cement's news is next."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Raysut Cement settles its gas debt",
+          "ar": "ريسوت للأسمنت تسوّي ديون الغاز"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.rcci_settlement.total",
+          "fmt": "omr_m",
+          "label_en": "Owed to Integrated Gas Company",
+          "label_ar": "مستحقة لشركة الغاز المتكاملة",
+          "note_en": "now in three payments, after {extra.rcci_settlement.waived|omr_m} of interest was waived (cancelled)"
+        },
+        {
+          "type": "callout",
+          "title_en": "Did the news move the price?",
+          "body_en": "The disclosure does not mention the share price, so we can't say it caused the rise.",
+          "body_ar": "لا يذكر الإفصاح سعر السهم، لذا لا يمكن القول إنه سبب الارتفاع."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch: three payments to 2031",
+          "ar": "ما يجب متابعته: ثلاث دفعات حتى 2031"
+        },
+        {
+          "type": "table",
+          "title_en": "Raysut Cement's payment schedule",
+          "title_ar": "جدول سداد ريسوت للأسمنت",
+          "columns": [
+            {"label": "When"},
+            {"label": "Amount", "align": "right"}
+          ],
+          "rows": [
+            [
+              {"ref": "extra.rcci_settlement.p1_when", "fmt": "text", "ar": "{extra.rcci_settlement.p1_when_ar}"},
+              {"ref": "extra.rcci_settlement.p1", "fmt": "omr_m", "bold": true}
+            ],
+            [
+              {"ref": "extra.rcci_settlement.p2_when", "fmt": "text", "ar": "{extra.rcci_settlement.p2_when_ar}"},
+              {"ref": "extra.rcci_settlement.p2", "fmt": "omr_m", "bold": true}
+            ],
+            [
+              {"ref": "extra.rcci_settlement.p3_when", "fmt": "text", "ar": "{extra.rcci_settlement.p3_when_ar}"},
+              {"ref": "extra.rcci_settlement.p3", "fmt": "omr_m", "bold": true}
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "The bigger picture",
+          "body_en": "Raysut says the deal is part of a financial restructuring that also doubled its share capital, to {extra.rcci_settlement.capital_to|omr_m}. It is still studying other ways to fund itself.",
+          "body_ar": "تقول ريسوت إن التسوية جزء من إعادة هيكلة مالية ضاعفت أيضاً رأس مالها إلى {extra.rcci_settlement.capital_to_ar}، وإنها تدرس خيارات تمويل أخرى."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for Tuesday's open",
+      "follow_ar": "تابعنا لافتتاح الثلاثاء"
+    }
+  ],
+  "caption": "Bank Muscat carries the biggest weight in MSX 30, {extra.bkmb_weight.value|pct_abs}. On Monday it rose {top.gainers.BKMB.change_pct|pct_abs} and did most of the lifting: the index ended a two-day fall, up {market.change_pct|pct_abs} to {market.msx30|index}.\n\nUnder the surface it was a split day. Inside the index, {indices.MSX30.up|int} members rose and {indices.MSX30.down|int} fell; across the market, {market.down|int} securities fell and {market.up|int} rose. Oman Telecom and Bank Muscat drew {extra.top2_share.value|pct_abs} of all money traded.\n\nTop gainer Raysut Cement ({top.gainers.RCCI.change_pct|pct}) disclosed this morning that it will pay the {extra.rcci_settlement.total|omr_m} it owes Integrated Gas Company in three payments to 2031, after {extra.rcci_settlement.waived|omr_m} of interest was waived. The disclosure does not mention the share price.\n\nDo you read a company's disclosures, or only its price move?\n\nارتفع سهم بنك مسقط، صاحب الوزن الأكبر في مؤشر MSX 30 بنسبة {extra.bkmb_weight.value|pct_abs}، بنسبة {top.gainers.BKMB.change_pct|pct_abs} يوم الاثنين، وقاد معظم صعود المؤشر الذي أنهى تراجعاً دام جلستين مرتفعاً {market.change_pct|pct_abs} إلى {market.msx30|index}. وأفصحت ريسوت للأسمنت، الأكثر ارتفاعاً، عن تسوية ديونها لشركة الغاز المتكاملة البالغة {extra.rcci_settlement.total_ar} على ثلاث دفعات حتى 2031 بعد الإعفاء من فوائد بقيمة {extra.rcci_settlement.waived_ar}.\n\nSource: Muscat Stock Exchange, 21 Dec 2026, and Raysut Cement's disclosure to MSX. Education, not investment advice.\n\n#MSX #MSX30 #MuscatStockExchange #BankMuscat #RaysutCement #OmanInvesting #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings closing-bell card: MSX 30 closed at {market.msx30|index}, up {market.change_pct|pct_abs}, led by Bank Muscat, the index's biggest member; with the most traded stocks, sector index moves, the biggest gainers and fallers with the money traded, and Raysut Cement's settlement of {extra.rcci_settlement.total|omr_m} owed to Integrated Gas Company."
+}
