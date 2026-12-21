@@ -1,0 +1,159 @@
+{
+  "id": "2026-12-21-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-21T09:32:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "21 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 20 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: a buyback wrapped up, and a dividend plan.",
+          "ar": "قبل الافتتاح: بيع أسهم الخزينة يكتمل، وخطة لتوزيع الأرباح"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Sunday's close",
+          "label_ar": "إغلاق الأحد",
+          "note_en": "Where MSX 30 starts today"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Sunday",
+              "label_ar": "الأحد"
+            },
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December so far",
+              "label_ar": "منذ بداية ديسمبر"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2026 so far",
+              "label_ar": "منذ بداية العام"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Three company disclosures since Sunday's close. No dividend record dates or AGMs today, and Brent is higher this morning.",
+          "body_ar": "ثلاثة إفصاحات للشركات منذ إغلاق الأحد، ولا تواريخ سجل أو جمعيات عامة اليوم، وبرنت مرتفع هذا الصباح."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "OQ Exploration and Production sells all its treasury shares",
+          "ar": "أوكيو للاستكشاف والإنتاج تبيع كل أسهم الخزينة"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.oqep_treasury.shares",
+          "fmt": "num",
+          "label_en": "Treasury shares, now all sold",
+          "label_ar": "أسهم خزينة بيعت بالكامل",
+          "note_en": "The buyback ended {extra.oqep_treasury.buyback_ended|text}; the final sale came in {extra.oqep_treasury.final_sale|text}."
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: treasury shares",
+          "body_en": "Shares a company buys back from the market and holds itself. The company says Oman's rules gave it one year to dispose of them.",
+          "body_ar": "أسهم تشتريها الشركة من السوق وتحتفظ بها. وتقول الشركة إن اللوائح في عُمان منحتها سنة واحدة للتصرف فيها."
+        },
+        {
+          "type": "note",
+          "en": "OQEP disclosure, posted on MSX 21 Dec. Rule it cites: Article 91, FSA regulation for public joint stock companies."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Abraj Energy Services sets a dividend plan for {extra.abrj_div_policy.years|text}",
+          "ar": "أبراج تضع سياسة لتوزيع الأرباح من {extra.abrj_div_policy.years_ar|text}"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.abrj_div_policy.growth_range",
+          "fmt": "text",
+          "label_en": "Planned rise in the dividend each year",
+          "label_ar": "الزيادة السنوية المستهدفة في التوزيعات",
+          "note_en": "The board approved the policy on {extra.abrj_div_policy.approved|text}. Dividends are paid once a year."
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: progressive dividend",
+          "body_en": "A plan to raise the payout every year. It is not a promise: the board proposes each dividend, shareholders vote at the AGM, and the board can revise the policy.",
+          "body_ar": "خطة لزيادة التوزيعات كل عام، وليست التزاماً: يقترح المجلس كل توزيع، ويصوّت عليه المساهمون في الجمعية العامة، ويمكن للمجلس تعديل السياسة."
+        },
+        {
+          "type": "note",
+          "en": "Abraj dividend distribution policy, posted on MSX 21 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The rest of today's watch list",
+          "ar": "بقية قائمة المتابعة اليوم"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.brent.value",
+          "fmt": "num1",
+          "prefix": "$",
+          "label_en": "Brent crude, early Monday",
+          "label_ar": "خام برنت، دولار للبرميل",
+          "note_en": "Up {extra.brent.change_pct|pct_abs} in early trade, on worries over attacks on tankers and oil facilities"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Oman headline",
+              "title_ar": "خبر اقتصادي",
+              "body_en": "Oman awarded 112 government tenders worth about OMR 804m so far this year, its tenders authority said on Sunday."
+            },
+            {
+              "title_en": "Oman Oil Marketing",
+              "title_ar": "النفط العمانية للتسويق",
+              "body_en": "Named Issa Al Saadi its chief financial officer. Its general meeting is tomorrow, 22 Dec."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "No record dates or AGMs today. Brent: Reuters, 21 Dec. Tenders: Oman Observer, 20 Dec. Meetings: Financial Services Authority."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "OQ Exploration and Production has sold all {extra.oqep_treasury.shares|num} shares it had bought back, it said in a disclosure posted on MSX this morning.\n\nThose were treasury shares: shares a company buys back and holds itself. The company says Oman's rules gave it one year to dispose of them.\n\nAlso new: Abraj Energy Services plans to raise its dividend by {extra.abrj_div_policy.growth_range|text} a year for {extra.abrj_div_policy.years|text}, with each payout still up to a shareholder vote. MSX 30 closed Sunday at {market.msx30|index}, down {market.change_pct|pct_abs}, and Brent was near ${extra.brent.value|num1} a barrel early today.\n\nDo you check a company's dividend policy, or only its last payout?\n\nباعت أوكيو للاستكشاف والإنتاج جميع أسهم الخزينة البالغ عددها {extra.oqep_treasury.shares|num} سهماً، وهي أسهم أعادت شراءها ضمن برنامج لإعادة شراء الأسهم. وتعتزم أبراج لخدمات الطاقة زيادة توزيعاتها السنوية بنسبة تتراوح بين {extra.abrj_div_policy.growth_range_ar|text} للسنوات المالية من {extra.abrj_div_policy.years_ar|text}، على أن يصوّت المساهمون على كل توزيع. وأغلق مؤشر MSX 30 يوم الأحد عند {market.msx30|index}.\n\nSource: Muscat Stock Exchange, close of 20 Dec 2026, and company disclosures to MSX, 20 and 21 Dec 2026. Brent: Reuters. Tenders: Oman Observer. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #Dividends #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 21 Dec 2026: MSX 30's Sunday close of {market.msx30|index}, OQ Exploration and Production's sale of all {extra.oqep_treasury.shares|num} of its treasury shares and what treasury shares are, Abraj Energy Services' plan to raise its dividend by {extra.abrj_div_policy.growth_range|text} a year, the Brent oil price, Oman's government tenders this year, and Oman Oil Marketing's new finance chief and meeting."
+}
