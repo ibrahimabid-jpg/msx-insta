@@ -1,0 +1,171 @@
+{
+  "id": "2026-12-22-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-22T09:25:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "22 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 21 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: a quiet morning, one meeting",
+          "ar": "قبل الافتتاح: صباح هادئ واجتماع واحد"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Monday's close",
+          "label_ar": "إغلاق الاثنين",
+          "note_en": "Where MSX 30 starts today"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {"ref": "market.change_pct", "fmt": "pct", "tone": "auto", "label_en": "Monday", "label_ar": "الاثنين"},
+            {"ref": "periods.month.change_pct", "fmt": "pct", "tone": "auto", "label_en": "December so far", "label_ar": "منذ بداية ديسمبر"},
+            {"ref": "periods.ytd.change_pct", "fmt": "pct", "tone": "auto", "label_en": "2026 so far", "label_ar": "منذ بداية العام"}
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Since Monday's close: no company disclosures except fund prices, and no MSX circulars. One shareholder meeting today, no record dates, and Brent is a little lower.",
+          "body_ar": "منذ إغلاق الاثنين: لا إفصاحات للشركات سوى أسعار الصناديق، ولا تعاميم. اجتماع واحد للمساهمين اليوم، ولا تواريخ سجل، وبرنت منخفض قليلاً."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Today at {extra.ooms_meeting.time|text}: Oman Oil Marketing's shareholders meet",
+          "ar": "اليوم {extra.ooms_meeting.time_ar|text}: اجتماع مساهمي النفط العمانية للتسويق"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {"ref": "extra.ooms_9m.net_profit_2026", "fmt": "omr_m", "label_en": "Net profit, Jan to Sep 2026", "label_ar": "صافي الربح، يناير إلى سبتمبر 2026"},
+            {"ref": "extra.ooms_9m.net_profit_2025", "fmt": "omr_m", "label_en": "Same months of 2025", "label_ar": "الفترة نفسها من 2025"}
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Profit roughly doubled as revenue rose {extra.ooms_9m.revenue_change_pct|pct_abs} to {extra.ooms_9m.revenue_2026|omr_m}.",
+          "ar": "تضاعف الربح تقريباً مع ارتفاع الإيرادات {extra.ooms_9m.revenue_change_pct|pct_abs} إلى {extra.ooms_9m.revenue_2026_m|num1} مليون ريال عُماني."
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: general meeting",
+          "body_en": "Where shareholders vote: on board members, dividends, the auditor and more. Today's is an ordinary general meeting, held online.",
+          "body_ar": "اجتماع يصوّت فيه المساهمون على أعضاء مجلس الإدارة والتوزيعات ومراقب الحسابات وغيرها. واجتماع اليوم جمعية عامة عادية تُعقد عن بُعد."
+        },
+        {
+          "type": "note",
+          "en": "Meeting: Financial Services Authority list. Profit: Oman Oil Marketing's unaudited results to 30 Sep, disclosed on MSX 12 Nov."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Oman headline: Omanisation turns mandatory in oil and gas services",
+          "ar": "خبر اقتصادي: التعمين يصبح إلزامياً في خدمات النفط والغاز"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.omanisation.job_titles",
+          "fmt": "int",
+          "label_en": "Job titles covered",
+          "label_ar": "مسمى وظيفياً يشملها القرار",
+          "note_en": "From {extra.omanisation.start|text}, at oil and gas contracting and service companies"
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: Omanisation",
+          "body_en": "Rules that require companies to fill set jobs with Omani nationals. This scheme began in 2024 in phases; from January it becomes a requirement.",
+          "body_ar": "قواعد تُلزم الشركات بشغل وظائف محددة بمواطنين عُمانيين. بدأت هذه المبادرة في 2024 بصورة تدريجية، وتصبح إلزامية اعتباراً من يناير."
+        },
+        {
+          "type": "note",
+          "en": "Ministry of Energy and Minerals, via ONA and Times of Oman, 21 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Two prices to know this morning",
+          "ar": "سعران يهمّانك هذا الصباح"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {"ref": "extra.brent.value", "fmt": "num1", "prefix": "$", "label_en": "Brent crude, a barrel", "label_ar": "خام برنت، دولار للبرميل"},
+            {"ref": "extra.tbill.yield_pct", "fmt": "pct_abs", "label_en": "Oman {extra.tbill.days|int}-day T-bill yield", "label_ar": "عائد أذون الخزانة لأجل {extra.tbill.days|int} يوماً"}
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Brent slipped {extra.brent.change_cents_abs|int} cents early Tuesday: Saudi crude exports hit their highest since February, while ship attacks in the Strait of Hormuz go on.",
+          "ar": "تراجع برنت {extra.brent.change_cents_abs|int} سنتاً صباح الثلاثاء، مع بلوغ صادرات النفط السعودية أعلى مستوى منذ فبراير، فيما تتواصل الهجمات على السفن في مضيق هرمز."
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: treasury bill",
+          "body_en": "Short-term government borrowing. Monday's sale raised {extra.tbill.raised|omr_m}. The yield is the yearly return the bills pay, a yardstick for short-term rates.",
+          "body_ar": "اقتراض حكومي قصير الأجل. جمع إصدار الاثنين {extra.tbill.raised_m|num1} مليون ريال عُماني. والعائد هو ما تدرّه الأذون سنوياً، وهو مقياس لأسعار الفائدة قصيرة الأجل."
+        },
+        {
+          "type": "note",
+          "en": "Brent: Reuters, early 22 Dec. Treasury bills: ONA via Times of Oman, 21 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Oman Oil Marketing",
+              "title_ar": "النفط العمانية للتسويق",
+              "body_en": "Look for today's meeting resolutions on MSX: companies disclose them after the vote."
+            },
+            {
+              "title_en": "Hotels Management Co. International",
+              "title_ar": "الشركة العالمية لإدارة الفنادق",
+              "body_en": "Holds its annual general meeting and an extraordinary one (EGM) on Thursday 24 Dec, online."
+            },
+            {
+              "title_en": "The last sessions of 2026",
+              "title_ar": "آخر جلسات 2026",
+              "body_en": "Eight trading sessions are left this year, including today. No MSX holidays are listed for the rest of December."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Meetings: Financial Services Authority. Holidays: MSX exchange holidays page."
+        }
+      ]
+    },
+    {"closing": true}
+  ],
+  "caption": "No new company news overnight: since Monday's close, MSX has posted no company disclosures, apart from routine fund prices, and no circulars.\n\nSo today's list is short. Oman Oil Marketing's shareholders meet at {extra.ooms_meeting.time|text}; its profit for the first nine months of 2026 was {extra.ooms_9m.net_profit_2026|omr_m}, up from {extra.ooms_9m.net_profit_2025|omr_m}. From {extra.omanisation.start|text}, Omanisation becomes mandatory for {extra.omanisation.job_titles|int} job titles at oil and gas contracting and service companies. Brent is near ${extra.brent.value|num1} a barrel.\n\nMSX 30 starts at {market.msx30|index}, after Monday's {market.change_pct|pct_abs} rise.\n\nDo you follow companies' general meetings, or only their results?\n\nلا إفصاحات جديدة للشركات، باستثناء أسعار الصناديق، ولا تعاميم منذ إغلاق الاثنين. يعقد مساهمو النفط العمانية للتسويق جمعيتهم العامة العادية اليوم {extra.ooms_meeting.time_ar|text}، ويصبح التعمين إلزامياً في {extra.omanisation.job_titles|int} مسمى وظيفياً لدى شركات المقاولات والخدمات في قطاع النفط والغاز اعتباراً من {extra.omanisation.start_ar|text}. وأغلق مؤشر MSX 30 يوم الاثنين عند {market.msx30|index}.\n\nSource: Muscat Stock Exchange, close of 21 Dec 2026, and Oman Oil Marketing's results disclosure to MSX. Meetings: Financial Services Authority. Brent: Reuters. Omanisation and treasury bills: ONA via Times of Oman. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #Omanisation #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 22 Dec 2026: MSX 30's Monday close of {market.msx30|index} with no new company disclosures since, Oman Oil Marketing's general meeting today and its nine-month profit, mandatory Omanisation for {extra.omanisation.job_titles|int} oil and gas job titles from {extra.omanisation.start|text}, the Brent price and Oman's {extra.tbill.days|int}-day treasury bill yield, and what to watch next."
+}
