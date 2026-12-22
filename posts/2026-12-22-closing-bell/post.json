@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-22-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-22T16:05:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "22 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 rose again, on less money.",
+          "ar": "مؤشر MSX 30 يرتفع مجدداً بسيولة أقل"
+        },
+        {
+          "type": "subhead",
+          "en": "Value traded fell {extra.daily_stats.value_change_pct|pct_abs} from Monday. The number of trades went up.",
+          "ar": "تراجعت قيمة التداول {extra.daily_stats.value_change_pct|pct_abs} عن يوم الاثنين، بينما ارتفع عدد الصفقات."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points on Tuesday, a second straight rise"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Day change",
+              "label_ar": "التغير اليومي"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "market.trades",
+              "fmt": "int",
+              "label_en": "Trades",
+              "label_ar": "عدد الصفقات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Less money, more deals",
+          "ar": "أموال أقل، وصفقات أكثر"
+        },
+        {
+          "type": "table",
+          "title_en": "The whole market, Monday vs Tuesday",
+          "title_ar": "السوق كله، الاثنين مقابل الثلاثاء",
+          "columns": [
+            {"label": ""},
+            {"label": "Monday", "align": "right"},
+            {"label": "Tuesday", "align": "right"},
+            {"label": "Change", "align": "right"}
+          ],
+          "rows": [
+            [
+              {"text": "Value traded", "ar": "قيمة التداول"},
+              {"ref": "extra.daily_stats.prev_turnover_omr", "fmt": "omr_m"},
+              {"ref": "extra.daily_stats.turnover_omr", "fmt": "omr_m", "bold": true},
+              {"ref": "extra.daily_stats.value_change_pct", "fmt": "pct", "tone": "auto"}
+            ],
+            [
+              {"text": "Trades", "ar": "عدد الصفقات"},
+              {"ref": "extra.daily_stats.prev_trades", "fmt": "int"},
+              {"ref": "extra.daily_stats.trades", "fmt": "int", "bold": true},
+              {"ref": "extra.daily_stats.trades_change_pct", "fmt": "pct", "tone": "auto"}
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Value traded is the money that changed hands. Trades counts the separate deals. More deals for less money means the average deal was smaller.",
+          "ar": "قيمة التداول هي الأموال التي تبادلت الأيدي، وعدد الصفقات هو عدد العمليات المنفذة. صفقات أكثر بأموال أقل تعني أن متوسط الصفقة كان أصغر."
+        },
+        {
+          "type": "callout",
+          "title_en": "Under the surface",
+          "body_en": "{market.up|int} securities rose, {market.down|int} fell and {market.unchanged|int} were flat. Inside MSX 30, {indices.MSX30.up|int} rose and {indices.MSX30.down|int} fell.",
+          "body_ar": "ارتفعت {market.up|int} ورقة مالية وانخفضت {market.down|int} واستقرت {market.unchanged|int}. وداخل المؤشر ارتفعت {indices.MSX30.up|int} أسهم وانخفضت {indices.MSX30.down|int}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "{top.most_active_turnover.LIVA.turnover_omr|omr_m} in just {extra.trades.LIVA|int} trades",
+          "ar": "{extra.ar.liva_value} في {extra.trades.LIVA|int} صفقات فقط"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "columns": [
+            {"label": "Company"},
+            {"label": "Change", "align": "right"},
+            {"label": "Traded", "align": "right"},
+            {"label": "Trades", "align": "right"}
+          ],
+          "rows": [
+            [
+              {"ref": "top.most_active_turnover.OTEL.name_en", "fmt": "text", "ar": "{top.most_active_turnover.OTEL.name_ar}"},
+              {"ref": "top.most_active_turnover.OTEL.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.most_active_turnover.OTEL.turnover_omr", "fmt": "omr_m"},
+              {"ref": "extra.trades.OTEL", "fmt": "int", "bold": true}
+            ],
+            [
+              {"ref": "top.most_active_turnover.LIVA.name_en", "fmt": "text", "ar": "{top.most_active_turnover.LIVA.name_ar}"},
+              {"ref": "top.most_active_turnover.LIVA.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.most_active_turnover.LIVA.turnover_omr", "fmt": "omr_m"},
+              {"ref": "extra.trades.LIVA", "fmt": "int", "bold": true}
+            ],
+            [
+              {"ref": "top.most_active_turnover.OQGN.name_en", "fmt": "text", "ar": "{top.most_active_turnover.OQGN.name_ar}"},
+              {"ref": "top.most_active_turnover.OQGN.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.most_active_turnover.OQGN.turnover_omr", "fmt": "omr_m"},
+              {"ref": "extra.trades.OQGN", "fmt": "int", "bold": true}
+            ],
+            [
+              {"ref": "top.most_active_turnover.BKSB.name_en", "fmt": "text", "ar": "{top.most_active_turnover.BKSB.name_ar}"},
+              {"ref": "top.most_active_turnover.BKSB.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.most_active_turnover.BKSB.turnover_omr", "fmt": "omr_m"},
+              {"ref": "extra.trades.BKSB", "fmt": "int", "bold": true}
+            ],
+            [
+              {"ref": "top.most_active_turnover.OQBI.name_en", "fmt": "text", "ar": "{top.most_active_turnover.OQBI.name_ar}"},
+              {"ref": "top.most_active_turnover.OQBI.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.most_active_turnover.OQBI.turnover_omr", "fmt": "omr_m"},
+              {"ref": "extra.trades.OQBI", "fmt": "int", "bold": true}
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Count the trades",
+          "body_en": "Big value can come from many small deals or a few large ones. Liva Group drew the second-most money, and its price did not move.",
+          "body_ar": "قد تأتي القيمة الكبيرة من صفقات صغيرة كثيرة أو من صفقات كبيرة قليلة. استقطبت مجموعة ليفا ثاني أعلى قيمة تداول، ولم يتغير سعر سهمها."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The biggest share moves came on tiny trades",
+          "ar": "أكبر تحركات الأسهم جاءت بتداولات ضئيلة"
+        },
+        {
+          "type": "table",
+          "title_en": "Top gainers and fallers among company shares",
+          "title_ar": "الأكثر ارتفاعاً وانخفاضاً بين أسهم الشركات",
+          "columns": [
+            {"label": "Company"},
+            {"label": "Change", "align": "right"},
+            {"label": "Traded", "align": "right"},
+            {"label": "Trades", "align": "right"}
+          ],
+          "rows": [
+            [
+              {"ref": "top.gainers.OCHL.name_en", "fmt": "text", "ar": "{top.gainers.OCHL.name_ar}"},
+              {"ref": "top.gainers.OCHL.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.OCHL.turnover_omr", "fmt": "omr_round"},
+              {"ref": "extra.trades.OCHL", "fmt": "int", "bold": true}
+            ],
+            [
+              {"text": "National Biscuit Industries", "ar": "{top.gainers.NBII.name_ar}"},
+              {"ref": "top.gainers.NBII.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.NBII.turnover_omr", "fmt": "omr_round"},
+              {"ref": "extra.trades.NBII", "fmt": "int", "bold": true}
+            ],
+            [
+              {"ref": "top.gainers.AMCI.name_en", "fmt": "text", "ar": "{top.gainers.AMCI.name_ar}"},
+              {"ref": "top.gainers.AMCI.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.AMCI.turnover_omr", "fmt": "omr_round"},
+              {"ref": "extra.trades.AMCI", "fmt": "int", "bold": true}
+            ],
+            [
+              {"ref": "top.losers.SFMI.name_en", "fmt": "text", "ar": "{top.losers.SFMI.name_ar}"},
+              {"ref": "top.losers.SFMI.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.SFMI.turnover_omr", "fmt": "omr_round"},
+              {"ref": "extra.trades.SFMI", "fmt": "int", "bold": true}
+            ],
+            [
+              {"ref": "top.losers.BACS.name_en", "fmt": "text", "ar": "{top.losers.BACS.name_ar}"},
+              {"ref": "top.losers.BACS.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.BACS.turnover_omr", "fmt": "omr_round"},
+              {"ref": "extra.trades.BACS", "fmt": "int", "bold": true}
+            ],
+            [
+              {"text": "Dhofar Intl. Development", "ar": "{top.losers.DIDI.name_ar}"},
+              {"ref": "top.losers.DIDI.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.DIDI.turnover_omr", "fmt": "omr_round"},
+              {"ref": "extra.trades.DIDI", "fmt": "int", "bold": true}
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Each traded less than OMR 5,000: very little trading. No MSX disclosure explains these moves. Bonds and funds are left out."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Services led, Industry slipped",
+          "ar": "الخدمات في الصدارة، والصناعة تتراجع"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {"label_en": "Services", "label_ar": "الخدمات", "ref": "indices.SINSI.change_pct", "fmt": "pct"},
+            {"label_en": "Financial", "label_ar": "المالي", "ref": "indices.BKINV.change_pct", "fmt": "pct"},
+            {"label_en": "Industry", "label_ar": "الصناعة", "ref": "indices.INDSI.change_pct", "fmt": "pct"},
+            {"label_en": "Shariah index", "label_ar": "المؤشر الشرعي", "ref": "indices.MSXSI.change_pct", "fmt": "pct"}
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "What to watch: the year's finish",
+          "body_en": "Seven trading sessions are left in 2026. MSX 30 is up {extra.ytd.value|pct_abs} since the end of 2025.",
+          "body_ar": "تتبقى سبع جلسات تداول في 2026، ومؤشر MSX 30 مرتفع {extra.ytd.value|pct_abs} منذ نهاية 2025."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for Wednesday's open",
+      "follow_ar": "تابعنا لافتتاح الأربعاء"
+    }
+  ],
+  "caption": "Less money, more deals: value traded on MSX fell {extra.daily_stats.value_change_pct|pct_abs} from Monday, yet the number of trades went up.\n\nMSX 30 rose for a second day, up {market.change_pct|pct_abs} to {market.msx30|index}. {market.up|int} securities rose, {market.down|int} fell and {market.unchanged|int} were flat.\n\nLiva Group drew the second-most money, {top.most_active_turnover.LIVA.turnover_omr|omr_m}, in just {extra.trades.LIVA|int} trades, and its price did not move. The day's biggest % moves among company shares each came on under OMR 5,000 of trading.\n\nValue traded shows how much money moved. The number of trades shows how many deals it took. Do you check both?\n\nارتفع مؤشر MSX 30 للجلسة الثانية على التوالي يوم الثلاثاء بنسبة {market.change_pct|pct_abs} إلى {market.msx30|index}، لكن قيمة التداول تراجعت {extra.daily_stats.value_change_pct|pct_abs} إلى {extra.ar.value} بينما ارتفع عدد الصفقات. واستقطبت مجموعة ليفا {extra.ar.liva_value} في {extra.trades.LIVA|int} صفقات فقط دون أن يتغير سعرها.\n\nSource: Muscat Stock Exchange, 22 Dec 2026 (Market Watch and Daily Statistics). Education, not investment advice.\n\n#MSX #MSX30 #MuscatStockExchange #OmanInvesting #Oman #ClosingBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings closing-bell card: MSX 30 closed at {market.msx30|index}, up {market.change_pct|pct_abs}, as value traded fell {extra.daily_stats.value_change_pct|pct_abs} from Monday while trades rose; with the most traded stocks and their trade counts, the biggest moves among company shares, and sector index changes."
+}
