@@ -1,0 +1,280 @@
+{
+  "id": "2026-12-23-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-23T16:08:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "23 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 rose for a third day in a row.",
+          "ar": "مؤشر MSX 30 يرتفع للجلسة الثالثة على التوالي"
+        },
+        {
+          "type": "subhead",
+          "en": "Two big names did the lifting. Across the market, {market.down|int} securities fell and {market.up|int} rose.",
+          "ar": "سهمان كبيران قادا الصعود، بينما انخفضت {market.down|int} ورقة مالية في السوق وارتفعت {market.up|int}."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points on Wednesday"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Day change",
+              "label_ar": "التغير اليومي"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "market.trades",
+              "fmt": "int",
+              "label_en": "Trades",
+              "label_ar": "عدد الصفقات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Who moved the most",
+          "ar": "الأكثر ارتفاعاً والأكثر انخفاضاً"
+        },
+        {
+          "type": "bars",
+          "title_en": "Biggest gainers",
+          "title_ar": "الأكثر ارتفاعاً",
+          "toned": true,
+          "diverging": false,
+          "items": [
+            {
+              "label_en": "Liva bonds 2024",
+              "label_ar": "{top.gainers.LGCB.name_ar|text}",
+              "ref": "top.gainers.LGCB.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Ominvest bonds 2024",
+              "label_ar": "{top.gainers.OMCB.name_ar|text}",
+              "ref": "top.gainers.OMCB.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "{top.gainers.OTEL.name_en|text}",
+              "label_ar": "{top.gainers.OTEL.name_ar|text}",
+              "ref": "top.gainers.OTEL.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title_en": "Biggest fallers",
+          "title_ar": "الأكثر انخفاضاً",
+          "from": "top.losers",
+          "n": 3,
+          "field": "change_pct",
+          "fmt": "pct",
+          "toned": true,
+          "diverging": false
+        },
+        {
+          "type": "callout",
+          "title_en": "Small trades, big swings",
+          "body_en": "The top two are mandatory convertible bonds, which must later turn into shares. Four of the six moves came on under OMR 5,000 of trading. No MSX disclosure explains any of them."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Where the money went",
+          "ar": "أين تركزت السيولة"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "{top.most_active_turnover[0].name_en} alone drew {extra.daily_stats.otel_share_pct|pct_abs} of all money traded on MSX today. No MSX disclosure explains its rise."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Non-Omani investors were net buyers",
+          "ar": "المستثمرون غير العمانيين صافي مشترين"
+        },
+        {
+          "type": "table",
+          "title_en": "Value traded by investor group",
+          "title_ar": "قيمة التداول حسب فئة المستثمر",
+          "columns": [
+            {
+              "label": "Investors"
+            },
+            {
+              "label": "Bought",
+              "align": "right"
+            },
+            {
+              "label": "Sold",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Omani",
+                "ar": "العمانيون"
+              },
+              {
+                "ref": "extra.daily_stats.omani_buy_omr",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.daily_stats.omani_sell_omr",
+                "fmt": "omr_m"
+              }
+            ],
+            [
+              {
+                "text": "Non-Omani",
+                "ar": "غير العمانيين"
+              },
+              {
+                "ref": "extra.daily_stats.non_omani_buy_omr",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.daily_stats.non_omani_sell_omr",
+                "fmt": "omr_m",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Net buying, explained",
+          "body_en": "Non-Omani investors bought {extra.daily_stats.non_omani_net_omr|omr_m} more than they sold. Every rial bought is a rial sold, so Omani investors were net sellers by the same amount.",
+          "body_ar": "فاقت مشتريات غير العمانيين مبيعاتهم بنحو {extra.daily_stats.non_omani_net_m|num1} مليون ريال عماني. ولأن كل ريال يُشترى يقابله ريال يُباع، كان العمانيون صافي بائعين بالقيمة نفسها."
+        },
+        {
+          "type": "note",
+          "en": "Institutions, such as funds and companies, made {extra.daily_stats.institutions_buy_pct|pct_abs} of the day's buying by value. Source: MSX Daily Statistics."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Services led, Industry slipped",
+          "ar": "الخدمات في الصدارة والصناعة تتراجع"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Why MSX 30 still rose",
+          "body_en": "Oman Telecom ({ticker.OTEL.change_pct|pct}) and Sohar International Bank ({ticker.BKSB.change_pct|pct}) are its second- and third-biggest members. Their gains outweighed falls in Bank Muscat, the biggest, and OQ Base Industries.",
+          "body_ar": "العمانية للاتصالات وبنك صحار الدولي ثاني وثالث أكبر مكونات المؤشر وزناً، وطغى ارتفاعهما على تراجع بنك مسقط، الأكبر وزناً، وأوكيو للصناعات الأساسية."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Non-Omani investors bought {extra.daily_stats.non_omani_buy_omr|omr_m} of MSX securities on Wednesday and sold {extra.daily_stats.non_omani_sell_omr|omr_m}: a net {extra.daily_stats.non_omani_net_omr|omr_m} in.\n\nMSX 30 rose for a third day in a row, up {market.change_pct|pct_abs} to {market.msx30|index}. Two of its biggest members did the lifting: Oman Telecom rose {ticker.OTEL.change_pct|pct_abs} and Sohar International Bank {ticker.BKSB.change_pct|pct_abs}. No MSX disclosure explains either move. Across the market, {market.down|int} securities fell and {market.up|int} rose.\n\nEvery rial bought is a rial sold, so Omani investors were net sellers by the same amount.\n\nDo you check who is buying, or only the price?\n\nبلغت مشتريات المستثمرين غير العمانيين {extra.daily_stats.non_omani_buy_m|num1} مليون ريال عماني يوم الأربعاء مقابل مبيعات بقيمة {extra.daily_stats.non_omani_sell_m|num1} مليون ريال عماني. وارتفع مؤشر MSX 30 للجلسة الثالثة على التوالي بنسبة {market.change_pct|pct_abs} إلى {market.msx30|index}، بقيادة العمانية للاتصالات وبنك صحار الدولي، دون إفصاح يفسر حركتهما.\n\nSource: Muscat Stock Exchange, 23 Dec 2026 (Market Watch, Daily Statistics and MSX 30 components). Education, not investment advice.\n\n#MSX #MuscatStockExchange #MSX30 #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings closing-bell card: MSX 30 closed at {market.msx30|index}, up {market.change_pct|pct_abs} for a third straight day, with the top movers, the most traded stocks, buying and selling by Omani and non-Omani investors, and sector index moves."
+}
