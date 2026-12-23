@@ -1,0 +1,259 @@
+{
+  "id": "2026-12-23-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-23T09:25:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "23 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 22 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: a quiet MSX, a big power project",
+          "ar": "قبل الافتتاح: بورصة هادئة ومشروع طاقة كبير"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Tuesday's close",
+          "label_ar": "إغلاق الثلاثاء",
+          "note_en": "Where MSX 30 starts today"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Tuesday",
+              "label_ar": "الثلاثاء"
+            },
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December so far",
+              "label_ar": "منذ بداية ديسمبر"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2026 so far",
+              "label_ar": "منذ بداية العام"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Since Tuesday's close: no company disclosures except fund prices, and two MSX decisions on closed companies. No dividend cut-offs or general meetings today.",
+          "body_ar": "منذ إغلاق الثلاثاء: لا إفصاحات للشركات سوى أسعار الصناديق، وقراران من البورصة بشأن شركتين مقفلتين. ولا تواريخ استحقاق أرباح ولا جمعيات عامة اليوم."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Overnight at MSX: two decisions in the Third Market",
+          "ar": "خلال الليل في البورصة: قراران في السوق الثالثة"
+        },
+        {
+          "type": "table",
+          "title_en": "Shares, in millions, from 21 Dec",
+          "title_ar": "عدد الأسهم بالمليون، اعتباراً من 21 ديسمبر",
+          "columns": [
+            {
+              "label": "Company"
+            },
+            {
+              "label": "Before",
+              "align": "right"
+            },
+            {
+              "label": "After",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "AASAAL International",
+                "ar": "آصال العالمية للاستثمار"
+              },
+              {
+                "ref": "extra.aasaal.shares_before_m",
+                "fmt": "num1"
+              },
+              {
+                "ref": "extra.aasaal.shares_after_m",
+                "fmt": "num1",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Octal Holding",
+                "ar": "أوكتال القابضة"
+              },
+              {
+                "ref": "extra.octal.shares_before_m",
+                "fmt": "num1"
+              },
+              {
+                "ref": "extra.octal.shares_after_m",
+                "fmt": "num1",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "en": "AASAAL sold new shares to chosen investors, a private placement. Octal Holding cut {extra.octal.shares_cut_m|num1}m shares.",
+          "ar": "باعت آصال أسهماً لمستثمرين محددين (اكتتاب خاص)، وخفّضت أوكتال {extra.octal.shares_cut_m|num1} مليون سهم."
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: SAOC",
+          "body_en": "A closed joint stock company: closely held, and less formal than a public joint stock company (SAOG).",
+          "body_ar": "شركة مساهمة مقفلة: ملكيتها محصورة، وهي أقل رسمية من الشركة المساهمة العامة."
+        },
+        {
+          "type": "note",
+          "en": "MSX decisions 174/2026 and 175/2026, issued 21 Dec. MSX's Third Market is separate from its Regular and Parallel markets."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Oman headline: storing power as water at Wadi Dayqah",
+          "ar": "خبر اقتصادي: تخزين الكهرباء بالمياه في وادي ضيقة"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.wadi_dayqah.investment_omr_bn",
+          "fmt": "omr",
+          "label_en": "OMR billion, planned investment",
+          "label_ar": "مليار ريال عُماني، حجم الاستثمار",
+          "note_en": "Over this amount, ONA reports. Conditionally awarded on Tuesday."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.wadi_dayqah.capacity_mw",
+              "fmt": "int",
+              "suffix": " MW",
+              "label_en": "Generating capacity, about",
+              "label_ar": "القدرة، نحو (ميغاواط)"
+            },
+            {
+              "ref": "extra.wadi_dayqah.storage_mwh",
+              "fmt": "int",
+              "suffix": " MWh",
+              "label_en": "Storage capacity, about",
+              "label_ar": "التخزين، نحو (ميغاواط ساعة)"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: pumped hydro storage",
+          "body_en": "Spare power, often from sun or wind, pumps water uphill. When power is needed, the water flows back down through turbines.",
+          "body_ar": "تُستخدم الكهرباء الفائضة، وغالباً من الشمس أو الرياح، لضخ المياه إلى خزان أعلى، ثم تنساب عبر توربينات عند الحاجة إلى الكهرباء."
+        },
+        {
+          "type": "note",
+          "en": "ONA via Times of Oman, 22 Dec. Commercial operation is targeted for {extra.wadi_dayqah.cod|text}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Oil this morning: Brent eases after Tuesday's jump",
+          "ar": "النفط هذا الصباح: برنت يتراجع بعد قفزة الثلاثاء"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.brent.value",
+              "fmt": "num1",
+              "prefix": "$",
+              "label_en": "Brent crude, a barrel",
+              "label_ar": "خام برنت، دولار للبرميل"
+            },
+            {
+              "ref": "extra.brent.change_cents",
+              "fmt": "int",
+              "tone": "auto",
+              "label_en": "Change early Wednesday, cents",
+              "label_ar": "التغير صباح الأربعاء، سنت"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Prices jumped on Tuesday after Yemen's Houthis said they had attacked Saudi energy facilities. They eased after US President Trump said there were no plans to attack Iran.",
+          "ar": "قفزت الأسعار يوم الثلاثاء بعد أن قال الحوثيون في اليمن إنهم هاجموا منشآت طاقة سعودية، ثم تراجعت بعد أن قال الرئيس الأمريكي ترامب إنه لا توجد خطط لمهاجمة إيران."
+        },
+        {
+          "type": "note",
+          "en": "Brent: Reuters, 0150 GMT (05:50 Muscat), 23 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Oman National Engineering & Investment",
+              "title_ar": "الوطنية العمانية للهندسة والاستثمار",
+              "body_en": "Listed on MSX and part of the Wadi Dayqah consortium, led by EDF Power Solutions, ONA reports. It has not disclosed the project on MSX so far."
+            },
+            {
+              "title_en": "Oman Oil Marketing",
+              "title_ar": "النفط العمانية للتسويق",
+              "body_en": "Tuesday's general meeting resolutions are not on MSX yet. Companies post them after the vote."
+            },
+            {
+              "title_en": "The last sessions of 2026",
+              "title_ar": "آخر جلسات 2026",
+              "body_en": "Seven trading sessions are left this year, including today. No MSX holidays are listed for the rest of December."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Consortium: ONA via Times of Oman. Disclosures: MSX company news. Holidays: MSX exchange holidays page."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Over OMR {extra.wadi_dayqah.investment_omr_bn|omr}bn: Oman conditionally awarded the Wadi Dayqah pumped hydro storage project on Tuesday. It would use spare power to pump water uphill, and release it through turbines when power is needed.\n\nThe consortium is led by EDF Power Solutions and includes MSX-listed Oman National Engineering & Investment, ONA reports. At MSX itself, the night was quiet: no company disclosures apart from fund prices, and two decisions changing share counts at closed companies (SAOC) in the Third Market. Brent is near ${extra.brent.value|num1} a barrel.\n\nMSX 30 starts at {market.msx30|index}, after Tuesday's {market.change_pct|pct_abs} rise.\n\nDo you follow Oman's big projects, or only company news?\n\nأُسند يوم الثلاثاء، بشكل مشروط، مشروع وادي ضيقة لتخزين الطاقة بالضخ المائي، باستثمارات تتجاوز {extra.wadi_dayqah.investment_omr_bn|omr} مليار ريال عُماني، إلى تحالف تقوده إي دي إف باور سوليوشنز ويضم الوطنية العمانية للهندسة والاستثمار المدرجة في بورصة مسقط. ولا إفصاحات جديدة للشركات سوى أسعار الصناديق، وأغلق مؤشر MSX 30 يوم الثلاثاء عند {market.msx30|index}.\n\nSource: Muscat Stock Exchange, close of 22 Dec 2026, and MSX decisions 174/2026 and 175/2026. Wadi Dayqah: ONA via Times of Oman. Brent: Reuters. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #OmanEnergy #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 23 Dec 2026: MSX 30's Tuesday close of {market.msx30|index}, two MSX decisions changing the share counts of AASAAL International and Octal Holding in the Third Market, the Wadi Dayqah pumped hydro storage project, with planned investment of over OMR {extra.wadi_dayqah.investment_omr_bn|omr}bn, the Brent price, and what to watch next."
+}
