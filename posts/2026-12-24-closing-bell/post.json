@@ -1,0 +1,324 @@
+{
+  "id": "2026-12-24-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-24T16:10:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "24 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 ends the week higher, at its best close since {extra.since.label_en|text}.",
+          "ar": "مؤشر MSX 30 ينهي الأسبوع مرتفعاً عند أعلى إغلاق له منذ {extra.since.label_ar|text}"
+        },
+        {
+          "type": "subhead",
+          "en": "Thursday's {market.change_pct|pct_abs} rise was its fourth in a row.",
+          "ar": "ارتفاع الخميس بنسبة {market.change_pct|pct_abs} هو الرابع على التوالي."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points on Thursday"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Day change",
+              "label_ar": "التغير اليومي"
+            },
+            {
+              "ref": "extra.week.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Week change",
+              "label_ar": "التغير الأسبوعي"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "A dip on Sunday, then four gains",
+          "ar": "تراجع يوم الأحد، ثم أربعة ارتفاعات"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 close, this week",
+          "title_ar": "إغلاق مؤشر MSX 30 هذا الأسبوع",
+          "from": "extra.week.series",
+          "fmt": "index",
+          "show": "all",
+          "start_label": "Last week's close"
+        },
+        {
+          "type": "callout",
+          "title_en": "Two weeks up in a row",
+          "body_en": "MSX 30 ended the week {extra.week.value|pct_abs} above last Thursday's close of {extra.week.from_close|index}. Last week it rose {extra.week.prev_week_pct|pct_abs}.",
+          "body_ar": "أنهى المؤشر الأسبوع أعلى بنسبة {extra.week.value|pct_abs} من إغلاق الخميس الماضي البالغ {extra.week.from_close|index}، بعد ارتفاعه {extra.week.prev_week_pct|pct_abs} الأسبوع الماضي."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Big money, flat prices",
+          "ar": "أموال كبيرة وأسعار ثابتة"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Busy is not the same as moving",
+          "body_en": "OQ Exploration and Production and OQ Gas Networks drew {extra.flat_pair.value|omr_m} between them. Both closed at yesterday's price.",
+          "body_ar": "استقطبت أوكيو للاستكشاف والإنتاج وأوكيو لشبكات الغاز معاً {extra.flat_pair.value_m|num1} مليون ريال عماني، وأغلق السهمان عند سعر الأمس."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Big % moves, small money",
+          "ar": "نسب كبيرة بأموال قليلة"
+        },
+        {
+          "type": "table",
+          "title_en": "Biggest moves among company shares",
+          "title_ar": "أكبر تحركات أسهم الشركات",
+          "columns": [
+            {
+              "label": "Company"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            },
+            {
+              "label": "Traded",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ref": "top.gainers.SPSI.name_en",
+                "fmt": "text",
+                "ar": "{top.gainers.SPSI.name_ar}"
+              },
+              {
+                "ref": "top.gainers.SPSI.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.SPSI.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.gainers.TAOI.name_en",
+                "fmt": "text",
+                "ar": "{top.gainers.TAOI.name_ar}"
+              },
+              {
+                "ref": "top.gainers.TAOI.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.TAOI.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.gainers.OUIC.name_en",
+                "fmt": "text",
+                "ar": "{top.gainers.OUIC.name_ar}"
+              },
+              {
+                "ref": "top.gainers.OUIC.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.OUIC.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers.ABOB.name_en",
+                "fmt": "text",
+                "ar": "{top.losers.ABOB.name_ar}"
+              },
+              {
+                "ref": "top.losers.ABOB.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.ABOB.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers.MFCI.name_en",
+                "fmt": "text",
+                "ar": "{top.losers.MFCI.name_ar}"
+              },
+              {
+                "ref": "top.losers.MFCI.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.MFCI.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers.AJSS.name_en",
+                "fmt": "text",
+                "ar": "{top.losers.AJSS.name_ar}"
+              },
+              {
+                "ref": "top.losers.AJSS.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.AJSS.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Check the money, not just the %",
+          "body_en": "Five of these six traded under {extra.thin.limit_omr|omr_round}. No disclosure explains them."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Industry led, Financial dipped",
+          "ar": "الصناعة في الصدارة، والمالي يتراجع قليلاً"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "What to watch: the year's last week",
+          "body_en": "Five trading sessions are left in 2026. MSX 30 is up {extra.ytd.value|pct_abs} since the end of 2025.",
+          "body_ar": "تتبقى خمس جلسات تداول في 2026، ومؤشر MSX 30 مرتفع {extra.ytd.value|pct_abs} منذ نهاية 2025."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for Sunday's open",
+      "follow_ar": "تابعنا لافتتاح الأحد"
+    }
+  ],
+  "caption": "Up {extra.week.value|pct_abs} on the week: MSX 30 closed Thursday at {market.msx30|index}, its highest close since {extra.since.label_en|text}.\n\nIt was the index's fourth daily gain in a row and its second straight up week. {market.up|int} securities rose and {market.down|int} fell.\n\nOQ Exploration and Production and OQ Gas Networks drew {extra.flat_pair.value|omr_m} between them and both closed unchanged. Meanwhile Takaful Oman rose {top.gainers.TAOI.change_pct|pct_abs} on just {top.gainers.TAOI.turnover_omr|omr_round} of trading. No MSX disclosure explains the day's biggest moves.\n\nWhen a stock jumps, do you check how much money was behind it?\n\nارتفع مؤشر MSX 30 بنسبة {extra.week.value|pct_abs} خلال الأسبوع، وأغلق يوم الخميس عند {market.msx30|index}، في أعلى إغلاق له منذ {extra.since.label_ar|text}، مسجلاً ارتفاعه الرابع على التوالي. واستقطبت أوكيو للاستكشاف والإنتاج وأوكيو لشبكات الغاز معاً {extra.flat_pair.value_m|num1} مليون ريال عماني، وأغلق السهمان دون تغيير.\n\nSource: Muscat Stock Exchange, 24 Dec 2026. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط #الاستثمار",
+  "alt_text": "Halwa & Holdings closing-bell carousel: MSX 30 closed at {market.msx30|index}, up {market.change_pct|pct_abs} on the day and {extra.week.value|pct_abs} on the week, with a chart of the week, the most traded stocks, the day's biggest moves and their small trading values, and sector moves."
+}
