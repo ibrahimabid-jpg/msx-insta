@@ -1,0 +1,280 @@
+{
+  "id": "2026-12-24-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-24T09:40:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "24 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 23 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: {periods.month.from_high_pct|pct_abs} off December's best close",
+          "ar": "قبل الافتتاح: على بُعد {periods.month.from_high_pct|pct_abs} من أعلى إغلاق في ديسمبر"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Wednesday's close",
+          "label_ar": "إغلاق الأربعاء",
+          "note_en": "Where MSX 30 starts today, after three gains in a row"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Wednesday",
+              "label_ar": "الأربعاء"
+            },
+            {
+              "ref": "periods.week.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "This week so far",
+              "label_ar": "منذ بداية الأسبوع"
+            },
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December so far",
+              "label_ar": "منذ بداية ديسمبر"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Since Wednesday's close: no company disclosures except fund prices, and no new MSX circulars. No dividend cut-offs or general meetings today.",
+          "body_ar": "منذ إغلاق الأربعاء: لا إفصاحات للشركات سوى أسعار الصناديق، ولا تعاميم جديدة من البورصة. ولا تواريخ استحقاق أرباح ولا جمعيات عامة اليوم."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Two levels to know today",
+          "ar": "مستويان مهمان اليوم"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 close, this week",
+          "title_ar": "إغلاق المؤشر هذا الأسبوع",
+          "from": "periods.week.series",
+          "fmt": "index",
+          "show": "all",
+          "height": 300
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "periods.week.start_close",
+              "fmt": "index",
+              "label_en": "Last week's close (17 Dec)",
+              "label_ar": "إغلاق الأسبوع الماضي"
+            },
+            {
+              "ref": "periods.month.high",
+              "fmt": "index",
+              "label_en": "December's highest close (16 Dec)",
+              "label_ar": "أعلى إغلاق في ديسمبر"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: weekly change",
+          "body_en": "Thursday's close compared with last Thursday's. A close above {periods.week.start_close|index} today means MSX 30 ends the week up.",
+          "body_ar": "مقارنة إغلاق الخميس بإغلاق الخميس الماضي. إذا أغلق المؤشر اليوم فوق {periods.week.start_close|index} ينهي الأسبوع مرتفعاً."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Oman headline: 2027 holidays set",
+          "ar": "خبر محلي: اعتماد عطلات 2027"
+        },
+        {
+          "type": "table",
+          "title_en": "Official holidays, 2027",
+          "title_ar": "العطلات الرسمية لعام 2027",
+          "columns": [
+            {
+              "label": "Occasion"
+            },
+            {
+              "label": "Dates",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Isra and Mi'raj; Accession Day",
+                "ar": "الإسراء والمعراج؛ ذكرى تولي جلالة السلطان مقاليد الحكم"
+              },
+              {
+                "ref": "extra.holidays_2027.isra_accession",
+                "fmt": "text"
+              }
+            ],
+            [
+              {
+                "text": "Eid Al Fitr",
+                "ar": "عيد الفطر"
+              },
+              {
+                "ref": "extra.holidays_2027.eid_fitr",
+                "fmt": "text",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Eid Al Adha",
+                "ar": "عيد الأضحى"
+              },
+              {
+                "ref": "extra.holidays_2027.eid_adha",
+                "fmt": "text",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Hijri New Year",
+                "ar": "رأس السنة الهجرية"
+              },
+              {
+                "ref": "extra.holidays_2027.hijri_new_year",
+                "fmt": "text"
+              }
+            ],
+            [
+              {
+                "text": "Prophet's birthday",
+                "ar": "المولد النبوي الشريف"
+              },
+              {
+                "ref": "extra.holidays_2027.prophet_birthday",
+                "fmt": "text"
+              }
+            ],
+            [
+              {
+                "text": "National Day",
+                "ar": "العيد الوطني"
+              },
+              {
+                "ref": "extra.holidays_2027.national_day",
+                "fmt": "text"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Plus Isra and Mi'raj of 1449 AH on {extra.holidays_2027.isra_1449|text}. Approved by the Council of Ministers: ONA via Times of Oman, 23 Dec. MSX's own 2027 holiday list is not out yet."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Oil this morning: Brent slips again after Wednesday's drop",
+          "ar": "النفط هذا الصباح: برنت يتراجع مجدداً بعد هبوط الأربعاء"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.brent.value",
+              "fmt": "num1",
+              "prefix": "$",
+              "label_en": "Brent crude, a barrel",
+              "label_ar": "خام برنت، دولار للبرميل"
+            },
+            {
+              "ref": "extra.brent.change_cents",
+              "fmt": "int",
+              "tone": "auto",
+              "label_en": "Change early Thursday, cents",
+              "label_ar": "التغير صباح الخميس، سنت"
+            },
+            {
+              "ref": "extra.brent.settle_wed_change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Wednesday, at the settle",
+              "label_ar": "الأربعاء، عند التسوية"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Prices fell on Wednesday after US President Trump said no military action against Iran was planned for now. A firmer dollar and higher US crude stocks added pressure.",
+          "ar": "تراجعت الأسعار يوم الأربعاء بعد أن قال الرئيس الأمريكي ترامب إنه لا توجد خطط لعمل عسكري ضد إيران في الوقت الحالي، وزاد من الضغط ارتفاع الدولار وزيادة مخزونات النفط الأمريكية."
+        },
+        {
+          "type": "note",
+          "en": "Brent: Reuters, 0330 GMT (07:30 Muscat), 24 Dec; Wednesday's settle: Reuters."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Today's close",
+              "title_ar": "إغلاق اليوم",
+              "body_en": "The last session of the MSX week. It decides whether the week ends up or down, after three gains in a row."
+            },
+            {
+              "title_en": "The last sessions of 2026",
+              "title_ar": "آخر جلسات 2026",
+              "body_en": "Six are left, including today. MSX lists no more holidays for the rest of this year."
+            },
+            {
+              "title_en": "Central Bank of Oman",
+              "title_ar": "البنك المركزي العُماني",
+              "body_en": "Its board endorsed a macroprudential policy on Wednesday. It aims to reduce risks across the whole banking and financial system, ONA reports."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Sessions and holidays: MSX exchange holidays page. Central bank: ONA via Times of Oman, 23 Dec."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for Sunday's open",
+      "follow_ar": "تابعنا لافتتاح الأحد"
+    }
+  ],
+  "caption": "MSX 30 starts Thursday {periods.month.from_high_pct|pct_abs} below its highest close of December, after three gains in a row.\n\nIt closed Wednesday at {market.msx30|index}. Last week ended at {periods.week.start_close|index}, so today's close, the last of the MSX week, decides whether the week ends up or down.\n\nOvernight at MSX was quiet: no company disclosures apart from fund prices, and no new circulars. Oman set its 2027 public holidays, and Brent was near ${extra.brent.value|num1} a barrel early today.\n\nDo you track the weekly close, or only the daily one?\n\nيبدأ مؤشر MSX 30 جلسة الخميس على بُعد {periods.month.from_high_pct|pct_abs} من أعلى إغلاق له في ديسمبر، بعد ثلاث جلسات متتالية من الارتفاع. وأغلق يوم الأربعاء عند {market.msx30|index}، بينما أنهى الأسبوع الماضي عند {periods.week.start_close|index}، لذا يحدد إغلاق اليوم، وهو آخر جلسات الأسبوع، اتجاه الأسبوع. ولا إفصاحات جديدة للشركات سوى أسعار الصناديق، واعتمد مجلس الوزراء العطلات الرسمية لعام 2027.\n\nSource: Muscat Stock Exchange, close of 23 Dec 2026. Holidays and central bank: ONA via Times of Oman. Brent: Reuters. Education, not investment advice.\n\n#MSX #MSX30 #MuscatStockExchange #OmanInvesting #Oman #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 24 Dec 2026: MSX 30's Wednesday close of {market.msx30|index}, {periods.month.from_high_pct|pct_abs} below December's highest close; a chart of this week's closes against last week's close of {periods.week.start_close|index}; Oman's 2027 public holidays; the Brent price this morning; and what to watch next."
+}
