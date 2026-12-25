@@ -1,0 +1,366 @@
+{
+  "id": "2026-12-25-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-25T16:30:00+04:00",
+  "kicker": "MSX / Company spotlight",
+  "date_label": "25 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange; Sembcorp Salalah results to 30 Sep 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Profit dipped. The dividend doubled.",
+          "ar": "الأرباح تراجعت، والتوزيعات تضاعفت"
+        },
+        {
+          "type": "subhead",
+          "en": "Sembcorp Salalah's profit slipped {extra.sspw_np_change_pct.value|pct_abs} in the first nine months of 2026. Its dividend went from {extra.sspw_div_2025_baisa.value|int} to {extra.sspw_div_2026_baisa.value|int} baisa a share.",
+          "ar": "تراجع صافي ربح سيمبكورب صلالة {extra.sspw_np_change_pct.value|pct_abs} في أول تسعة أشهر من 2026، وارتفعت توزيعاتها من {extra.sspw_div_2025_baisa.value|int} إلى {extra.sspw_div_2026_baisa.value|int} بيسة للسهم."
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.sspw_div_2026.value",
+          "fmt": "omr_unit",
+          "label_en": "Cash dividend per share, Nov 2026",
+          "label_ar": "التوزيع النقدي للسهم، نوفمبر 2026",
+          "note_en": "Nov 2025: {extra.sspw_div_2025.value|omr_unit}"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.sspw_np_9m26.value",
+              "fmt": "omr_m",
+              "label_en": "Net profit, Jan to Sep",
+              "label_ar": "صافي الربح، يناير إلى سبتمبر"
+            },
+            {
+              "ref": "extra.sspw_np_change_pct.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Change from 2025",
+              "label_ar": "التغير عن 2025"
+            },
+            {
+              "ref": "ticker.SSPW.price_omr",
+              "fmt": "omr",
+              "label_en": "Share price (OMR), 24 Dec",
+              "label_ar": "سعر السهم (ريال)، 24 ديسمبر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Meet Sembcorp Salalah",
+          "ar": "تعرّف على سيمبكورب صلالة"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "What it does",
+              "title_ar": "ماذا تفعل",
+              "body_en": "Runs a gas-fired power plant and a seawater desalination plant between Taqah and Mirbat, in Dhofar."
+            },
+            {
+              "title_en": "Why it matters",
+              "title_ar": "لماذا تهم",
+              "body_en": "So far in 2026, it met about half of the region's demand for power and for desalinated water."
+            },
+            {
+              "title_en": "Who owns it",
+              "title_ar": "من يملكها",
+              "body_en": "A Sembcorp group company holds 40.00% and Inma Power & Water 13.14%. The public owns 46.86%."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: market value",
+          "body_en": "Share price × shares in issue: {ticker.SSPW.price_omr|omr_unit} × {extra.sspw_shares.value|num} shares = about {extra.sspw_mcap.value|omr_m}.",
+          "body_ar": "القيمة السوقية = سعر السهم × عدد الأسهم المصدرة، أي نحو {extra.sspw_mcap_m.value|num1} مليون ريال عماني."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Paid for being ready, not for how much it sells",
+          "ar": "تتقاضى أجرها مقابل الجاهزية، لا مقابل كمية المبيعات"
+        },
+        {
+          "type": "text",
+          "en": "Its one customer, Nama Power and Water Procurement, pays mainly for the plant being available: a take-or-pay deal. A separate fuel charge covers the gas it burns.",
+          "ar": "عميلها الوحيد، شركة نماء لشراء الطاقة والمياه، يدفع أساساً مقابل جاهزية المحطة وفق عقد «خذ أو ادفع»، ويغطي رسم وقود منفصل تكلفة الغاز."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.sspw_power_sold_change_pct.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Power sold",
+              "label_ar": "الكهرباء المباعة"
+            },
+            {
+              "ref": "extra.sspw_rev_change_pct.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Revenue",
+              "label_ar": "الإيرادات"
+            },
+            {
+              "ref": "extra.sspw_np_change_pct.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Net profit",
+              "label_ar": "صافي الربح"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: pass-through cost",
+          "body_en": "A cost the customer pays back. Fuel lifts revenue and costs together, so it adds little to profit.",
+          "body_ar": "تكلفة يعيد العميل دفعها. يرفع الوقود الإيرادات والتكاليف معاً، فلا يضيف إلى الربح إلا القليل."
+        },
+        {
+          "type": "note",
+          "en": "Changes are January to September 2026 against the same months of 2025."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The nine-month scorecard",
+          "ar": "حصيلة الأشهر التسعة"
+        },
+        {
+          "type": "table",
+          "title_en": "Results, January to September",
+          "title_ar": "النتائج من يناير إلى سبتمبر",
+          "columns": [
+            {
+              "label": "Item"
+            },
+            {
+              "label": "2025",
+              "align": "right"
+            },
+            {
+              "label": "2026",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Revenue",
+                "ar": "الإيرادات"
+              },
+              {
+                "ref": "extra.sspw_rev_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.sspw_rev_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.sspw_rev_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ],
+            [
+              {
+                "text": "Fuel and electricity",
+                "ar": "الوقود والكهرباء"
+              },
+              {
+                "ref": "extra.sspw_fuel_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.sspw_fuel_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.sspw_fuel_change_pct.value",
+                "fmt": "pct",
+                "tone": "plain"
+              }
+            ],
+            [
+              {
+                "text": "Service and maintenance",
+                "ar": "الخدمات والصيانة"
+              },
+              {
+                "ref": "extra.sspw_svc_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.sspw_svc_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.sspw_svc_change_pct.value",
+                "fmt": "pct",
+                "tone": "plain"
+              }
+            ],
+            [
+              {
+                "text": "Interest and finance costs",
+                "ar": "الفوائد وتكاليف التمويل"
+              },
+              {
+                "ref": "extra.sspw_fin_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.sspw_fin_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.sspw_fin_change_pct.value",
+                "fmt": "pct",
+                "tone": "plain"
+              }
+            ],
+            [
+              {
+                "text": "Net profit",
+                "ar": "صافي الربح"
+              },
+              {
+                "ref": "extra.sspw_np_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.sspw_np_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.sspw_np_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Revenue rose {extra.sspw_rev_increase.value|omr_m}; fuel and electricity alone rose {extra.sspw_fuel_increase.value|omr_m}. Higher maintenance outweighed lower interest.",
+          "ar": "زادت الإيرادات {extra.sspw_rev_increase_m.value|num1} مليون ريال عماني، وتكلفة الوقود والكهرباء وحدها {extra.sspw_fuel_increase_m.value|num1} مليون، وفاقت زيادة الصيانة ما وُفّر من الفوائد."
+        },
+        {
+          "type": "note",
+          "en": "Unaudited, filed with MSX on 21 Oct 2026."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Its bank loan is gone",
+          "ar": "لم يعد عليها قرض مصرفي"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.sspw_borrow_dec25.value",
+              "fmt": "omr_m",
+              "label_en": "Loans owed, 31 Dec 2025",
+              "label_ar": "القروض المستحقة، 31 ديسمبر 2025"
+            },
+            {
+              "ref": "extra.sspw_borrow_sep26.value",
+              "fmt": "omr_round",
+              "label_en": "Loans owed, 30 Sep 2026",
+              "label_ar": "القروض المستحقة، 30 سبتمبر 2026"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "The last of it was repaid on 30 Jun 2026, three months before it was due. Total liabilities are down {extra.sspw_liab_change_pct.value|pct_abs} since December.",
+          "ar": "سُدّد آخر القرض في 30 يونيو 2026، قبل موعد استحقاقه بثلاثة أشهر، وتراجع إجمالي الالتزامات {extra.sspw_liab_change_pct.value|pct_abs} منذ ديسمبر."
+        },
+        {
+          "type": "callout",
+          "title_en": "What decides a dividend?",
+          "body_en": "The company's dividend policy lists profit, cash flow, debt and loan terms, among other things. Profit is only one input.",
+          "body_ar": "تذكر سياسة توزيع الأرباح لدى الشركة صافي الربح والتدفقات النقدية والديون وشروط التمويل، ضمن عوامل أخرى. فالربح عامل واحد فقط."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "A new ten-year contract",
+              "title_ar": "عقد جديد لعشر سنوات",
+              "body_en": "From 4 Apr 2027 to 3 Apr 2037, for 465 MW of power (445 MW today) and the same water capacity."
+            },
+            {
+              "title_en": "A new gas supply deal",
+              "title_ar": "اتفاقية جديدة لإمداد الغاز",
+              "body_en": "It also runs for ten years, starting 4 Apr 2027, the day after the current contract ends."
+            },
+            {
+              "title_en": "Full-year results",
+              "title_ar": "نتائج العام كاملاً",
+              "body_en": "Last year, its preliminary full-year figures came out on 13 Jan."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Why the contract matters",
+          "body_en": "Results for the months after 4 Apr 2027 will be the first under the new terms, and will show how they compare.",
+          "body_ar": "ستكون نتائج الأشهر التي تلي 4 أبريل 2027 الأولى في ظل الشروط الجديدة، وستُظهر كيف تقارن بالعقد الحالي."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Sembcorp Salalah's profit slipped {extra.sspw_np_change_pct.value|pct_abs} in the first nine months of 2026. Its dividend doubled: {extra.sspw_div_2026_baisa.value|int} baisa a share, up from {extra.sspw_div_2025_baisa.value|int}.\n\nProfit is only one input. The company's dividend policy also weighs cash flow and debt, and its bank loan is gone: the last of it was repaid on 30 Jun 2026, three months early.\n\nIt also shows how a power plant gets paid: mostly for being available. It sold {extra.sspw_power_sold_change_pct.value|pct_abs} less power, yet revenue rose {extra.sspw_rev_change_pct.value|pct_abs}, mainly from a higher fuel charge, which passes the cost of gas on to the buyer.\n\nWhen a company pays out more while earning less, do you check its cash and debt?\n\nتراجع صافي ربح سيمبكورب صلالة {extra.sspw_np_change_pct.value|pct_abs} في أول تسعة أشهر من 2026، بينما تضاعفت توزيعاتها النقدية من {extra.sspw_div_2025_baisa.value|int} إلى {extra.sspw_div_2026_baisa.value|int} بيسة للسهم. وسددت الشركة آخر قرضها المصرفي في 30 يونيو 2026 قبل موعده بثلاثة أشهر، وتبدأ في 4 أبريل 2027 عقداً جديداً لبيع الكهرباء والمياه مدته عشر سنوات.\n\nSource: Muscat Stock Exchange, 25 Dec 2026 (Sembcorp Salalah unaudited results to 30 Sep 2026 and company disclosures; share price at the 24 Dec close). Education, not investment advice.\n\n#MSX #MuscatStockExchange #SembcorpSalalah #Salalah #OmanEnergy #OmanInvesting #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings company spotlight on Sembcorp Salalah: net profit down {extra.sspw_np_change_pct.value|pct_abs} in the first nine months of 2026 while its dividend doubled to {extra.sspw_div_2026_baisa.value|int} baisa a share; how a take-or-pay power and water plant gets paid, its nine-month results, its repaid bank loan, and its new ten-year contract from April 2027."
+}
