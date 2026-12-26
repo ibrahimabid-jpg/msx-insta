@@ -1,0 +1,381 @@
+{
+  "id": "2026-12-26-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-26T16:20:00+04:00",
+  "kicker": "MSX / Company spotlight",
+  "date_label": "26 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange; Galfar group results to 30 Sep 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "More profit, less cash",
+          "ar": "ربح أكبر، ونقد أقل"
+        },
+        {
+          "type": "subhead",
+          "en": "Galfar's net profit rose {extra.gecs_np_change_pct.value|pct_abs} in the first nine months of 2026, yet its business used more cash than it brought in.",
+          "ar": "ارتفع صافي ربح جلفار {extra.gecs_np_change_pct.value|pct_abs} في تسعة أشهر من 2026، لكن نشاطها استهلك نقداً أكثر مما جلب."
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.gecs_ocf_used_9m26.value",
+          "fmt": "omr_m",
+          "label_en": "Cash used by its operations, Jan to Sep",
+          "label_ar": "النقد المستخدم في العمليات، يناير إلى سبتمبر",
+          "note_en": "Same months of 2025: {extra.gecs_ocf_9m25.value|omr_m} brought in"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.gecs_np_9m26.value",
+              "fmt": "omr_m",
+              "label_en": "Net profit, Jan to Sep",
+              "label_ar": "صافي الربح، يناير إلى سبتمبر"
+            },
+            {
+              "ref": "extra.gecs_np_change_pct.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Change from 2025",
+              "label_ar": "التغير عن 2025"
+            },
+            {
+              "ref": "ticker.GECS.price_omr",
+              "fmt": "omr",
+              "label_en": "Price (OMR), 24 Dec",
+              "label_ar": "سعر السهم، 24 ديسمبر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Meet Galfar",
+          "ar": "تعرّف على جلفار"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "What it does",
+              "title_ar": "ماذا تفعل",
+              "body_en": "Builds roads, bridges and airports, and works on oil and gas and utility projects. Founded in 1975, listed since 2007."
+            },
+            {
+              "title_en": "A big project",
+              "title_ar": "مشروع كبير",
+              "body_en": "It has a 26.5% share in the joint venture building the UAE–Oman rail link, from Abu Dhabi to Sohar."
+            },
+            {
+              "title_en": "Its people",
+              "title_ar": "موظفوها",
+              "body_en": "Close to 5,000 Omanis work for the parent company alone, it says."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: group figures",
+          "body_en": "Galfar reports the parent company alone, and the group with its subsidiaries. This post uses the group's numbers.",
+          "body_ar": "تنشر جلفار أرقام الشركة الأم وحدها، وأرقام المجموعة مع شركاتها التابعة. يستخدم هذا المنشور أرقام المجموعة."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Nine months in numbers",
+          "ar": "تسعة أشهر بالأرقام"
+        },
+        {
+          "type": "table",
+          "title_en": "Group results, January to September",
+          "title_ar": "نتائج المجموعة من يناير إلى سبتمبر",
+          "columns": [
+            {
+              "label": "Item"
+            },
+            {
+              "label": "2025",
+              "align": "right"
+            },
+            {
+              "label": "2026",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Revenue",
+                "ar": "الإيرادات"
+              },
+              {
+                "ref": "extra.gecs_rev_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.gecs_rev_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.gecs_rev_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ],
+            [
+              {
+                "text": "Gross profit",
+                "ar": "إجمالي الربح"
+              },
+              {
+                "ref": "extra.gecs_gp_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.gecs_gp_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.gecs_gp_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ],
+            [
+              {
+                "text": "Finance costs",
+                "ar": "تكاليف التمويل"
+              },
+              {
+                "ref": "extra.gecs_fin_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.gecs_fin_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.gecs_fin_change_pct.value",
+                "fmt": "pct",
+                "tone": "plain"
+              }
+            ],
+            [
+              {
+                "text": "Net profit",
+                "ar": "صافي الربح"
+              },
+              {
+                "ref": "extra.gecs_np_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.gecs_np_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.gecs_np_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Net margin, profit as a share of revenue, rose to {extra.gecs_margin_9m26.value|pct_abs} from {extra.gecs_margin_9m25.value|pct_abs}. When margins are this thin, small cost changes move profit a lot.",
+          "ar": "ارتفع هامش صافي الربح، أي نسبة الربح من الإيرادات، إلى {extra.gecs_margin_9m26.value|pct_abs} من {extra.gecs_margin_9m25.value|pct_abs}. ومع هوامش بهذه الضآلة، تُحدث التغيرات الصغيرة في التكاليف فرقاً كبيراً في الربح."
+        },
+        {
+          "type": "note",
+          "en": "Unaudited group figures, approved by the board on 11 Nov 2026."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Where did the cash go?",
+          "ar": "أين ذهب النقد؟"
+        },
+        {
+          "type": "text",
+          "en": "Profit is booked as work gets done; cash arrives when clients pay. At Galfar, that gap widened.",
+          "ar": "يُسجَّل الربح مع إنجاز العمل، ويصل النقد عندما يدفع العملاء. وقد اتسعت هذه الفجوة لدى جلفار."
+        },
+        {
+          "type": "table",
+          "title_en": "Contract balances",
+          "title_ar": "أرصدة العقود",
+          "columns": [
+            {
+              "label": "Item"
+            },
+            {
+              "label": "Dec 2025",
+              "align": "right"
+            },
+            {
+              "label": "Sep 2026",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Billed, not yet paid",
+                "ar": "فواتير لم تُحصَّل بعد"
+              },
+              {
+                "ref": "extra.gecs_cbr_dec25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.gecs_cbr_sep26.value",
+                "fmt": "omr_m",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Work done, not yet billed",
+                "ar": "أعمال منجزة لم تُفوتَر بعد"
+              },
+              {
+                "ref": "extra.gecs_wip_dec25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.gecs_wip_sep26.value",
+                "fmt": "omr_m",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Client advances not yet earned",
+                "ar": "دفعات العملاء المقدمة غير المكتسبة بعد"
+              },
+              {
+                "ref": "extra.gecs_adv_dec25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.gecs_adv_sep26.value",
+                "fmt": "omr_m",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: operating cash flow",
+          "body_en": "Cash collected from the main business, minus cash paid out. It counts only money that has actually changed hands.",
+          "body_ar": "النقد المحصَّل من النشاط الرئيسي ناقص النقد المدفوع، أي الأموال التي انتقلت فعلاً فقط."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "More borrowing, less cash",
+          "ar": "اقتراض أكثر، ونقد أقل"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.gecs_borrow_dec25.value",
+              "fmt": "omr_m",
+              "label_en": "Borrowings, 31 Dec 2025",
+              "label_ar": "القروض، 31 ديسمبر 2025"
+            },
+            {
+              "ref": "extra.gecs_borrow_sep26.value",
+              "fmt": "omr_m",
+              "label_en": "Borrowings, 30 Sep 2026",
+              "label_ar": "القروض، 30 سبتمبر 2026"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Borrowings include leases. Cash fell to {extra.gecs_cash_sep26.value|omr_m} from {extra.gecs_cash_dec25.value|omr_m}. Galfar says it has frozen non-essential capital spending.",
+          "ar": "تشمل القروض التزامات الإيجار. وتراجع النقد إلى {extra.gecs_cash_sep26_m.value|num1} مليون ريال من {extra.gecs_cash_dec25_m.value|num1} مليون. وتقول جلفار إنها جمّدت الإنفاق الرأسمالي غير الضروري."
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: covenants",
+          "body_en": "Conditions attached to a loan, such as keeping certain financial ratios. Galfar says banks gave waivers when it missed them, and it is in talks to align them with its forecasts.",
+          "body_ar": "شروط مرتبطة بالقرض، مثل الحفاظ على نسب مالية معيّنة. وتقول جلفار إن البنوك منحتها إعفاءات عندما لم تستوفها، وإنها تتفاوض معها لمواءمتها مع توقعاتها."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "A shrinking backlog",
+              "title_ar": "تراجع الأعمال المتعاقد عليها",
+              "body_en": "Signed work not yet done fell to OMR 558m at 30 Sep, from OMR 745m in December. The board says it is concerned by a long wait for big new awards."
+            },
+            {
+              "title_en": "An arbitration award",
+              "title_ar": "حكم تحكيم",
+              "body_en": "On 30 Sep, a tribunal awarded Galfar a net US$18.9m (about OMR 7.29m) in a dispute with Petrofac E&C Oman. Galfar says it will act to collect it."
+            },
+            {
+              "title_en": "Full-year results",
+              "title_ar": "نتائج العام كاملاً",
+              "body_en": "Last year, its preliminary full-year figures came out on 14 Jan."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "The board's own to-do list",
+          "body_en": "Win new projects, sustain profit, strengthen cash flow and collect money owed faster, its report says.",
+          "body_ar": "الفوز بمشاريع جديدة، والمحافظة على الربحية، وتقوية التدفقات النقدية، وتسريع تحصيل المستحقات، بحسب تقرير مجلس الإدارة."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Galfar's net profit rose {extra.gecs_np_change_pct.value|pct_abs} in the first nine months of 2026, to {extra.gecs_np_9m26.value|omr_m}. Over the same months, its operations used {extra.gecs_ocf_used_9m26.value|omr_m} of cash. A year earlier they brought in {extra.gecs_ocf_9m25.value|omr_m}.\n\nProfit is booked as work gets done; cash arrives when clients pay. Bills awaiting payment rose, advances from clients shrank, and borrowings, including leases, climbed to {extra.gecs_borrow_sep26.value|omr_m}.\n\nThe Oman contractor's backlog of signed work fell to OMR {extra.gecs_backlog_sep26_m.value|int}m from OMR {extra.gecs_backlog_dec25_m.value|int}m in December, and its board says it is concerned by a long wait for big new awards.\n\nWhen a company's profit jumps, do you also check its cash flow statement?\n\nارتفع صافي ربح جلفار للهندسة والمقاولات {extra.gecs_np_change_pct.value|pct_abs} في أول تسعة أشهر من 2026، لكن عملياتها استهلكت نقداً بنحو {extra.gecs_ocf_used_9m26_m.value|num1} مليون ريال عماني، بعد أن جلبت {extra.gecs_ocf_9m25_m.value|num1} مليون ريال في الفترة نفسها من 2025. فالربح يُسجَّل مع إنجاز العمل، أما النقد فيصل عندما يدفع العملاء. وارتفعت قروض الشركة، شاملةً التزامات الإيجار، إلى {extra.gecs_borrow_sep26_m.value|num1} مليون ريال، وتراجعت أعمالها المتعاقد عليها إلى {extra.gecs_backlog_sep26_m.value|int} مليون ريال.\n\nSource: Muscat Stock Exchange, 26 Dec 2026 (Galfar Engineering & Contracting unaudited group results to 30 Sep 2026 and company disclosures; share price at the 24 Dec close). Education, not investment advice.\n\n#MSX #MuscatStockExchange #Galfar #OmanConstruction #CashFlow #OmanInvesting #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings company spotlight on Galfar Engineering & Contracting: group net profit up {extra.gecs_np_change_pct.value|pct_abs} to {extra.gecs_np_9m26.value|omr_m} in the first nine months of 2026 while its operations used {extra.gecs_ocf_used_9m26.value|omr_m} of cash; what the company does, its nine-month results, where the cash went, its borrowings, and what to watch next: its order backlog, an arbitration award and full-year results."
+}
