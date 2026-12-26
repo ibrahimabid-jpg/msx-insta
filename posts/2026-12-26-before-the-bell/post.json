@@ -1,0 +1,258 @@
+{
+  "id": "2026-12-26-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-26T09:55:00+04:00",
+  "kicker": "MSX / The week ahead",
+  "date_label": "27–31 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Sources: Muscat Stock Exchange, FSA, Times of Oman · 26 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "The week ahead: the last {extra.sessions_left_2026.value|int} sessions of 2026",
+          "ar": "الأسبوع المقبل: آخر {extra.sessions_left_2026.value|int} جلسات تداول في 2026"
+        },
+        {
+          "type": "subhead",
+          "en": "No holidays, no dividend cut-off dates and one fund meeting. Thursday's close becomes MSX 30's final score for 2026.",
+          "ar": "لا عطلات ولا تواريخ استحقاق أرباح، واجتماع واحد لصندوق مدرج. وسيكون إغلاق الخميس النتيجة النهائية لمؤشر MSX 30 في 2026."
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.sessions_left_2026.value",
+          "fmt": "int",
+          "label_en": "Trading sessions left in 2026",
+          "label_ar": "جلسات التداول المتبقية في 2026",
+          "note_en": "Sunday 27 to Thursday 31 Dec. MSX lists no more holidays this year."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.msx30",
+              "fmt": "index",
+              "label_en": "MSX 30, Thursday close",
+              "label_ar": "إغلاق المؤشر يوم الخميس"
+            },
+            {
+              "ref": "periods.week.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Last week",
+              "label_ar": "الأسبوع الماضي"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "In 2026 so far",
+              "label_ar": "منذ بداية 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "We checked this week's calendar",
+          "ar": "راجعنا روزنامة هذا الأسبوع"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Holidays: none",
+              "title_ar": "العطلات: لا توجد",
+              "body_en": "Five sessions, Sunday to Thursday. National Day was MSX's last holiday of 2026."
+            },
+            {
+              "title_en": "Dividend cut-off dates: none",
+              "title_ar": "تواريخ استحقاق الأرباح: لا توجد",
+              "body_en": "The next ones on MSX's dividend list fall in January."
+            },
+            {
+              "title_en": "Meetings: one",
+              "title_ar": "الاجتماعات: اجتماع واحد",
+              "body_en": "Jabal REIF unitholders, Tuesday 29 Dec, online: a vote on new units in a secondary public offering."
+            },
+            {
+              "title_en": "Beyond MSX: Wednesday 30 Dec",
+              "title_ar": "خارج البورصة: الأربعاء 30 ديسمبر",
+              "body_en": "Proposals to extend Oman's minimum wage to the public and private sectors go to a dialogue committee."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Checked on msx.om and fsa.gov.om on Saturday morning, 26 Dec. Minimum wage: Times of Oman, 14 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "After Thursday: results season",
+          "ar": "بعد الخميس: موسم النتائج"
+        },
+        {
+          "type": "subhead",
+          "en": "Once the year closes, listed companies report full-year numbers. The starting point: their combined net profit after nine months.",
+          "ar": "بعد إغلاق العام، تعلن الشركات المدرجة نتائجها السنوية. ونقطة الانطلاق: صافي أرباحها المجمّع بعد تسعة أشهر."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.msx_9m_profit.value",
+              "fmt": "text",
+              "prefix": "OMR ",
+              "suffix": "bn",
+              "label_en": "First nine months of 2026",
+              "label_ar": "أول تسعة أشهر من 2026"
+            },
+            {
+              "ref": "extra.msx_9m_profit.prior",
+              "fmt": "text",
+              "prefix": "OMR ",
+              "suffix": "bn",
+              "label_en": "Same period of 2025",
+              "label_ar": "الفترة نفسها من 2025"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Why the full year matters",
+          "body_en": "It adds October to December, the last three months, and shows whether that pace held.",
+          "body_ar": "تضيف النتائج السنوية الأشهر الثلاثة الأخيرة، من أكتوبر إلى ديسمبر، وتُظهر ما إذا استمرت تلك الوتيرة."
+        },
+        {
+          "type": "note",
+          "en": "Combined net profit of {extra.msx_9m_profit.companies|int} listed companies. Source: Times of Oman, 12 Dec 2026, from their preliminary results."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "How full-year results arrive",
+          "ar": "كيف تصل النتائج السنوية"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "January: preliminary results",
+              "title_ar": "يناير: النتائج الأولية",
+              "body_en": "Unaudited first figures. Last January, most came out in the middle of the month."
+            },
+            {
+              "title_en": "From late February: AGMs",
+              "title_ar": "من أواخر فبراير: الجمعيات العامة السنوية",
+              "body_en": "Shareholders vote on the audited accounts and the board's dividend proposal."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: unaudited",
+          "body_en": "Not yet checked by an outside auditor, so the figures can still change in the audited accounts.",
+          "body_ar": "أي لم يراجعها مدقق حسابات خارجي بعد، لذا قد تتغير الأرقام في الحسابات المدققة."
+        },
+        {
+          "type": "note",
+          "en": "Last January, more than {extra.prelim_jan2026.value|int} came out on MSX on 14 Jan alone (MSX company news)."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Dates already set for early 2027",
+          "ar": "مواعيد محددة في مطلع 2027"
+        },
+        {
+          "type": "table",
+          "title_en": "On the calendar",
+          "title_ar": "على الروزنامة",
+          "columns": [
+            {
+              "label": "Date"
+            },
+            {
+              "label": "What"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "14 Jan",
+                "ar": "14 يناير",
+                "bold": true
+              },
+              {
+                "text": "Barka Water and Power: record date for a {extra.bwpc_dividend_baiza.value|text} baiza interim dividend",
+                "ar": "بركاء للمياه والطاقة: تاريخ السجل لتوزيع مرحلي بقيمة {extra.bwpc_dividend_baiza.value|text} بيسة للسهم"
+              }
+            ],
+            [
+              {
+                "text": "17 Jan",
+                "ar": "17 يناير",
+                "bold": true
+              },
+              {
+                "text": "Abraj Energy Services: ordinary general meeting, online",
+                "ar": "أبراج لخدمات الطاقة: جمعية عامة عادية عبر الإنترنت"
+              }
+            ],
+            [
+              {
+                "text": "24 Jan",
+                "ar": "24 يناير",
+                "bold": true
+              },
+              {
+                "text": "Barka Water and Power: dividend payments start",
+                "ar": "بركاء للمياه والطاقة: بدء تحويل الأرباح"
+              }
+            ],
+            [
+              {
+                "text": "25 Feb",
+                "ar": "25 فبراير",
+                "bold": true
+              },
+              {
+                "text": "The Pearl REIF: first AGM on the FSA's 2027 list",
+                "ar": "صندوق اللؤلؤة للاستثمار العقاري: أول جمعية عامة سنوية في قائمة 2027"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Sources: Barka Water and Power's disclosure to MSX, 17 Dec; FSA general meetings list, checked 26 Dec."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for Sunday's open",
+      "follow_ar": "تابعنا لافتتاح الأحد"
+    }
+  ],
+  "caption": "{extra.sessions_left_2026.value|int} trading sessions are left in 2026, and Thursday's close will be MSX 30's final score for the year.\n\nThis week's calendar is light: no MSX holidays, no dividend cut-off dates and one meeting, for Jabal REIF's unitholders on Tuesday. MSX 30 starts the week at {market.msx30|index}, up {periods.ytd.change_pct|pct_abs} in 2026 so far.\n\nThen comes results season. After nine months, {extra.msx_9m_profit.companies|int} listed companies had earned OMR {extra.msx_9m_profit.value|text}bn between them, up from OMR {extra.msx_9m_profit.prior|text}bn a year earlier. Preliminary full-year figures are unaudited: a first look that can still change. Last January, most came out mid-month.\n\nWhen results come out, which line do you read first?\n\nتتبقى {extra.sessions_left_2026.value|int} جلسات تداول في 2026، وسيكون إغلاق الخميس النتيجة النهائية لمؤشر MSX 30 لهذا العام. روزنامة الأسبوع هادئة: لا عطلات ولا تواريخ استحقاق أرباح، واجتماع واحد لمالكي وحدات صندوق جبل للاستثمار العقاري يوم الثلاثاء. وبعدها يبدأ موسم النتائج: بلغ صافي الأرباح المجمّع لـ{extra.msx_9m_profit.companies|int} شركة مدرجة {extra.msx_9m_profit.value|text} مليار ريال عماني في أول تسعة أشهر من 2026.\n\nSource: Muscat Stock Exchange (close of 24 Dec 2026; calendars checked 26 Dec 2026), Financial Services Authority, and company disclosures to MSX. Nine-month profits: Times of Oman, 12 Dec 2026. Minimum wage: Times of Oman. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #WeekAhead #ResultsSeason #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings week-ahead post for 27 to 31 December 2026: the last {extra.sessions_left_2026.value|int} trading sessions of 2026, with no MSX holidays or dividend cut-off dates and one Jabal REIF meeting; combined nine-month net profit of OMR {extra.msx_9m_profit.value|text}bn for {extra.msx_9m_profit.companies|int} listed companies; how preliminary and audited results arrive; and dates already set for early 2027."
+}
