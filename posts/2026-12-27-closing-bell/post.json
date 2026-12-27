@@ -1,0 +1,356 @@
+{
+  "id": "2026-12-27-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-27T16:05:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "27 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 is back above {extra.level.value|int}.",
+          "ar": "مؤشر MSX 30 يعود فوق مستوى {extra.level.value|int} نقطة"
+        },
+        {
+          "type": "subhead",
+          "en": "Sunday's {market.change_pct|pct_abs} rise, its fifth in a row, gave its highest close since {extra.since.label_en|text}.",
+          "ar": "ارتفاع الأحد بنسبة {market.change_pct|pct_abs} هو الخامس على التوالي، وأوصله إلى أعلى إغلاق منذ {extra.since.label_ar|text}."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points on Sunday"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Day change",
+              "label_ar": "التغير اليومي"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "market.trades",
+              "fmt": "int",
+              "label_en": "Trades",
+              "label_ar": "عدد الصفقات"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Five gains in a row",
+          "ar": "خمسة ارتفاعات متتالية"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 close, last six sessions",
+          "title_ar": "إغلاق مؤشر MSX 30 في آخر ست جلسات",
+          "from": "extra.streak.series",
+          "fmt": "index",
+          "show": "all",
+          "start_label": "{extra.streak.from_label_en|text} close"
+        },
+        {
+          "type": "callout",
+          "title_en": "More risers than fallers",
+          "body_en": "MSX 30 is up {extra.streak.gain_pct|pct_abs} since {extra.streak.from_label_en|text}. Today {market.up|int} securities rose, {market.down|int} fell and {market.unchanged|int} were flat.",
+          "body_ar": "ارتفع المؤشر {extra.streak.gain_pct|pct_abs} منذ {extra.streak.from_label_ar|text}. واليوم ارتفعت {market.up|int} ورقة مالية، وانخفضت {market.down|int}، واستقرت {market.unchanged|int}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Who moved the most",
+          "ar": "الأكثر تحركاً"
+        },
+        {
+          "type": "table",
+          "title_en": "Biggest moves among company shares",
+          "title_ar": "أكبر تحركات أسهم الشركات",
+          "columns": [
+            {
+              "label": "Company"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            },
+            {
+              "label": "Traded",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ref": "top.gainers.ABOB.name_en",
+                "fmt": "text",
+                "ar": "{top.gainers.ABOB.name_ar}"
+              },
+              {
+                "ref": "top.gainers.ABOB.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.ABOB.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.gainers.OPCI.name_en",
+                "fmt": "text",
+                "ar": "{top.gainers.OPCI.name_ar}"
+              },
+              {
+                "ref": "top.gainers.OPCI.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.OPCI.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.gainers.AACT.name_en",
+                "fmt": "text",
+                "ar": "{top.gainers.AACT.name_ar}"
+              },
+              {
+                "ref": "top.gainers.AACT.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.AACT.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers.RCCI.name_en",
+                "fmt": "text",
+                "ar": "{top.losers.RCCI.name_ar}"
+              },
+              {
+                "ref": "top.losers.RCCI.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.RCCI.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Oman & Emirates Holding",
+                "ar": "{top.losers.OEIO.name_ar}"
+              },
+              {
+                "ref": "top.losers.OEIO.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.OEIO.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers.OFMI.name_en",
+                "fmt": "text",
+                "ar": "{top.losers.OFMI.name_ar}"
+              },
+              {
+                "ref": "top.losers.OFMI.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.OFMI.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Two moves on very little trading",
+          "body_en": "Oman Packaging and Oman Flour Mills each traded under {extra.thin.limit_omr|omr_round}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "News and a move on the same day",
+          "ar": "خبر وحركة سعر في اليوم نفسه"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Al Anwar Ceramic rose",
+              "title_ar": "سهم الأنوار لبلاط السيراميك يرتفع",
+              "body_en": "This morning it posted plans for a porcelain tile plant."
+            },
+            {
+              "title_en": "Oman & Emirates Holding fell",
+              "title_ar": "سهم عمان والإمارات القابضة يتراجع",
+              "body_en": "It is leaving the Abu Dhabi exchange and stays listed on MSX."
+            },
+            {
+              "title_en": "Ahli Bank and Raysut Cement",
+              "title_ar": "البنك الأهلي وريسوت للاسمنت",
+              "body_en": "No disclosure explains their moves."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Same day is not proof",
+          "body_en": "Neither disclosure mentions the share price, so we cannot say the news caused the moves.",
+          "body_ar": "لا يذكر أي من الإفصاحين سعر السهم، لذا لا يمكن القول إن الخبر هو سبب الحركة."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Five names, most of the money",
+          "ar": "خمس شركات استحوذت على معظم السيولة"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Where the money went",
+          "body_en": "These five drew {extra.top5_share.value|pct_abs} of all money traded on MSX today.",
+          "body_ar": "استحوذت هذه الشركات الخمس على {extra.top5_share.value|pct_abs} من إجمالي قيمة التداول في البورصة اليوم."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Every sector index rose",
+          "ar": "جميع مؤشرات القطاعات ارتفعت"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "What to watch: four sessions left",
+          "body_en": "Four trading sessions are left in 2026. MSX 30 is up {extra.ytd.value|pct_abs} since the end of 2025.",
+          "body_ar": "تتبقى أربع جلسات تداول في 2026، ومؤشر MSX 30 مرتفع {extra.ytd.value|pct_abs} منذ نهاية 2025."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Back above {extra.level.value|int}: MSX 30 closed Sunday at {market.msx30|index}, up {market.change_pct|pct_abs}, its highest close since {extra.since.label_en|text}.\n\nIt was the index's fifth gain in a row. {market.up|int} securities rose and {market.down|int} fell. Five companies, led by Oman Telecom, drew {extra.top5_share.value|pct_abs} of all money traded.\n\nAl Anwar Ceramic rose {top.gainers.AACT.change_pct|pct_abs} and Oman & Emirates Investment Holding fell {top.losers.OEIO.change_pct|pct_abs}, each on the day it posted news. Neither disclosure mentions the share price, so we cannot say the news caused the moves.\n\nWhen a stock moves on the day of a disclosure, do you read the disclosure itself?\n\nعاد مؤشر MSX 30 فوق مستوى {extra.level.value|int} نقطة، وأغلق يوم الأحد عند {market.msx30|index} مرتفعاً {market.change_pct|pct_abs}، في أعلى إغلاق له منذ {extra.since.label_ar|text}، مسجلاً ارتفاعه الخامس على التوالي. واستحوذت خمس شركات تتقدمها العمانية للاتصالات على {extra.top5_share.value|pct_abs} من قيمة التداول.\n\nSource: Muscat Stock Exchange, 27 Dec 2026. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط #الاستثمار",
+  "alt_text": "Halwa & Holdings closing-bell carousel: MSX 30 closed at {market.msx30|index}, up {market.change_pct|pct_abs}, back above {extra.level.value|int} for a fifth straight gain, with a chart of the last six sessions, the day's biggest moves, two same-day company disclosures, the most traded stocks and sector moves."
+}
