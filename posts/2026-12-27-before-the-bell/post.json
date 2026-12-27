@@ -1,0 +1,358 @@
+{
+  "id": "2026-12-27-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-27T09:26:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "27 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 24 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: a tile maker plans a big new plant",
+          "ar": "قبل الافتتاح: صانع بلاط يخطط لمصنع جديد كبير"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.aact_expansion.capacity_total_m_sqm",
+          "fmt": "int",
+          "label_en": "Million square metres of porcelain tiles a year, planned",
+          "label_ar": "مليون متر مربع من بلاط البورسلين سنوياً، طاقة مخططة",
+          "note_en": "Approximate capacity, in two phases, at Al Anwar Ceramic Tiles. Its board approved the plan on {extra.aact_expansion.board_date|text}; MSX posted it at {extra.aact_expansion.posted_at|text} today."
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Two company disclosures since Thursday's close, apart from fund prices. No dividend cut-offs or AGMs today.",
+          "body_ar": "إفصاحان للشركات منذ إغلاق الخميس، باستثناء أسعار الصناديق. ولا تواريخ استحقاق للأرباح ولا جمعيات عامة اليوم."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The plan: two phases, and a step into porcelain",
+          "ar": "الخطة: مرحلتان، وخطوة نحو بلاط البورسلين"
+        },
+        {
+          "type": "table",
+          "title_en": "Planned capacity, million square metres a year",
+          "title_ar": "الطاقة المخططة، مليون متر مربع سنوياً",
+          "columns": [
+            {
+              "label": "Phase"
+            },
+            {
+              "label": "When"
+            },
+            {
+              "label": "Capacity",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "First phase",
+                "ar": "المرحلة الأولى"
+              },
+              {
+                "text": "Work starts now",
+                "ar": "يبدأ تنفيذها فوراً"
+              },
+              {
+                "ref": "extra.aact_expansion.phase1_m_sqm",
+                "fmt": "num1",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Second phase",
+                "ar": "المرحلة الثانية"
+              },
+              {
+                "text": "After the first",
+                "ar": "بعد الأولى"
+              },
+              {
+                "ref": "extra.aact_expansion.phase2_m_sqm",
+                "fmt": "num1",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Total, about",
+                "ar": "الإجمالي تقريباً"
+              },
+              {
+                "text": "Two phases",
+                "ar": "على مرحلتين"
+              },
+              {
+                "ref": "extra.aact_expansion.capacity_total_m_sqm",
+                "fmt": "int",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: capacity",
+          "body_en": "The most a plant is built to make in a year. It is a ceiling, not a sales forecast.",
+          "body_ar": "أقصى ما صُمّم المصنع لإنتاجه في السنة. إنها حدّ أعلى، وليست توقعاً للمبيعات."
+        },
+        {
+          "type": "note",
+          "en": "Al Anwar says the plant adds to its ceramic tile range and lets it enter the porcelain tile segment. Disclosure dated 24 Dec, posted on MSX 27 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "For scale: Al Anwar's first nine months of 2026",
+          "ar": "للمقارنة: نتائج الأنوار في أول تسعة أشهر من 2026"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.aact_9m.revenue_2026",
+              "fmt": "omr_m",
+              "label_en": "Revenue",
+              "label_ar": "الإيرادات"
+            },
+            {
+              "ref": "extra.aact_9m.revenue_change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Revenue vs 2025",
+              "label_ar": "الإيرادات مقارنة بعام 2025"
+            },
+            {
+              "ref": "extra.aact_9m.net_profit_change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Net profit vs 2025",
+              "label_ar": "صافي الربح مقارنة بعام 2025"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Net profit was {extra.aact_9m.net_profit_2026|omr_round}, up from {extra.aact_9m.net_profit_2025|omr_round}. When the plant's cost is published, compare it with figures like these.",
+          "ar": "بلغ صافي الربح {extra.aact_9m.net_profit_2026|num} ريال عماني مقابل {extra.aact_9m.net_profit_2025|num} ريال عماني. وعندما تُعلن تكلفة المصنع، قارنها بأرقام كهذه."
+        },
+        {
+          "type": "note",
+          "en": "Unaudited results to 30 Sep 2026, posted on MSX 11 Oct. Changes worked out from the company's figures."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Not in the disclosure yet",
+          "ar": "ما لم يذكره الإفصاح بعد"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "The cost",
+              "title_ar": "التكلفة",
+              "body_en": "No budget or price tag."
+            },
+            {
+              "title_en": "How it is paid for",
+              "title_ar": "مصادر التمويل",
+              "body_en": "Cash, borrowing or new shares: not stated."
+            },
+            {
+              "title_en": "When output starts",
+              "title_ar": "موعد بدء الإنتاج",
+              "body_en": "Work on the first phase starts now, but no production date is given."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Where to look",
+          "body_en": "Al Anwar says it will publish more material information in due course, as a disclosure on MSX.",
+          "body_ar": "تقول الأنوار إنها ستنشر أي معلومات جوهرية إضافية في الوقت المناسب، عبر إفصاح في بورصة مسقط."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Also new: Oman & Emirates leaves Abu Dhabi's exchange",
+          "ar": "جديد أيضاً: عُمان والإمارات تلغي إدراجها في سوق أبوظبي"
+        },
+        {
+          "type": "table",
+          "title_en": "The dates",
+          "title_ar": "المواعيد",
+          "columns": [
+            {
+              "label": "Step"
+            },
+            {
+              "label": "When",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Last trading day on ADX",
+                "ar": "آخر يوم للتداول في سوق أبوظبي"
+              },
+              {
+                "text": "{extra.oeio_adx.last_trading_day_adx|text}",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Delisting takes effect",
+                "ar": "سريان إلغاء الإدراج"
+              },
+              {
+                "text": "{extra.oeio_adx.delisting_effective|text}",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Listing on MSX",
+                "ar": "الإدراج في بورصة مسقط"
+              },
+              {
+                "text": "Stays",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: dual listing",
+          "body_en": "One company's shares trading on two exchanges. Shareholders voted at the annual general meeting to end the ADX listing.",
+          "body_ar": "تداول أسهم شركة واحدة في سوقين. ووافق المساهمون في الجمعية العامة السنوية على إلغاء الإدراج في سوق أبوظبي."
+        },
+        {
+          "type": "note",
+          "en": "Oman & Emirates Investment Holding disclosure, posted on MSX 27 Dec. The Abu Dhabi and Muscat depositories will handle the remaining steps."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "MSX 30 starts the last week of 2026",
+          "ar": "مؤشر MSX 30 يبدأ آخر أسبوع في 2026"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Thursday's close",
+          "label_ar": "إغلاق الخميس",
+          "note_en": "Its highest close since 20 Oct. This week's {extra.sessions_left.value|int} sessions are the last of 2026."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Thursday",
+              "label_ar": "الخميس"
+            },
+            {
+              "ref": "periods.week.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Last week",
+              "label_ar": "الأسبوع الماضي"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2026 so far",
+              "label_ar": "منذ بداية العام"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Also on today's watch list",
+          "ar": "أيضاً على قائمة المتابعة اليوم"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.brent.value",
+              "fmt": "num1",
+              "prefix": "$",
+              "label_en": "Brent, Thursday's settle",
+              "label_ar": "برنت، سعر التسوية يوم الخميس"
+            },
+            {
+              "ref": "extra.brent.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Change on Thursday",
+              "label_ar": "التغير يوم الخميس"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Oman headline",
+          "body_en": "Oman rose {extra.unido.places_up|int} places to {extra.unido.rank|int}th of {extra.unido.economies|int} economies in the UN's industrial competitiveness ranking, for {extra.unido.data_year|text}.",
+          "body_ar": "تقدمت سلطنة عُمان {extra.unido.places_up|int} مراتب إلى المرتبة {extra.unido.rank|int} من بين {extra.unido.economies|int} اقتصاداً في مؤشر الأداء الصناعي التنافسي للأمم المتحدة لعام {extra.unido.data_year|text}."
+        },
+        {
+          "type": "callout",
+          "title_en": "A government bond matures",
+          "body_en": "Development bond issue {extra.gb51.issue|int} reaches its maturity date today: the day the government repays the bond's face value.",
+          "body_ar": "تستحق اليوم سندات التنمية الحكومية الإصدار {extra.gb51.issue|int}، وهو يوم سداد قيمتها الاسمية."
+        },
+        {
+          "type": "note",
+          "en": "Oil did not trade Friday, for Christmas. Brent: Reuters. Ranking: UNIDO, via Times of Oman, 26 Dec. Bond: MSX notice, 21 Dec."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "About {extra.aact_expansion.capacity_total_m_sqm|int} million square metres of porcelain tiles a year: that is the new plant Al Anwar Ceramic Tiles plans, in a disclosure posted on MSX at {extra.aact_expansion.posted_at|text} today.\n\nIt comes in two phases. Work on the first, about {extra.aact_expansion.phase1_m_sqm|num1} million square metres a year, starts now; the second adds {extra.aact_expansion.phase2_m_sqm|num1} million later. Capacity is the most a plant can make, not a sales forecast. The disclosure gives no cost, no funding plan and no date for production. For scale, the company's revenue in the first nine months of 2026 was {extra.aact_9m.revenue_2026|omr_m}.\n\nAlso new: Oman & Emirates Investment Holding is leaving the Abu Dhabi Securities Exchange. Its last trading day there is {extra.oeio_adx.last_trading_day_adx|text}, and its shares stay listed on MSX.\n\nMSX 30 starts the last week of 2026 at {market.msx30|index}, up {periods.ytd.change_pct|pct_abs} this year. Brent last settled at ${extra.brent.value|num1} a barrel, on Thursday.\n\nWhen a company announces an expansion, what do you check first: the size, the cost or how it is paid for?\n\nتخطط الأنوار لبلاط السيراميك لإنشاء مصنع لبلاط البورسلين كبير الحجم بطاقة إنتاجية تبلغ نحو {extra.aact_expansion.capacity_total_m_sqm|int} مليون متر مربع سنوياً على مرحلتين، يبدأ تنفيذ الأولى فوراً بطاقة نحو {extra.aact_expansion.phase1_m_sqm|num1} مليون متر مربع. ولم يذكر الإفصاح التكلفة ولا مصادر التمويل ولا موعد بدء الإنتاج. وتلغي عُمان والإمارات للاستثمار القابضة إدراج أسهمها في سوق أبوظبي للأوراق المالية اعتباراً من {extra.oeio_adx.delisting_effective_ar|text}، مع استمرار إدراجها في بورصة مسقط. ويبدأ مؤشر MSX 30 آخر أسبوع في 2026 عند {market.msx30|index}.\n\nSource: Muscat Stock Exchange, close of 24 Dec 2026, and company disclosures to MSX. Brent: Reuters. Industrial ranking: UNIDO, via Times of Oman. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #OmanIndustry #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 27 Dec 2026: Al Anwar Ceramic Tiles' plan for about {extra.aact_expansion.capacity_total_m_sqm|int} million square metres a year of porcelain tile capacity in two phases, what capacity means, the company's nine-month revenue and profit for scale, what the disclosure leaves out, Oman & Emirates Investment Holding's delisting from the Abu Dhabi Securities Exchange while staying on MSX, MSX 30's Thursday close of {market.msx30|index}, the Brent oil price, Oman's UN industrial competitiveness ranking and a government bond maturing today."
+}
