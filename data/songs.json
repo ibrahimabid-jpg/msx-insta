@@ -1,6 +1,6 @@
 {
   "about": "Songs the owner adds in the Instagram app (Add music) when posting. Every post gets one, from scripts/song_options.py. Rules are in prompts/run_slot.md step 3b.",
-  "refreshed_on": "2026-12-20",
+  "refreshed_on": "2026-12-27",
   "songs": [
     {
       "title": "Time",
@@ -145,6 +145,24 @@
       "trend": "soft acoustic instrumental for fall routines and baking videos (Dash Social, Oct 2026, updated 15 Dec 2026)",
       "sources": ["https://www.dashsocial.com/blog/trending-instagram-reels-songs"],
       "added": "2026-12-20"
+    },
+    {
+      "title": "Avengers: Doomsday Theme",
+      "artist": "Vagda Music",
+      "slots": ["before-the-bell", "week-in-review", "week-ahead"],
+      "fits": "orchestral theme, no vocals: a countdown, the last sessions of the year, a big announcement",
+      "trend": "ranked 8th by new Reels on Instagram, 66 in the 7 days to 26 Dec 2026 (Virlo, updated 26 Dec 2026)",
+      "sources": ["https://virlo.ai/data/trending-songs-on-instagram"],
+      "added": "2026-12-27"
+    },
+    {
+      "title": "Back In Black",
+      "artist": "AC/DC",
+      "slots": ["closing-bell", "week-in-review"],
+      "fits": "a comeback: the index back near a high, or a company back to profit",
+      "trend": "ranked 5th by new Reels on Instagram, 81 in the 7 days to 26 Dec 2026 (Virlo, updated 26 Dec 2026)",
+      "sources": ["https://virlo.ai/data/trending-songs-on-instagram"],
+      "added": "2026-12-27"
     }
   ]
 }
