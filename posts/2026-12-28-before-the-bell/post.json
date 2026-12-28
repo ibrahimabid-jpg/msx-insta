@@ -1,0 +1,232 @@
+{
+  "id": "2026-12-28-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-28T09:24:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "28 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 27 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: Oman's banks are lending more",
+          "ar": "قبل الافتتاح: البنوك في عُمان تُقرض أكثر"
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.bank_credit.loans_bn",
+          "fmt": "num1",
+          "label_en": "Billion rials lent by banks in Oman, end of October",
+          "label_ar": "مليار ريال قروض وتمويل من البنوك، نهاية أكتوبر",
+          "note_en": "Up from {extra.bank_credit.loans_prev_bn|num1} billion a year earlier. Oman News Agency figures."
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "One company disclosure since Sunday's close, apart from fund prices. No new circulars, dividend cut-offs or AGMs today.",
+          "body_ar": "إفصاح واحد للشركات منذ إغلاق الأحد، باستثناء أسعار الصناديق. ولا تعاميم جديدة ولا تواريخ استحقاق للأرباح ولا جمعيات عامة اليوم."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "A year of bank lending, in three numbers",
+          "ar": "عام من إقراض البنوك في ثلاثة أرقام"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.bank_credit.loans_bn",
+              "fmt": "num1",
+              "suffix": "bn",
+              "label_en": "Loans and financing, OMR",
+              "label_ar": "القروض والتمويل، ريال عماني"
+            },
+            {
+              "ref": "extra.bank_credit.deposits_bn",
+              "fmt": "num1",
+              "suffix": "bn",
+              "label_en": "Private-sector deposits, OMR",
+              "label_ar": "ودائع القطاع الخاص، ريال عماني"
+            },
+            {
+              "ref": "extra.bank_credit.loan_rate_pct",
+              "fmt": "pct_abs",
+              "label_en": "Average loan rate",
+              "label_ar": "متوسط الفائدة على القروض"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "A year earlier: OMR {extra.bank_credit.loans_prev_bn|num1}bn of loans, OMR {extra.bank_credit.deposits_prev_bn|num1}bn of private deposits and an average rate of {extra.bank_credit.loan_rate_prev_pct|pct_abs}.",
+          "ar": "قبل عام: {extra.bank_credit.loans_prev_bn|num1} مليار ريال عماني من القروض، و{extra.bank_credit.deposits_prev_bn|num1} مليار ريال من ودائع القطاع الخاص، ومتوسط فائدة {extra.bank_credit.loan_rate_prev_pct|pct_abs}."
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: average loan rate",
+          "body_en": "The average yearly interest charged across all bank loans. Lower means borrowing costs less, on average.",
+          "body_ar": "متوسط الفائدة السنوية على جميع قروض البنوك. وانخفاضه يعني أن الاقتراض أقل تكلفة في المتوسط."
+        },
+        {
+          "type": "note",
+          "en": "End of October 2026 against a year earlier. Oman News Agency, via Times of Oman, 27 Dec. Deposits are preliminary NCSI data."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Why it matters: three lines to read in a bank's results",
+          "ar": "لماذا يهم ذلك: ثلاثة بنود تقرؤها في نتائج البنوك"
+        },
+        {
+          "type": "text",
+          "en": "A bank earns interest on its loans and pays interest on its deposits. The difference is its net interest income.",
+          "ar": "يجني البنك فوائد على قروضه ويدفع فوائد على الودائع لديه. والفرق بينهما هو صافي إيرادات الفوائد."
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Loans",
+              "title_ar": "القروض",
+              "body_en": "Did the bank's lending grow faster or slower than the market's?"
+            },
+            {
+              "title_en": "Deposits",
+              "title_ar": "الودائع",
+              "body_en": "Deposits fund much of what a bank lends. Did they keep up?"
+            },
+            {
+              "title_en": "Net interest income",
+              "title_ar": "صافي إيرادات الفوائد",
+              "body_en": "Did the gap between the two grow or shrink?"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Overnight at MSX: a bank gets the regulator's approval",
+          "ar": "خلال الليل في بورصة مسقط: موافقة رقابية لبنك"
+        },
+        {
+          "type": "text",
+          "en": "Sohar International Bank says the Central Bank of Oman approved {extra.bksb_cco.name_en|text} as its Chief Compliance Officer.",
+          "ar": "أعلن بنك صحار الدولي موافقة البنك المركزي العماني على تعيين {extra.bksb_cco.name_ar|text} رئيساً لمجموعة الامتثال لديه."
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: compliance officer",
+          "body_en": "Checks that a company follows the law and its regulators' rules, including the rules against money laundering.",
+          "body_ar": "يتحقق من التزام الشركة بالقانون وبقواعد الجهات الرقابية، ومنها قواعد مكافحة غسل الأموال."
+        },
+        {
+          "type": "note",
+          "en": "Disclosure dated {extra.bksb_cco.approved_on|text}, posted on MSX at {extra.bksb_cco.posted_at|text} today: the only company disclosure since Sunday's close, apart from fund prices."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "MSX 30 goes into Monday after five gains in a row",
+          "ar": "مؤشر MSX 30 يدخل جلسة الاثنين بعد خمسة ارتفاعات متتالية"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Sunday's close",
+          "label_ar": "إغلاق الأحد",
+          "note_en": "Its highest close since {extra.since.label_en|text}. December's rise so far is already the biggest for any month since {extra.month_best_since.label_en|text}."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Sunday",
+              "label_ar": "الأحد"
+            },
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December so far",
+              "label_ar": "ديسمبر حتى الآن"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2026 so far",
+              "label_ar": "منذ بداية 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Also on today's watch list",
+          "ar": "أيضاً على قائمة المتابعة اليوم"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.brent.value",
+              "fmt": "text",
+              "prefix": "$",
+              "label_en": "Brent this morning, a barrel",
+              "label_ar": "برنت صباح اليوم، للبرميل"
+            },
+            {
+              "ref": "extra.brent.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Since Thursday's settle",
+              "label_ar": "منذ تسوية الخميس"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Later this week",
+          "body_en": "Jabal REIF unitholders vote on issuing new units, {extra.jref_meeting.day_en|text} at {extra.jref_meeting.time_en|text}. {extra.gbsg.name_en|text} is suspended from trading until {extra.gbsg.until_en|text}, for an interest payment.",
+          "body_ar": "يصوّت مالكو وحدات صندوق جبل للاستثمار العقاري على إصدار وحدات جديدة يوم {extra.jref_meeting.day_ar|text} في {extra.jref_meeting.time_ar|text}. وأُوقف تداول سند طائرة المحيط الشراعية حتى {extra.gbsg.until_ar|text} لتوزيع الفوائد."
+        },
+        {
+          "type": "note",
+          "en": "{extra.sessions_left.value|int} trading sessions are left in 2026, including today. Brent at {extra.brent.time_muscat|text} Muscat time: Reuters. Meeting: Jabal REIF notice. Bond: MSX notice."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "OMR {extra.bank_credit.loans_bn|num1}bn: what banks in Oman had lent by the end of October, up from OMR {extra.bank_credit.loans_prev_bn|num1}bn a year earlier.\n\nPrivate-sector deposits rose to OMR {extra.bank_credit.deposits_bn|num1}bn from OMR {extra.bank_credit.deposits_prev_bn|num1}bn, and the average loan rate slipped to {extra.bank_credit.loan_rate_pct|pct_abs} from {extra.bank_credit.loan_rate_prev_pct|pct_abs}. A bank's net interest income is the interest it earns on loans minus the interest it pays on deposits.\n\nOvernight at MSX: the Central Bank of Oman approved Sohar International Bank's new Chief Compliance Officer. No new circulars, dividend cut-offs or AGMs today. Brent was at ${extra.brent.value|text} a barrel early this morning.\n\nMSX 30 starts at {market.msx30|index} after five gains in a row, with {extra.sessions_left.value|int} sessions left in 2026.\n\nWhen a bank reports, do you look past profit to its loans and deposits?\n\nبلغ إجمالي القروض والتمويل الممنوح من البنوك في عُمان نحو {extra.bank_credit.loans_bn|num1} مليار ريال عماني بنهاية أكتوبر، مقارنة بنحو {extra.bank_credit.loans_prev_bn|num1} مليار ريال قبل عام، وتراجع متوسط الفائدة على القروض إلى {extra.bank_credit.loan_rate_pct|pct_abs}. ووافق البنك المركزي العماني على تعيين رئيس مجموعة الامتثال في بنك صحار الدولي. ويبدأ مؤشر MSX 30 جلسة الاثنين عند {market.msx30|index} بعد خمسة ارتفاعات متتالية.\n\nSource: Muscat Stock Exchange, close of 27 Dec 2026, and company disclosures to MSX. Bank figures: Oman News Agency, via Times of Oman. Brent: Reuters. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #OmanBanks #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 28 Dec 2026: bank loans and financing in Oman of OMR {extra.bank_credit.loans_bn|num1}bn at the end of October, with private-sector deposits and the average loan rate against a year earlier, what a bank's net interest income is, three lines to read in a bank's results, the Central Bank of Oman's approval of Sohar International Bank's new Chief Compliance Officer, MSX 30's Sunday close of {market.msx30|index} after five gains in a row, the Brent oil price, a Jabal REIF unitholder vote and a bond suspended for an interest payment."
+}
