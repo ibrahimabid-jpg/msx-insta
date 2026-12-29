@@ -1,0 +1,469 @@
+{
+  "id": "2026-12-29-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-29T16:05:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "29 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30 fell. MSX's total market value rose.",
+          "ar": "تراجع مؤشر MSX 30 وارتفعت القيمة السوقية للبورصة"
+        },
+        {
+          "type": "subhead",
+          "en": "Both happened on Tuesday. Swipe to see how.",
+          "ar": "حدث الأمران معاً يوم الثلاثاء. تابع لتعرف كيف."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points, back below {extra.level.value|int}"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "MSX 30",
+              "label_ar": "مؤشر MSX 30"
+            },
+            {
+              "ref": "extra.mcap.total_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Total market value",
+              "label_ar": "القيمة السوقية الإجمالية"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What is market value?",
+          "ar": "ما هي القيمة السوقية؟"
+        },
+        {
+          "type": "text",
+          "en": "Price times units, added up for every listed share, bond, sukuk and fund. MSX 30 tracks only the prices of its own members.",
+          "ar": "سعر كل ورقة مالية مضروباً في عددها، لكل الأسهم والسندات والصكوك والصناديق المدرجة. أما مؤشر MSX 30 فيتتبع أسعار أعضائه فقط."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.mcap.bonds_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Bonds and sukuk",
+              "label_ar": "السندات والصكوك"
+            },
+            {
+              "ref": "extra.mcap.shares_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Regular + parallel shares",
+              "label_ar": "أسهم السوقين النظامية والموازية"
+            },
+            {
+              "ref": "extra.mcap.total_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "All of MSX",
+              "label_ar": "البورصة كلها"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "In rials",
+          "body_en": "Bonds and sukuk gained {extra.mcap.bonds_change_omr|omr_m}. Shares on the regular and parallel markets lost {extra.mcap.shares_drop_omr|omr_m}.",
+          "body_ar": "ارتفعت قيمة السندات والصكوك {extra.mcap.bonds_change_m|num1} مليون ريال عماني، وتراجعت قيمة أسهم السوقين النظامية والموازية {extra.mcap.shares_drop_m|num1} مليون ريال عماني."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Two new government bonds listed today",
+          "ar": "إدراج إصدارين جديدين من سندات التنمية الحكومية"
+        },
+        {
+          "type": "table",
+          "title_en": "Government Development Bonds",
+          "title_ar": "سندات التنمية الحكومية",
+          "columns": [
+            {
+              "label": "Issue"
+            },
+            {
+              "label": "Size",
+              "align": "right"
+            },
+            {
+              "label": "Years",
+              "align": "right"
+            },
+            {
+              "label": "Rate a year",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ref": "extra.gdb.gb86_name",
+                "fmt": "text"
+              },
+              {
+                "ref": "extra.gdb.gb86_omr",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.gdb.gb86_years",
+                "fmt": "int"
+              },
+              {
+                "ref": "extra.gdb.gb86_coupon_pct",
+                "fmt": "pct_abs"
+              }
+            ],
+            [
+              {
+                "ref": "extra.gdb.gb87_name",
+                "fmt": "text"
+              },
+              {
+                "ref": "extra.gdb.gb87_omr",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.gdb.gb87_years",
+                "fmt": "int"
+              },
+              {
+                "ref": "extra.gdb.gb87_coupon_pct",
+                "fmt": "pct_abs"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "How a bond works",
+          "body_en": "Each {extra.gdb.face_omr|omr_round} bond is a loan to the government. It pays a fixed yearly rate and is repaid in full at the end. Here, the longer loan pays more.",
+          "body_ar": "كل سند بقيمة {extra.gdb.face_omr|int} ريال عماني قرض للحكومة، يدفع فائدة سنوية ثابتة ويُسدَّد كاملاً في نهاية المدة. وهنا يدفع القرض الأطول فائدة أعلى."
+        },
+        {
+          "type": "note",
+          "en": "Listed under MSX Administrative Decisions 178/2026 and 179/2026."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Almost a tie under the surface",
+          "ar": "توازن شبه تام بين المرتفعة والمنخفضة"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.up",
+              "fmt": "int",
+              "tone": "up",
+              "label_en": "Rose",
+              "label_ar": "ارتفعت"
+            },
+            {
+              "ref": "market.down",
+              "fmt": "int",
+              "tone": "down",
+              "label_en": "Fell",
+              "label_ar": "انخفضت"
+            },
+            {
+              "ref": "market.unchanged",
+              "fmt": "int",
+              "label_en": "Flat",
+              "label_ar": "استقرت"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Inside MSX 30",
+          "body_en": "{indices.MSX30.up|int} members rose and {indices.MSX30.down|int} fell. Sohar International Bank ({ticker.BKSB.change_pct|pct}) and Oman Telecom ({ticker.OTEL.change_pct|pct}) pulled it down most; Bank Muscat ({ticker.BKMB.change_pct|pct}) held it up most.",
+          "body_ar": "ارتفع {indices.MSX30.up|int} من أعضاء المؤشر وانخفض {indices.MSX30.down|int}. وكان تراجع بنك صحار الدولي ({ticker.BKSB.change_pct|pct_abs}) والعمانية للاتصالات ({ticker.OTEL.change_pct|pct_abs}) الأكثر ضغطاً على المؤشر، وارتفاع بنك مسقط ({ticker.BKMB.change_pct|pct_abs}) الأكثر دعماً له."
+        },
+        {
+          "type": "note",
+          "en": "Breadth counts every traded security, including bonds and funds."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Who moved the most",
+          "ar": "الأكثر تحركاً"
+        },
+        {
+          "type": "table",
+          "title_en": "Biggest moves among company shares",
+          "title_ar": "أكبر تحركات أسهم الشركات",
+          "columns": [
+            {
+              "label": "Company"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            },
+            {
+              "label": "Traded",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ref": "top.gainers.TAOI.name_en",
+                "fmt": "text",
+                "ar": "{top.gainers.TAOI.name_ar}"
+              },
+              {
+                "ref": "top.gainers.TAOI.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.TAOI.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.gainers.MCDE.name_en",
+                "fmt": "text",
+                "ar": "{top.gainers.MCDE.name_ar}"
+              },
+              {
+                "ref": "top.gainers.MCDE.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.MCDE.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.gainers.SFMI.name_en",
+                "fmt": "text",
+                "ar": "{top.gainers.SFMI.name_ar}"
+              },
+              {
+                "ref": "top.gainers.SFMI.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.SFMI.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers.OCCI.name_en",
+                "fmt": "text",
+                "ar": "{top.losers.OCCI.name_ar}"
+              },
+              {
+                "ref": "top.losers.OCCI.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.OCCI.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Construction Material Ind.",
+                "ar": "{top.losers.CMII.name_ar}"
+              },
+              {
+                "ref": "top.losers.CMII.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.CMII.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Dhofar Foods & Investment",
+                "ar": "{top.losers.DFIN.name_ar}"
+              },
+              {
+                "ref": "top.losers.DFIN.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.DFIN.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Four of six on very little trading",
+          "body_en": "Four traded under {extra.thin.limit_omr|omr_round}. No MSX disclosure explains any of the six."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Where the money went",
+          "ar": "أين تركزت السيولة"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "A quieter day",
+          "body_en": "Value traded fell {extra.daily_stats.turnover_var_pct|pct_abs} from Monday's {extra.daily_stats.turnover_prev_omr|omr_m}, to {market.turnover_omr|omr_m}.",
+          "body_ar": "تراجعت قيمة التداول {extra.daily_stats.turnover_var_pct|pct_abs} عن الاثنين، من {extra.daily_stats.turnover_prev_m|num1} إلى {extra.daily_stats.turnover_m|num1} مليون ريال عماني."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Services fell the most",
+          "ar": "الخدمات الأكثر تراجعاً"
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "What to watch: the last two sessions",
+          "body_en": "Thursday's close sets MSX 30's score for 2026. So far it is up {extra.ytd.value|pct_abs} since the end of 2025.",
+          "body_ar": "يحدد إغلاق الخميس حصيلة مؤشر MSX 30 لعام 2026، وهو مرتفع حتى الآن {extra.ytd.value|pct_abs} منذ نهاية 2025."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "MSX 30 fell {market.change_pct|pct_abs} on Tuesday, to {market.msx30|index}. Yet the total market value of everything listed on MSX rose {extra.mcap.total_pct|pct_abs}, to about OMR {extra.mcap.total_bn|num1}bn.\n\nHow? Two new government bonds worth {extra.gdb.total_omr|omr_m} together were listed today. Market value adds up price times units for every listed share, bond, sukuk and fund, so a new listing lifts it. MSX 30 tracks only the prices of its own members.\n\nUnder the surface, {market.up|int} securities rose and {market.down|int} fell. Four of the six biggest moves among company shares came on under {extra.thin.limit_omr|omr_round} of trading, and no MSX disclosure explains them.\n\nTwo sessions are left in 2026. Which do you follow: the index, or the market's total value?\n\nتراجع مؤشر MSX 30 يوم الثلاثاء بنسبة {market.change_pct|pct_abs} إلى {market.msx30|index}، لكن القيمة السوقية الإجمالية لبورصة مسقط ارتفعت {extra.mcap.total_pct|pct_abs} إلى نحو {extra.mcap.total_bn|num1} مليار ريال عماني. والسبب إدراج إصدارين جديدين من سندات التنمية الحكومية بقيمة {extra.gdb.total_m|num1} مليون ريال عماني، فالقيمة السوقية تجمع قيمة كل الأوراق المدرجة من أسهم وسندات وصكوك وصناديق، بينما يتتبع المؤشر أسعار أعضائه فقط.\n\nSource: Muscat Stock Exchange, 29 Dec 2026 (Market Watch, Daily Statistics, MSX 30 components, Administrative Decisions 178/2026 and 179/2026). Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط #OmanBonds",
+  "alt_text": "Halwa & Holdings closing-bell carousel: MSX 30 closed at {market.msx30|index}, down {market.change_pct|pct_abs}, while MSX's total market value rose {extra.mcap.total_pct|pct_abs}; what market value means; the two new government bonds listed today; market breadth; the day's biggest moves among company shares; the most traded stocks; and sector index changes."
+}
