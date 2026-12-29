@@ -1,0 +1,214 @@
+{
+  "id": "2026-12-29-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-29T09:26:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "29 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 28 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: Jabal REIF's owners vote today",
+          "ar": "قبل الافتتاح: مالكو وحدات صندوق جبل يصوّتون اليوم"
+        },
+        {
+          "type": "subhead",
+          "en": "Online at {extra.jref_meeting.time_en|text}: new units for the public, and deals with related parties.",
+          "ar": "عبر الإنترنت في {extra.jref_meeting.time_ar|text}: وحدات جديدة للاكتتاب العام، وتعاملات مع أطراف ذات علاقة."
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Since Monday's close: one company disclosure apart from fund prices, a new internal audit director at Oman Cables. No new circulars or dividend cut-offs.",
+          "body_ar": "منذ إغلاق الاثنين: إفصاح واحد للشركات باستثناء أسعار الصناديق، عن انضمام مديرة جديدة للتدقيق الداخلي في الكابلات العمانية. ولا تعاميم جديدة ولا تواريخ استحقاق للأرباح."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Two meetings, one afternoon: what is on the ballot",
+          "ar": "اجتماعان في عصر واحد: على ماذا يصوّت المالكون"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Extraordinary meeting",
+              "title_ar": "الجمعية العامة غير العادية",
+              "body_en": "New units through a secondary public offering, and a new capital figure once it closes."
+            },
+            {
+              "title_en": "Ordinary meeting",
+              "title_ar": "الجمعية العامة العادية",
+              "body_en": "Deals with related parties, listed in an annex."
+            },
+            {
+              "title_en": "If approved",
+              "title_ar": "في حال الموافقة",
+              "body_en": "The board can sign deals to acquire property paid for by the offering."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "From the fund's notice on MSX, {extra.jref_meeting.posted_en|text}. It gives no size or price for the offering; the annexes it refers to are not attached."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Why it matters: two terms behind today's vote",
+          "ar": "لماذا يهم ذلك: مصطلحان وراء تصويت اليوم"
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: related-party transaction",
+          "body_en": "A deal between a fund and someone linked to it, such as its manager or a big owner. Today, owners vote on such deals.",
+          "body_ar": "صفقة بين صندوق وجهة مرتبطة به، مثل مديره أو أحد كبار ملاكه. واليوم يصوّت المالكون على صفقات من هذا النوع."
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: quorum",
+          "body_en": "The minimum part of the units that must be represented for a meeting to go ahead. If missed today, a second meeting follows {extra.jref_meeting.second_en|text}.",
+          "body_ar": "الحد الأدنى من الوحدات الذي يجب أن يكون ممثلاً لانعقاد الاجتماع. وإذا لم يكتمل اليوم، يُعقد اجتماع ثانٍ {extra.jref_meeting.second_ar|text}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "MSX 30 starts with {extra.sessions_left.value|int} sessions left in 2026",
+          "ar": "مؤشر MSX 30 يبدأ اليوم وقد تبقت {extra.sessions_left.value|int} جلسات في 2026"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Monday's close",
+          "label_ar": "إغلاق الاثنين",
+          "note_en": "Monday's {market.change_pct|pct_abs} dip ended a run of five gains in a row."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Monday",
+              "label_ar": "الاثنين"
+            },
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December so far",
+              "label_ar": "ديسمبر حتى الآن"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2026 so far",
+              "label_ar": "منذ بداية 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Also on today's watch list: oil and treasury bills",
+          "ar": "أيضاً على قائمة المتابعة اليوم: النفط وأذونات الخزانة"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.brent.value",
+              "fmt": "text",
+              "prefix": "$",
+              "label_en": "Brent this morning, a barrel",
+              "label_ar": "برنت صباح اليوم، للبرميل"
+            },
+            {
+              "ref": "extra.brent.prev_settle",
+              "fmt": "text",
+              "prefix": "$",
+              "label_en": "Monday's settle",
+              "label_ar": "تسوية الاثنين"
+            },
+            {
+              "ref": "extra.tbill.y91_pct",
+              "fmt": "pct_abs",
+              "label_en": "Three-month T-bill yield",
+              "label_ar": "عائد أذونات الخزانة لثلاثة أشهر"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Oman raised {extra.tbill.raised|omr_m} in treasury bills on Monday: short loans to the government, sold below face value.",
+          "ar": "جمعت عُمان {extra.tbill.raised_m|int} مليون ريال عماني عبر أذونات الخزانة يوم الاثنين، وهي قروض قصيرة الأجل للحكومة تُباع بأقل من قيمتها الاسمية."
+        },
+        {
+          "type": "note",
+          "en": "Brent at {extra.brent.time_muscat|text} Muscat time: Reuters. Treasury bills, average yield a year: ONA via Times of Oman, 28 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "This afternoon",
+              "title_ar": "عصر اليوم",
+              "body_en": "Jabal REIF's unitholders vote online."
+            },
+            {
+              "title_en": "Wednesday",
+              "title_ar": "الأربعاء",
+              "body_en": "A second Jabal REIF meeting, only if today's misses its quorum."
+            },
+            {
+              "title_en": "Thursday",
+              "title_ar": "الخميس",
+              "body_en": "The last session of 2026. Its close is MSX 30's final score for the year."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Meetings: Jabal REIF notice on MSX. Sessions: MSX exchange holidays page."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Jabal REIF's unitholders vote online at {extra.jref_meeting.time_en|text} today: on selling new units to the public, and on deals with related parties.\n\nA related-party transaction is a deal with someone linked to the fund, such as its manager or a big owner. A quorum is the minimum part of the units that must be represented for a meeting to go ahead; if it is missed, a second meeting follows {extra.jref_meeting.second_en|text}. The notice gives no size or price for the offering.\n\nOvernight at MSX: a new internal audit director at Oman Cables, and no new circulars or dividend cut-offs. Oman raised {extra.tbill.raised|omr_m} in treasury bills on Monday, and Brent was at ${extra.brent.value|text} a barrel early this morning.\n\nMSX 30 starts at {market.msx30|index}, with {extra.sessions_left.value|int} sessions left in 2026.\n\nWhat would you want to know before voting on a deal with a related party?\n\nيصوّت مالكو وحدات صندوق جبل للاستثمار العقاري اليوم عبر الإنترنت في {extra.jref_meeting.time_ar|text} على إصدار وحدات جديدة عبر اكتتاب عام ثانوي، وعلى تعاملات مع أطراف ذات علاقة. وإذا لم يكتمل النصاب، يُعقد اجتماع ثانٍ {extra.jref_meeting.second_ar|text}. ويبدأ مؤشر MSX 30 جلسة الثلاثاء عند {market.msx30|index}، مع تبقي {extra.sessions_left.value|int} جلسات في 2026.\n\nSource: Muscat Stock Exchange, close of 28 Dec 2026, and company disclosures to MSX. Treasury bills: ONA via Times of Oman. Brent: Reuters. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #OmanRealEstate #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 29 Dec 2026: Jabal REIF's unitholders vote online today on new units in a secondary public offering and on related-party deals, what a related-party transaction and a quorum are, MSX 30's Monday close of {market.msx30|index} with {extra.sessions_left.value|int} sessions left in 2026, Brent this morning, Monday's treasury bill sale, and what to watch through Thursday."
+}
