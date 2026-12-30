@@ -1,0 +1,193 @@
+{
+  "id": "2026-12-30-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-30T09:27:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "30 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 29 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: Jabal REIF's owners said yes",
+          "ar": "قبل الافتتاح: مالكو وحدات صندوق جبل وافقوا"
+        },
+        {
+          "type": "subhead",
+          "en": "Every item passed at Tuesday's meetings, so there is no second meeting today.",
+          "ar": "أُقرّت جميع البنود في اجتماعي الثلاثاء، فلا اجتماع ثانياً اليوم."
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Since Tuesday's close: one company disclosure apart from fund prices, Jabal REIF's results. No new circulars, dividend cut-offs or AGMs today.",
+          "body_ar": "منذ إغلاق الثلاثاء: إفصاح واحد للشركات باستثناء أسعار الصناديق، هو نتائج تصويت صندوق جبل. ولا تعاميم جديدة ولا تواريخ استحقاق للأرباح ولا جمعيات عامة اليوم."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "After the yes: what the vote lets the fund do",
+          "ar": "بعد الموافقة: ما الذي يتيحه التصويت للصندوق"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Write a prospectus",
+              "title_ar": "إعداد نشرة الإصدار",
+              "body_en": "The document that sets out an offering's terms. The board can prepare and approve it."
+            },
+            {
+              "title_en": "Offer new units",
+              "title_ar": "طرح وحدات جديدة",
+              "body_en": "To the public, to pay for property the fund plans to acquire."
+            },
+            {
+              "title_en": "Update its capital",
+              "title_ar": "تحديث رأس المال",
+              "body_en": "Only after the offering closes and the new units list on MSX."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Owners also approved the related-party deals. From the fund's resolutions on MSX, posted {extra.jref.posted_en|text}. They give no size, price or date for the offering."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "{extra.sessions_left.value|int} sessions left in 2026, and MSX 30's week is almost flat",
+          "ar": "جلستان متبقيتان في 2026، وأداء مؤشر MSX 30 هذا الأسبوع شبه ثابت"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Tuesday's close",
+          "label_ar": "إغلاق الثلاثاء",
+          "note_en": "Tuesday's {market.change_pct|pct_abs} fall left it just above last week's close of {periods.week.start_close|index}."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "periods.week.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "This week so far",
+              "label_ar": "هذا الأسبوع حتى الآن"
+            },
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December so far",
+              "label_ar": "ديسمبر حتى الآن"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2026 so far",
+              "label_ar": "منذ بداية 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Also on today's watch list: oil, and new wind and solar power",
+          "ar": "أيضاً على قائمة المتابعة اليوم: النفط، وطاقة جديدة من الرياح والشمس"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.brent.value",
+              "fmt": "text",
+              "prefix": "$",
+              "label_en": "Brent this morning, a barrel",
+              "label_ar": "برنت صباح اليوم، للبرميل"
+            },
+            {
+              "ref": "extra.brent.change_display",
+              "fmt": "text",
+              "tone": "down",
+              "label_en": "Since the last settle",
+              "label_ar": "منذ آخر تسوية"
+            },
+            {
+              "ref": "extra.renewables.capacity_mw",
+              "fmt": "int",
+              "suffix": " MW",
+              "label_en": "New wind and solar capacity",
+              "label_ar": "قدرة جديدة من الرياح والشمس"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Oman opened three wind and solar projects on Tuesday, about OMR {extra.renewables.investment_omr_m|int}m in all. Petroleum Development Oman is the offtaker: the buyer that agreed in advance to take their power.",
+          "ar": "افتتحت عُمان يوم الثلاثاء ثلاثة مشاريع للرياح والطاقة الشمسية باستثمارات تبلغ نحو {extra.renewables.investment_omr_m|int} مليون ريال عماني. وشركة تنمية نفط عُمان هي المشتري المتعاقد على إنتاجها، أي الجهة التي التزمت مسبقاً بشراء كامل الكهرباء."
+        },
+        {
+          "type": "note",
+          "en": "Brent at {extra.brent.time_gmt|text} ({extra.brent.time_muscat|text} Muscat time): Reuters. Projects: Times of Oman, 29 Dec."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Today",
+              "title_ar": "اليوم",
+              "body_en": "Oman & Emirates Investment Holding's last trading day in Abu Dhabi. Its MSX listing stays."
+            },
+            {
+              "title_en": "Thursday",
+              "title_ar": "الخميس",
+              "body_en": "The last session of 2026, and the day the Abu Dhabi delisting takes effect."
+            },
+            {
+              "title_en": "Next for Jabal REIF",
+              "title_ar": "التالي لصندوق جبل",
+              "body_en": "The prospectus: look there for the offering's size and price."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Dates: Oman & Emirates Investment Holding disclosure on MSX, 27 Dec. Sessions: MSX exchange holidays page."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Yes on every item: Jabal REIF's unitholders approved all the resolutions at Tuesday's meetings, so there is no second meeting today.\n\nThe fund can now work toward offering new units to the public, to pay for property it plans to acquire. Its board can prepare the prospectus, the document that sets out an offering's terms. The resolutions give no size, price or date.\n\nAlso today: Oman & Emirates Investment Holding's last trading day on the Abu Dhabi exchange; its shares stay listed on MSX. Brent was at ${extra.brent.value|text} a barrel early this morning, and Oman opened three wind and solar projects on Tuesday, {extra.renewables.capacity_mw|int} megawatts in all.\n\nMSX 30 starts at {market.msx30|index}, with {extra.sessions_left.value|int} sessions left in 2026.\n\nWhat do you look for first in a prospectus?\n\nوافق مالكو وحدات صندوق جبل للاستثمار العقاري على جميع البنود في اجتماعي الثلاثاء، فلا اجتماع ثانياً اليوم. ويمكن لمجلس الإدارة الآن إعداد نشرة الإصدار، وهي الوثيقة التي تحدد شروط الطرح، تمهيداً لطرح وحدات جديدة للاكتتاب العام. ولم تذكر القرارات حجم الطرح أو سعره أو موعده. ويبدأ مؤشر MSX 30 جلسة الأربعاء عند {market.msx30|index}، مع تبقي جلستين في 2026.\n\nSource: Muscat Stock Exchange, close of 29 Dec 2026, and company disclosures to MSX. Brent: Reuters. Wind and solar projects: Times of Oman. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #OmanRealEstate #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 30 Dec 2026: Jabal REIF's unitholders approved every item at Tuesday's meetings, what the vote lets the fund do next, MSX 30's Tuesday close of {market.msx30|index} with {extra.sessions_left.value|int} sessions left in 2026, Brent this morning, Oman's three new wind and solar projects, and what to watch through Thursday."
+}
