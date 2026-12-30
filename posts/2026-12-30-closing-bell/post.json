@@ -1,0 +1,301 @@
+{
+  "id": "2026-12-30-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-30T15:55:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "30 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30's best close of December",
+          "ar": "أفضل إغلاق لمؤشر MSX 30 في ديسمبر"
+        },
+        {
+          "type": "subhead",
+          "en": "Up on Wednesday, with one session left in 2026.",
+          "ar": "ارتفع يوم الأربعاء، وتتبقى جلسة واحدة في 2026."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "MSX 30 close",
+          "label_ar": "إغلاق مؤشر MSX 30",
+          "note_en": "{market.change_pts|pts} points, its highest close since 20 Oct"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "MSX 30 today",
+              "label_ar": "المؤشر اليوم"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "extra.ytd.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2026 so far",
+              "label_ar": "منذ بداية 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Asyad Shipping did the most lifting",
+          "ar": "اسياد للنقل البحري الأكثر دعماً للمؤشر"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "ticker.ASCO.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Asyad today",
+              "label_ar": "اسياد اليوم"
+            },
+            {
+              "ref": "extra.asco.weight_pct",
+              "fmt": "pct_abs",
+              "label_en": "Weight in MSX 30",
+              "label_ar": "وزنه في المؤشر"
+            },
+            {
+              "ref": "top.most_active_turnover.ASCO.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Its rise supplied more than a quarter of the index's gain. Bank Muscat and Ominvest added the next most.",
+          "ar": "قدّم ارتفاعه أكثر من ربع مكاسب المؤشر، يليه بنك مسقط وأومينفست."
+        },
+        {
+          "type": "callout",
+          "title_en": "Inside MSX 30",
+          "body_en": "{extra.pull.members_up|int} members rose and {extra.pull.members_down|int} fell. No MSX disclosure explains Asyad's move; its latest came on 3 Dec.",
+          "body_ar": "ارتفع {extra.pull.members_up|int} من أعضاء المؤشر وانخفض {extra.pull.members_down|int}. ولا يوجد إفصاح في البورصة يفسّر حركة سهم اسياد."
+        },
+        {
+          "type": "note",
+          "en": "Weight times change, from MSX 30 component weights."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Every sector index rose",
+          "ar": "ارتفعت جميع مؤشرات القطاعات"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.up",
+              "fmt": "int",
+              "tone": "up",
+              "label_en": "Rose",
+              "label_ar": "ارتفعت"
+            },
+            {
+              "ref": "market.down",
+              "fmt": "int",
+              "tone": "down",
+              "label_en": "Fell",
+              "label_ar": "انخفضت"
+            },
+            {
+              "ref": "market.unchanged",
+              "fmt": "int",
+              "label_en": "Flat",
+              "label_ar": "استقرت"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Rose, fell and flat count every traded security, including bonds and funds."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Who moved the most",
+          "ar": "الأكثر تحركاً"
+        },
+        {
+          "type": "table",
+          "title_en": "Biggest moves among company shares",
+          "title_ar": "أكبر تحركات أسهم الشركات",
+          "columns": [
+            {
+              "label": "Company"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            },
+            {
+              "label": "Traded",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {"ref": "top.gainers.OCCI.name_en", "fmt": "text", "ar": "{top.gainers.OCCI.name_ar}"},
+              {"ref": "top.gainers.OCCI.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.OCCI.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.gainers.OUIC.name_en", "fmt": "text", "ar": "{top.gainers.OUIC.name_ar}"},
+              {"ref": "top.gainers.OUIC.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.OUIC.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.gainers.RCCI.name_en", "fmt": "text", "ar": "{top.gainers.RCCI.name_ar}"},
+              {"ref": "top.gainers.RCCI.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.gainers.RCCI.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"text": "SMN Power Holding", "ar": "{top.losers.SMNP.name_ar}"},
+              {"ref": "top.losers.SMNP.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.SMNP.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.losers.AMAT.name_en", "fmt": "text", "ar": "{top.losers.AMAT.name_ar}"},
+              {"ref": "top.losers.AMAT.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.AMAT.turnover_omr", "fmt": "omr_round", "bold": true}
+            ],
+            [
+              {"ref": "top.losers.TFCI.name_en", "fmt": "text", "ar": "{top.losers.TFCI.name_ar}"},
+              {"ref": "top.losers.TFCI.change_pct", "fmt": "pct", "tone": "auto"},
+              {"ref": "top.losers.TFCI.turnover_omr", "fmt": "omr_round", "bold": true}
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Three moved on very little trading",
+          "body_en": "Under {extra.thin.limit_omr|omr_round} each. No MSX disclosure explains any of the six."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Where the money went",
+          "ar": "أين تركزت السيولة"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {"label": "Company", "field": "name_en", "ar_field": "name_ar"},
+            {"label": "Shares", "field": "volume", "fmt": "num", "align": "right"},
+            {"label": "Change", "field": "change_pct", "fmt": "pct", "align": "right", "tone": "auto"},
+            {"label": "Traded", "field": "turnover_omr", "fmt": "omr_m", "align": "right", "bold": true}
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Shares are not the same as money",
+          "body_en": "Asyad traded the most shares. Oman Telecom drew the most money from fewer shares, at {extra.close.OTEL|omr_unit} each against Asyad's {extra.close.ASCO|omr_unit}.",
+          "body_ar": "تداول سهم اسياد أكبر عدد من الأسهم، لكن العمانية للاتصالات جذبت أكبر قيمة من أسهم أقل، بسعر {extra.close.OTEL|omr} ريال عماني للسهم مقابل {extra.close.ASCO|omr} لسهم اسياد."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "New at Ominvest: a liquidity provider",
+          "ar": "أومينفست تعيّن مزوّداً للسيولة"
+        },
+        {
+          "type": "text",
+          "en": "Liquidity is how easily shares change hands. A liquidity provider is a licensed firm a company hires to help keep its shares available to trade.",
+          "ar": "السيولة هي سهولة تداول الأسهم. ومزوّد السيولة شركة مرخّصة تتعاقد معها الشركة للمساعدة في إبقاء أسهمها متاحة للتداول."
+        },
+        {
+          "type": "callout",
+          "title_en": "From today's disclosure",
+          "body_en": "{extra.omvs.provider} starts trading Ominvest shares on 4 Jan 2027, until 30 Dec 2027. Ominvest rose {ticker.OMVS.change_pct|pct_abs} today; the disclosure does not mention the share price.",
+          "body_ar": "تبدأ الرمز كابيتال التداول على أسهم أومينفست في 4 يناير 2027 وحتى 30 ديسمبر 2027. وارتفع السهم اليوم {ticker.OMVS.change_pct|pct_abs}، ولا يذكر الإفصاح سعر السهم."
+        },
+        {
+          "type": "note",
+          "en": "What to watch: Thursday's close, the last of 2026, sets MSX 30's score for the year."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "December's best close: MSX 30 rose {market.change_pct|pct_abs} on Wednesday, to {market.msx30|index}. It was also the index's highest close since 20 Oct.\n\nOne stock did more than a quarter of the lifting. Asyad Shipping rose {ticker.ASCO.change_pct|pct_abs} and traded more shares than any other company, {extra.asco.shares_m|num1}m. No MSX disclosure explains the move. Across the market, {market.up|int} securities rose and {market.down|int} fell, and every sector index gained.\n\nAlso today: Ominvest appointed Al Ramz Capital as its liquidity provider, a licensed firm a company hires to help keep its shares available to trade. It starts trading them on 4 Jan 2027.\n\nThursday's close sets MSX 30's score for 2026: up {extra.ytd.value|pct_abs} so far. When the index rises, what do you check first: which stocks did the lifting, or how many joined in?\n\nأغلق مؤشر MSX 30 يوم الأربعاء عند {market.msx30|index} مرتفعاً {market.change_pct|pct_abs}، في أفضل إغلاق له في ديسمبر وأعلى إغلاق منذ 20 أكتوبر. وقدّم سهم اسياد للنقل البحري أكثر من ربع هذا الارتفاع، إذ صعد {ticker.ASCO.change_pct|pct_abs} وتصدّر التداول من حيث عدد الأسهم، ولا يوجد إفصاح في البورصة يفسّر حركته. وعيّنت أومينفست شركة الرمز كابيتال مزوّداً للسيولة لأسهمها. ويحدد إغلاق الخميس حصيلة المؤشر لعام 2026، وهو مرتفع حتى الآن {extra.ytd.value|pct_abs}.\n\nSource: Muscat Stock Exchange, 30 Dec 2026 (Market Watch, Daily Statistics, Daily Price Bulletin, MSX 30 components, Ominvest disclosure). Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط #AsyadShipping",
+  "alt_text": "Halwa & Holdings closing-bell carousel: MSX 30 closed at {market.msx30|index}, up {market.change_pct|pct_abs}, its best close of December; Asyad Shipping did the most to lift the index; every sector index rose; the day's biggest moves among company shares; the most traded stocks by value; and what Ominvest's new liquidity provider does."
+}
