@@ -1,0 +1,433 @@
+{
+  "id": "2026-12-31-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2026-12-31T16:01:00+04:00",
+  "kicker": "MSX / Closing bell",
+  "date_label": "31 Dec 2026",
+  "snapshot": "snapshot.json",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "MSX 30's best year since 2007",
+          "ar": "أفضل عام لمؤشر MSX 30 منذ 2007"
+        },
+        {
+          "type": "subhead",
+          "en": "It ended 2026 up {extra.ytd.value|pct_abs}, just ahead of 2025's {extra.y2025.value|pct_abs}.",
+          "ar": "أنهى 2026 مرتفعاً {extra.ytd.value|pct_abs}، متقدماً بفارق بسيط على {extra.y2025.value|pct_abs} في 2025."
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Final close of 2026",
+          "label_ar": "آخر إغلاق في 2026",
+          "note_en": "{market.change_pts|pts} points in the year's last session"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "MSX 30 today",
+              "label_ar": "المؤشر اليوم"
+            },
+            {
+              "ref": "market.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Value traded",
+              "label_ar": "قيمة التداول"
+            },
+            {
+              "ref": "extra.ytd.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "In 2026",
+              "label_ar": "خلال 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Two good years, compounded",
+          "ar": "عامان جيدان ونمو مركّب"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.y2025.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2025",
+              "label_ar": "عام 2025"
+            },
+            {
+              "ref": "extra.ytd.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2026",
+              "label_ar": "عام 2026"
+            },
+            {
+              "ref": "extra.two_year.value",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "Both years",
+              "label_ar": "العامان معاً"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Simply added, the two gains make {extra.two_year.sum_pct|pct_abs}. The real rise was bigger, because 2026's gain built on 2025's. That is compounding.",
+          "ar": "جمع النسبتين يعطي {extra.two_year.sum_pct|pct_abs}، لكن الارتفاع الفعلي أكبر، لأن مكاسب 2026 بُنيت على مكاسب 2025. هذا هو النمو المركّب."
+        },
+        {
+          "type": "note",
+          "en": "Year-end MSX 30 closes from MSX's index history. Past years say nothing about the next one."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The gains came early",
+          "ar": "جاءت المكاسب مبكراً"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 at each month-end, 2026",
+          "title_ar": "مؤشر MSX 30 في نهاية كل شهر من 2026",
+          "from": "extra.year.series",
+          "fmt": "index",
+          "show": "extremes",
+          "height": 340,
+          "label_first": false
+        },
+        {
+          "type": "text",
+          "en": "Up {extra.year.apr_pct|pct_abs} by end-April, it peaked at {periods.ytd.high|index} on 4 May, then finished {extra.year.from_high_pct|pct_abs} below that high.",
+          "ar": "ارتفع {extra.year.apr_pct|pct_abs} حتى نهاية أبريل، وبلغ ذروته عند {periods.ytd.high|index} في 4 مايو، ثم أنهى العام دونها بنسبة {extra.year.from_high_pct|pct_abs}."
+        },
+        {
+          "type": "note",
+          "en": "Dashed line: the 2025 close, {periods.ytd.start_close|index}. Labels show the highest month-end and today's close."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "A much busier market",
+          "ar": "سوق أكثر نشاطاً بكثير"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.ds.avg_turnover_2025",
+              "fmt": "omr_m",
+              "label_en": "Daily value, 2025",
+              "label_ar": "القيمة اليومية 2025"
+            },
+            {
+              "ref": "extra.ds.avg_turnover_2026",
+              "fmt": "omr_m",
+              "label_en": "Daily value, 2026",
+              "label_ar": "القيمة اليومية 2026"
+            }
+          ]
+        },
+        {
+          "type": "text",
+          "en": "That is {extra.ds.avg_turnover_var_pct|pct_abs} more money a day. Trades per day averaged {extra.ds.avg_trades_2026|num}, up from {extra.ds.avg_trades_2025|num}.",
+          "ar": "أي أكثر بنسبة {extra.ds.avg_turnover_var_pct|pct_abs} يومياً. وبلغ متوسط عدد الصفقات اليومية {extra.ds.avg_trades_2026|num} صفقة، مقارنة مع {extra.ds.avg_trades_2025|num} في 2025."
+        },
+        {
+          "type": "callout",
+          "title_en": "Total market value",
+          "body_en": "Up {extra.ds.mcap_ytd_pct|pct_abs} since end-2025, to about OMR {extra.ds.mcap_bn|num1}bn. It counts every listed share, bond, sukuk and fund.",
+          "body_ar": "ارتفعت القيمة السوقية {extra.ds.mcap_ytd_pct|pct_abs} منذ نهاية 2025 إلى نحو {extra.ds.mcap_bn|num1} مليار ريال عماني، وهي تشمل كل الأسهم والسندات والصكوك والصناديق المدرجة."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The last session's biggest moves",
+          "ar": "أكبر التحركات في الجلسة الأخيرة"
+        },
+        {
+          "type": "table",
+          "title_en": "Biggest moves among company shares",
+          "title_ar": "أكبر تحركات أسهم الشركات",
+          "columns": [
+            {
+              "label": "Company"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            },
+            {
+              "label": "Traded",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "ref": "top.gainers.OCHL.name_en",
+                "fmt": "text",
+                "ar": "{top.gainers.OCHL.name_ar}"
+              },
+              {
+                "ref": "top.gainers.OCHL.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.OCHL.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.gainers.OFCI.name_en",
+                "fmt": "text",
+                "ar": "{top.gainers.OFCI.name_ar}"
+              },
+              {
+                "ref": "top.gainers.OFCI.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.OFCI.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Oman Education & Training",
+                "ar": "{top.gainers.OETI.name_ar}"
+              },
+              {
+                "ref": "top.gainers.OETI.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.gainers.OETI.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers.OAB.name_en",
+                "fmt": "text",
+                "ar": "{top.losers.OAB.name_ar}"
+              },
+              {
+                "ref": "top.losers.OAB.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.OAB.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers.AMII.name_en",
+                "fmt": "text",
+                "ar": "{top.losers.AMII.name_ar}"
+              },
+              {
+                "ref": "top.losers.AMII.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.AMII.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "ref": "top.losers.BKSB.name_en",
+                "fmt": "text",
+                "ar": "{top.losers.BKSB.name_ar}"
+              },
+              {
+                "ref": "top.losers.BKSB.change_pct",
+                "fmt": "pct",
+                "tone": "auto"
+              },
+              {
+                "ref": "top.losers.BKSB.turnover_omr",
+                "fmt": "omr_round",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Two moved on very little trading",
+          "body_en": "Under {extra.thin.limit_omr|omr_round} each. No MSX disclosure explains any of the six."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Where the money went",
+          "ar": "أين تركزت السيولة"
+        },
+        {
+          "type": "table",
+          "title_en": "Most traded by value",
+          "title_ar": "الأكثر تداولاً من حيث القيمة",
+          "from": "top.most_active_turnover",
+          "n": 5,
+          "columns": [
+            {
+              "label": "Company",
+              "field": "name_en",
+              "ar_field": "name_ar"
+            },
+            {
+              "label": "Price (OMR)",
+              "field": "price_omr",
+              "fmt": "omr",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "field": "change_pct",
+              "fmt": "pct",
+              "align": "right",
+              "tone": "auto"
+            },
+            {
+              "label": "Traded",
+              "field": "turnover_omr",
+              "fmt": "omr_m",
+              "align": "right",
+              "bold": true
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Most shares traded: Oman Fisheries",
+          "body_en": "{extra.ofci.shares_m|num1}m shares, worth {extra.ofci.turnover_omr|omr_m}. It rose {extra.ofci.diff_baisa|int} baisa, from {extra.ofci.prev|omr} to {extra.ofci.close|omr}: at a low price, a small step is a big percentage.",
+          "body_ar": "تداول {extra.ofci.shares_m|num1} مليون سهم. وارتفع السهم {extra.ofci.diff_baisa|int} بيسة فقط، من {extra.ofci.prev|omr} إلى {extra.ofci.close|omr} ريال عماني، فعند سعر منخفض تصبح الخطوة الصغيرة نسبة كبيرة."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Financial led the sectors",
+          "ar": "القطاع المالي يتصدر القطاعات"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.ds.up",
+              "fmt": "int",
+              "tone": "up",
+              "label_en": "Rose",
+              "label_ar": "ارتفعت"
+            },
+            {
+              "ref": "extra.ds.down",
+              "fmt": "int",
+              "tone": "down",
+              "label_en": "Fell",
+              "label_ar": "انخفضت"
+            },
+            {
+              "ref": "extra.ds.stable",
+              "fmt": "int",
+              "label_en": "Flat",
+              "label_ar": "استقرت"
+            }
+          ]
+        },
+        {
+          "type": "bars",
+          "title_en": "Sector index change",
+          "title_ar": "تغير مؤشرات القطاعات",
+          "toned": true,
+          "items": [
+            {
+              "label_en": "Financial",
+              "label_ar": "المالي",
+              "ref": "indices.BKINV.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Services",
+              "label_ar": "الخدمات",
+              "ref": "indices.SINSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Industry",
+              "label_ar": "الصناعة",
+              "ref": "indices.INDSI.change_pct",
+              "fmt": "pct"
+            },
+            {
+              "label_en": "Shariah index",
+              "label_ar": "المؤشر الشرعي",
+              "ref": "indices.MSXSI.change_pct",
+              "fmt": "pct"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Rose, fell and flat count all {extra.ds.traded|int} traded securities, bonds and funds included (MSX Daily Statistics)."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for Sunday's open",
+      "follow_ar": "تابعنا لافتتاح الأحد"
+    }
+  ],
+  "caption": "MSX 30's best year since 2007: the index ended 2026 at {market.msx30|index}, up {extra.ytd.value|pct_abs}, just ahead of 2025's {extra.y2025.value|pct_abs}.\n\nTwo similar yearly gains add up to a {extra.two_year.value|pct_abs} rise over two years, not {extra.two_year.sum_pct|pct_abs}, because the second year's gain built on the first. That is compounding. The gains came early, though: the index peaked on 4 May and finished {extra.year.from_high_pct|pct_abs} below that high.\n\nTrading grew too. On an average day in 2026, {extra.ds.avg_turnover_2026|omr_m} changed hands, against {extra.ds.avg_turnover_2025|omr_m} in 2025.\n\nIn the last session, MSX 30 rose {market.change_pct|pct_abs}. Oman Fisheries traded the most shares and rose {extra.ofci.diff_baisa|int} baisa, to {extra.ofci.close|omr_unit}. No MSX disclosure explains the day's biggest moves.\n\nLooking back at 2026, which number surprised you most?\n\nحقق مؤشر MSX 30 أفضل أداء سنوي له منذ 2007، إذ أنهى 2026 عند {market.msx30|index} مرتفعاً {extra.ytd.value|pct_abs}، متقدماً بفارق بسيط على ارتفاع 2025 البالغ {extra.y2025.value|pct_abs}. وبفضل النمو المركّب بلغ ارتفاعه خلال العامين {extra.two_year.value|pct_abs} وليس {extra.two_year.sum_pct|pct_abs}، لأن مكاسب العام الثاني بُنيت على الأول. وارتفع متوسط قيمة التداول اليومية إلى {extra.ds.avg_turnover_2026_m|num1} مليون ريال عماني في 2026، مقارنة مع {extra.ds.avg_turnover_2025_m|num1} مليون ريال في 2025.\n\nSource: Muscat Stock Exchange, 31 Dec 2026 (Market Watch, Daily Statistics, Daily Price Bulletin, MSX 30 index history since 2001). Education, not investment advice.\n\n#MSX #MSX30 #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط #الاستثمار",
+  "alt_text": "Halwa & Holdings closing-bell carousel for the last session of 2026: MSX 30 closed at {market.msx30|index}, up {extra.ytd.value|pct_abs} for the year, its best year since 2007; how two similar yearly gains compound; the index's path through 2026; how much busier trading got; and the day's biggest moves, most traded stocks and sector indices."
+}
