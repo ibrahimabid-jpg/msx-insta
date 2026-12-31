@@ -1,0 +1,168 @@
+{
+  "id": "2026-12-31-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2026-12-31T09:30:00+04:00",
+  "kicker": "MSX / Before the bell",
+  "date_label": "31 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, close of 30 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Before the bell: the last session of 2026",
+          "ar": "قبل الافتتاح: آخر جلسة في 2026"
+        },
+        {
+          "type": "bignum",
+          "ref": "periods.ytd.change_pct",
+          "fmt": "pct",
+          "label_en": "MSX 30 in 2026 so far",
+          "label_ar": "مؤشر MSX 30 منذ بداية 2026",
+          "note_en": "Today's close sets the final score for the year."
+        },
+        {
+          "type": "callout",
+          "title_en": "Today's checklist",
+          "body_en": "Since Wednesday's close: three company disclosures apart from fund prices, and one new sukuk listing. No dividend cut-offs or AGMs today.",
+          "body_ar": "منذ إغلاق الأربعاء: ثلاثة إفصاحات للشركات باستثناء أسعار الصناديق، وإدراج صكوك جديدة. ولا تواريخ استحقاق للأرباح ولا جمعيات عامة اليوم."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Overnight: Oman National Engineering discloses its Jabal Abyad award",
+          "ar": "خلال الليل: الوطنية العمانية للهندسة والاستثمار تفصح عن إسناد مشروع الجبل الأبيض"
+        },
+        {
+          "type": "text",
+          "en": "Nama Power and Water Procurement issued the award letter on {extra.ones_jabal_abyad.letter_date_en|text} to a group of four, including the company and EDF Power Solutions, for a pumped hydro storage plant.",
+          "ar": "أصدرت شركة نماء لشراء الطاقة والمياه خطاب الإسناد في {extra.ones_jabal_abyad.letter_date_ar|text} لتحالف من أربع شركات، منها الشركة وإي دي إف لحلول الطاقة، لمشروع تخزين الطاقة بالضخ المائي."
+        },
+        {
+          "type": "callout",
+          "title_en": "Term: conditional award",
+          "body_en": "The project goes to the winning group, but only once it meets the conditions the buyer set. Until then, the award is not final.",
+          "body_ar": "يُمنح المشروع للتحالف الفائز، لكن بعد استيفاء الشروط التي حددها المشتري فقط. وحتى ذلك الحين، لا يكون الإسناد نهائياً."
+        },
+        {
+          "type": "note",
+          "en": "Not in the disclosure: the project's cost or the company's share of it. Posted on MSX at {extra.ones_jabal_abyad.posted_en|text}."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Also overnight: two service stations and a new sukuk",
+          "ar": "أيضاً خلال الليل: محطتا خدمة وصكوك جديدة"
+        },
+        {
+          "type": "text",
+          "en": "Oman Oil Marketing signed a {extra.ooms_stations.years|int}-year agreement with the housing ministry for two service stations in Barka and Nakhal, about {extra.ooms_stations.investment_omr|omr_m} in all.",
+          "ar": "وقّعت النفط العمانية للتسويق اتفاقية مع وزارة الإسكان مدتها {extra.ooms_stations.years|int} عاماً لإنشاء محطتي خدمة في بركاء ونخل، باستثمار يبلغ نحو {extra.ooms_stations.investment_omr_m|num1} مليون ريال عُماني."
+        },
+        {
+          "type": "text",
+          "en": "Sindbad Overseas Sukuk lists on MSX today: {extra.sindbad_sukuk.size_omr|omr_m} at a rate of {extra.sindbad_sukuk.rate_pct|pct_abs} a year, until {extra.sindbad_sukuk.maturity_en|text}.",
+          "ar": "وتُدرج صكوك سندباد عبر البحار في بورصة مسقط اليوم: {extra.sindbad_sukuk.size_omr_m|num1} مليون ريال عُماني بمعدل {extra.sindbad_sukuk.rate_pct|pct_abs} سنوياً حتى {extra.sindbad_sukuk.maturity_ar|text}."
+        },
+        {
+          "type": "note",
+          "en": "Also: Oman Education & Training corrected an earlier disclosure; its board met on 29 Dec 2026, not 29 Jan. Sources: disclosures and MSX Decision 186/2026. Station split, Barka {extra.ooms_stations.barka_omr|omr_m} and Nakhal {extra.ooms_stations.nakhal_omr|omr_m}: ONA via Times of Oman."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The final session starts from December's best close",
+          "ar": "الجلسة الأخيرة تبدأ من أفضل إغلاق في ديسمبر"
+        },
+        {
+          "type": "bignum",
+          "ref": "market.msx30",
+          "fmt": "index",
+          "label_en": "Wednesday's close",
+          "label_ar": "إغلاق الأربعاء",
+          "note_en": "Up {market.change_pct|pct_abs} on Wednesday, with {market.up|int} securities higher and {market.down|int} lower."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "periods.week.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "This week so far",
+              "label_ar": "هذا الأسبوع حتى الآن"
+            },
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December so far",
+              "label_ar": "ديسمبر حتى الآن"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2026 so far",
+              "label_ar": "منذ بداية 2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Today",
+              "title_ar": "اليوم",
+              "body_en": "The year's last session. Its close is MSX 30's final number for 2026."
+            },
+            {
+              "title_en": "Sunday 3 Jan",
+              "title_ar": "الأحد 3 يناير",
+              "body_en": "MSX's first session of 2027."
+            },
+            {
+              "title_en": "Jabal Abyad",
+              "title_ar": "الجبل الأبيض",
+              "body_en": "The final award, once Nama's conditions are met. Look then for a cost and the company's share."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Oil this morning",
+          "body_en": "Brent was at ${extra.brent.value|text} a barrel at {extra.brent.time_muscat|text} Muscat time, The National reports.",
+          "body_ar": "بلغ سعر خام برنت {extra.brent.value|text} دولاراً للبرميل صباح اليوم بتوقيت مسقط، بحسب صحيفة ذا ناشونال."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Last bell of 2026: MSX 30 starts the year's final session at {market.msx30|index}, up {periods.ytd.change_pct|pct_abs} in 2026 so far. Today's close sets the final score.\n\nOvernight at MSX: Oman National Engineering & Investment disclosed its conditional award for the Jabal Abyad pumped hydro storage project. A conditional award becomes final only once the winners meet the buyer's conditions. The disclosure gives no cost and no share for the company.\n\nAlso new: Oman Oil Marketing signed a {extra.ooms_stations.years|int}-year deal for two service stations in Barka and Nakhal, about {extra.ooms_stations.investment_omr|omr_m} in all, and Sindbad Overseas Sukuk lists today: {extra.sindbad_sukuk.size_omr|omr_m} at {extra.sindbad_sukuk.rate_pct|pct_abs} a year. Brent was at ${extra.brent.value|text} a barrel early this morning.\n\nWhen a company announces an award, what do you look for first: the size, or the conditions?\n\nيبدأ مؤشر MSX 30 آخر جلسة في 2026 عند {market.msx30|index}، مرتفعاً {periods.ytd.change_pct|pct_abs} منذ بداية العام، وسيحدد إغلاق اليوم حصيلة السنة. وخلال الليل أفصحت الشركة الوطنية العمانية للهندسة والاستثمار عن إسناد مشروط لمشروع الجبل الأبيض لتخزين الطاقة بالضخ المائي، ولا يصبح الإسناد نهائياً إلا بعد استيفاء شروط المشتري، ولم يذكر الإفصاح التكلفة ولا حصة الشركة. ووقّعت النفط العمانية للتسويق اتفاقية لمحطتي خدمة في بركاء ونخل، وتُدرج اليوم صكوك سندباد عبر البحار.\n\nSource: Muscat Stock Exchange, close of 30 Dec 2026, company disclosures and MSX Decision 186/2026. Station details: ONA via Times of Oman. Brent: The National. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #Sukuk #BeforeTheBell #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings before-the-bell card for 31 Dec 2026, the last session of the year: MSX 30 up {periods.ytd.change_pct|pct_abs} in 2026 so far, Oman National Engineering & Investment's conditional award for the Jabal Abyad pumped hydro storage project, Oman Oil Marketing's two new service stations, the Sindbad Overseas Sukuk listing, Wednesday's close of {market.msx30|index}, the Brent price and what to watch next."
+}
