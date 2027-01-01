@@ -1,0 +1,169 @@
+{
+  "id": "2027-01-01-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2027-01-01T09:18:00+04:00",
+  "kicker": "MSX / Week in review",
+  "date_label": "27–31 Dec 2026",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange, week of 27–31 Dec 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Three up weeks in a row to close out 2026.",
+          "ar": "ثلاثة أسابيع متتالية من الارتفاع تختتم عام 2026"
+        },
+        {
+          "type": "subhead",
+          "en": "MSX 30 rose {periods.week.change_pct|pct_abs} this week to {periods.week.end_close|index}, its last close of the year.",
+          "ar": "ارتفع مؤشر MSX 30 بنسبة {periods.week.change_pct|pct_abs} هذا الأسبوع إلى {periods.week.end_close|index}، وهو آخر إغلاق له في العام."
+        },
+        {
+          "type": "bignum",
+          "ref": "periods.week.change_pct",
+          "fmt": "pct",
+          "label_en": "MSX 30 this week",
+          "label_ar": "أداء المؤشر هذا الأسبوع",
+          "note_en": "From {periods.week.start_close|index} on 24 Dec"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "periods.month.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "December",
+              "label_ar": "ديسمبر"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "2026",
+              "label_ar": "عام 2026"
+            },
+            {
+              "ref": "periods.week.turnover_omr",
+              "fmt": "omr_m",
+              "label_en": "Traded in MSX 30 stocks this week",
+              "label_ar": "تداولات أسهم المؤشر هذا الأسبوع"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "A two-day dip, then a strong finish",
+          "ar": "تراجع ليومين ثم ختام قوي"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 close, day by day",
+          "title_ar": "إغلاق المؤشر يوماً بيوم",
+          "from": "periods.week.series",
+          "fmt": "index",
+          "show": "all",
+          "height": 400
+        },
+        {
+          "type": "callout",
+          "title_en": "What happened",
+          "body_en": "MSX 30 rose on Sunday, slipped on Monday and Tuesday to {periods.week.low|index}, then gained twice to end the year at the week's high.",
+          "body_ar": "ارتفع المؤشر يوم الأحد ثم تراجع يومي الاثنين والثلاثاء إلى {periods.week.low|index}، قبل أن يرتفع مرتين ويُنهي العام عند أعلى مستوى في الأسبوع."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "December: the best month since March",
+          "ar": "ديسمبر: أفضل شهر منذ مارس"
+        },
+        {
+          "type": "line",
+          "title_en": "MSX 30 month-end close, 2026",
+          "title_ar": "إغلاق المؤشر نهاية كل شهر في 2026",
+          "from": "periods.ytd.series",
+          "fmt": "index",
+          "show": "extremes",
+          "height": 420,
+          "start_label": "End of 2025",
+          "label_first": false
+        },
+        {
+          "type": "callout",
+          "title_en": "The year in one line",
+          "body_en": "Up {periods.ytd.change_pct|pct_abs} in 2026. After three down months, December gained {periods.month.change_pct|pct_abs}, its most since March's {extra.months.mar_pct|pct_abs}.",
+          "body_ar": "ارتفع المؤشر {periods.ytd.change_pct|pct_abs} في 2026. وبعد ثلاثة أشهر من التراجع، صعد {periods.month.change_pct|pct_abs} في ديسمبر، وهو أكبر ارتفاع شهري منذ مارس."
+        },
+        {
+          "type": "note",
+          "en": "Points are month-end closes, so the 4 May peak of {periods.ytd.high|index} sits between them."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Coming 1 Feb: cheaper share trades",
+          "ar": "ابتداءً من فبراير: تداول أسهم بتكلفة أقل"
+        },
+        {
+          "type": "subhead",
+          "en": "MSX circular 54/2026 cuts the commission on share trades to {extra.fees.new_per_1000|num1} per thousand of their value, from {extra.fees.now_per_1000|num1}.",
+          "ar": "خفّض تعميم بورصة مسقط رقم 54/2026 عمولة تداول الأسهم إلى {extra.fees.new_per_1000|num1} في الألف من قيمة الصفقة، بدلاً من {extra.fees.now_per_1000|num1}."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.fees.now_on_1000",
+              "fmt": "omr_unit",
+              "label_en": "Fee on {extra.fees.example_omr|omr_round} today",
+              "label_ar": "العمولة على {extra.fees.example_omr|num} ريال عماني حالياً"
+            },
+            {
+              "ref": "extra.fees.new_on_1000",
+              "fmt": "omr_unit",
+              "label_en": "From 1 Feb",
+              "label_ar": "ابتداءً من فبراير"
+            },
+            {
+              "ref": "extra.fees.change_pct",
+              "fmt": "pct",
+              "label_en": "Change",
+              "label_ar": "التغير"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "What a commission is",
+          "body_en": "The fee your broker takes on each trade, shared with MSX and others. VAT comes on top, and the minimum stays {extra.fees.min_omr|omr_unit} a trade.",
+          "body_ar": "العمولة رسم يأخذه الوسيط على كل صفقة ويتقاسمه مع البورصة وجهات أخرى. تُضاف ضريبة القيمة المضافة، ويبقى الحد الأدنى ريالاً عمانياً واحداً للصفقة."
+        },
+        {
+          "type": "note",
+          "en": "Circular dated 31 Dec 2026; today's rate from MSX's Trading Fees page. Fund units get the new rate too."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for Sunday's open",
+      "follow_ar": "تابعنا لافتتاح الأحد"
+    }
+  ],
+  "caption": "Three up weeks in a row to end 2026: MSX 30 rose {periods.week.change_pct|pct_abs} this week to {periods.week.end_close|index}, the year's last close.\n\nDecember added {periods.month.change_pct|pct_abs}, the index's best month since March, and 2026 finished up {periods.ytd.change_pct|pct_abs}.\n\nAlso new: from 1 Feb, the commission on MSX share trades drops to {extra.fees.new_per_1000|num1} per thousand of the trade's value, from {extra.fees.now_per_1000|num1}. On an {extra.fees.example_omr|omr_round} trade, that is {extra.fees.new_on_1000|omr_unit} instead of {extra.fees.now_on_1000|omr_unit}, plus VAT. A commission is the fee your broker takes on each trade. The minimum stays {extra.fees.min_omr|omr_unit}.\n\nDo you check the fees before you trade?\n\nثلاثة أسابيع متتالية من الارتفاع تختتم 2026: صعد مؤشر MSX 30 بنسبة {periods.week.change_pct|pct_abs} هذا الأسبوع إلى {periods.week.end_close|index}، وارتفع {periods.month.change_pct|pct_abs} في ديسمبر و{periods.ytd.change_pct|pct_abs} في العام. وابتداءً من فبراير تنخفض عمولة تداول الأسهم إلى {extra.fees.new_per_1000|num1} في الألف من قيمة الصفقة بدلاً من {extra.fees.now_per_1000|num1}، مع إضافة ضريبة القيمة المضافة.\n\nSource: Muscat Stock Exchange, week of 27–31 Dec 2026, and MSX circular 54/2026. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings week in review for 27 to 31 December 2026: MSX 30 rose {periods.week.change_pct|pct_abs} to {periods.week.end_close|index}, a third up week in a row, with charts of the week and of 2026's month-end closes, and a slide on the lower share-trading commission that starts on 1 February 2027."
+}
