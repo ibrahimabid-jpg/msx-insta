@@ -1,0 +1,270 @@
+{
+  "id": "2027-01-01-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2027-01-01T15:56:00+04:00",
+  "kicker": "MSX / Company spotlight",
+  "date_label": "1 Jan 2027",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange; Ooredoo Oman group results to 30 Sep 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Flat sales, nearly twice the profit",
+          "ar": "مبيعات شبه ثابتة، وربح شبه مضاعف"
+        },
+        {
+          "type": "subhead",
+          "en": "Ooredoo Oman's revenue rose just {extra.ords_rev_change_pct.value|pct_abs} in the first nine months of 2026. Its net profit almost doubled. Lower costs made the difference.",
+          "ar": "ارتفعت إيرادات أُريدو عُمان {extra.ords_rev_change_pct.value|pct_abs} فقط في أول تسعة أشهر من 2026، بينما تضاعف صافي ربحها تقريباً. والفارق صنعه انخفاض التكاليف."
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.ords_np_9m26.value",
+          "fmt": "omr_m",
+          "label_en": "Net profit, Jan to Sep 2026",
+          "label_ar": "صافي الربح، يناير إلى سبتمبر 2026",
+          "note_en": "Same months of 2025: {extra.ords_np_9m25.value|omr_m}"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.ords_rev_9m26.value",
+              "fmt": "omr_m",
+              "label_en": "Revenue, Jan to Sep",
+              "label_ar": "الإيرادات، يناير إلى سبتمبر"
+            },
+            {
+              "ref": "extra.ords_staff_change_pct.value",
+              "fmt": "pct",
+              "tone": "plain",
+              "label_en": "Staff costs, change",
+              "label_ar": "التغير في تكاليف الموظفين"
+            },
+            {
+              "ref": "extra.ords_close.value",
+              "fmt": "omr",
+              "label_en": "Price (OMR), 31 Dec",
+              "label_ar": "سعر السهم، 31 ديسمبر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Meet Ooredoo Oman",
+          "ar": "تعرّف على أُريدو عُمان"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "What it does",
+              "title_ar": "ماذا تفعل",
+              "body_en": "Mobile and fixed-line telecoms across Oman. Its mobile licence dates from 2005, and it has been listed on MSX since 2010."
+            },
+            {
+              "title_en": "Who owns it",
+              "title_ar": "من يملكها",
+              "body_en": "It is part of Qatar's Ooredoo group, whose ultimate controlling party is the Qatar Investment Authority."
+            },
+            {
+              "title_en": "Its customers",
+              "title_ar": "عملاؤها",
+              "body_en": "About 2.8 million mobile customers and 162,551 fixed-line customers at the end of September."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: SAOG",
+          "body_en": "Its legal name is Omani Qatari Telecommunication Company SAOG. SAOG marks a public joint-stock company: its shares trade on MSX and anyone can own them.",
+          "body_ar": "اسمها القانوني الشركة العمانية القطرية للاتصالات ش.م.ع.ع، أي شركة مساهمة عامة تُتداول أسهمها في بورصة مسقط ويمكن لأي شخص تملّكها."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Nine months in numbers",
+          "ar": "تسعة أشهر بالأرقام"
+        },
+        {
+          "type": "table",
+          "title_en": "Group results, January to September",
+          "title_ar": "نتائج المجموعة من يناير إلى سبتمبر",
+          "columns": [
+            {"label": "Item"},
+            {"label": "2025", "align": "right"},
+            {"label": "2026", "align": "right"},
+            {"label": "Change", "align": "right"}
+          ],
+          "rows": [
+            [
+              {"text": "Revenue", "ar": "الإيرادات"},
+              {"ref": "extra.ords_rev_9m25.value", "fmt": "omr_m"},
+              {"ref": "extra.ords_rev_9m26.value", "fmt": "omr_m", "bold": true},
+              {"ref": "extra.ords_rev_change_pct.value", "fmt": "pct", "tone": "auto"}
+            ],
+            [
+              {"text": "Staff costs", "ar": "تكاليف الموظفين"},
+              {"ref": "extra.ords_staff_9m25.value", "fmt": "omr_m"},
+              {"ref": "extra.ords_staff_9m26.value", "fmt": "omr_m", "bold": true},
+              {"ref": "extra.ords_staff_change_pct.value", "fmt": "pct", "tone": "plain"}
+            ],
+            [
+              {"text": "Depreciation and amortisation", "ar": "الاستهلاك والإطفاء"},
+              {"ref": "extra.ords_da_9m25.value", "fmt": "omr_m"},
+              {"ref": "extra.ords_da_9m26.value", "fmt": "omr_m", "bold": true},
+              {"ref": "extra.ords_da_change_pct.value", "fmt": "pct", "tone": "plain"}
+            ],
+            [
+              {"text": "Operating profit", "ar": "الربح التشغيلي"},
+              {"ref": "extra.ords_op_9m25.value", "fmt": "omr_m"},
+              {"ref": "extra.ords_op_9m26.value", "fmt": "omr_m", "bold": true},
+              {"ref": "extra.ords_op_change_pct.value", "fmt": "pct", "tone": "auto"}
+            ],
+            [
+              {"text": "Net profit", "ar": "صافي الربح"},
+              {"ref": "extra.ords_np_9m25.value", "fmt": "omr_m"},
+              {"ref": "extra.ords_np_9m26.value", "fmt": "omr_m", "bold": true},
+              {"ref": "extra.ords_np_change_pct.value", "fmt": "pct", "tone": "auto"}
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Operating profit is what the main business earns before interest and tax.",
+          "ar": "الربح التشغيلي هو ما يكسبه النشاط الرئيسي قبل الفوائد والضرائب."
+        },
+        {
+          "type": "note",
+          "en": "Unaudited group figures, approved by the board on 20 Oct 2026. Changes computed from the statements."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Where the extra profit came from",
+          "ar": "من أين جاء الربح الإضافي؟"
+        },
+        {
+          "type": "bars",
+          "title_en": "Effect on operating profit, OMR m",
+          "title_ar": "الأثر على الربح التشغيلي، بالمليون ريال",
+          "items": [
+            {"label_en": "Lower staff costs", "label_ar": "انخفاض تكاليف الموظفين", "ref": "extra.ords_eff_staff.value", "fmt": "num1", "prefix": "+"},
+            {"label_en": "Lower depreciation and amortisation", "label_ar": "انخفاض الاستهلاك والإطفاء", "ref": "extra.ords_eff_da.value", "fmt": "num1", "prefix": "+"},
+            {"label_en": "Higher revenue", "label_ar": "ارتفاع الإيرادات", "ref": "extra.ords_eff_rev.value", "fmt": "num1", "prefix": "+"},
+            {"label_en": "Higher network and other costs", "label_ar": "ارتفاع تكاليف الشبكة وغيرها", "ref": "extra.ords_eff_svc.value", "fmt": "num1"},
+            {"label_en": "Higher royalty to the government", "label_ar": "ارتفاع رسوم الامتياز للحكومة", "ref": "extra.ords_eff_roy.value", "fmt": "num1"}
+          ]
+        },
+        {
+          "type": "note",
+          "en": "With a small dip in other income, operating profit rose OMR {extra.ords_eff_total.value|num1}m in all."
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: depreciation and amortisation",
+          "body_en": "The cost of equipment such as masts and cables, or of licences, spread over the years they are used. A real cost, though no cash leaves that year.",
+          "body_ar": "تكلفة المعدات، مثل الأبراج والكابلات، أو التراخيص، موزّعة على سنوات استخدامها. هي تكلفة حقيقية، لكن لا يخرج مقابلها نقد في تلك السنة."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "The cost came in 2025",
+          "ar": "التكلفة سُجّلت في 2025"
+        },
+        {
+          "type": "text",
+          "en": "In December 2025, Ooredoo disclosed a restructuring of roles below senior leadership. It says this year's lower operating costs reflect its cost-cutting.",
+          "ar": "في ديسمبر 2025، أفصحت أُريدو عن إعادة هيكلة للوظائف دون الإدارة التنفيذية العليا. وتقول إن انخفاض تكاليف التشغيل هذا العام يعكس جهودها لخفض التكاليف."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.ords_restructure_cost_m.value",
+              "fmt": "int",
+              "prefix": "OMR ",
+              "suffix": "m",
+              "label_en": "Restructuring cost recorded in 2025",
+              "label_ar": "تكلفة إعادة الهيكلة المسجلة في 2025"
+            },
+            {
+              "ref": "extra.ords_restructure_savings_m.value",
+              "fmt": "int",
+              "prefix": "OMR ",
+              "suffix": "m",
+              "label_en": "Yearly savings it expected from 2026",
+              "label_ar": "الوفورات السنوية المتوقعة من 2026"
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: one-off costs",
+          "body_en": "A cost not expected to repeat, like a restructuring. It can make one year look weak and the next look strong, so check what drove a change.",
+          "body_ar": "تكلفة لا يُتوقع تكرارها، مثل إعادة الهيكلة. قد تُظهر سنةً ضعيفة والتي تليها قوية، لذا تحقّق مما وراء التغيير."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Full-year results",
+              "title_ar": "نتائج العام كاملاً",
+              "body_en": "Last year, preliminary figures came out on 14 Jan. They will be set against 2025's OMR 0.9m profit, a year hit by the restructuring."
+            },
+            {
+              "title_en": "A waived fee",
+              "title_ar": "رسوم أُعفيت منها",
+              "body_en": "For 2025 only, the Ooredoo group waived a service fee of about OMR 7.1m. So far this year it has been charged: OMR 5.4m to September."
+            },
+            {
+              "title_en": "The customer mix",
+              "title_ar": "مزيج العملاء",
+              "body_en": "Postpaid customers, billed monthly, grew 10% in a year, the company says. Prepaid, who top up in advance, fell to 1,829,928 from 1,961,667."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Dividends and profit",
+          "body_en": "For 2025 it paid {extra.ords_div_fy25_baisa.value|text} baisa a share, the same as for 2024, though profit fell. Dividends can also come from profits kept from earlier years.",
+          "body_ar": "وزّعت عن 2025 مبلغ {extra.ords_div_fy25_baisa.value|text} بيسة للسهم، كما في 2024، رغم تراجع الربح. فالتوزيعات قد تأتي أيضاً من أرباح محتجزة من سنوات سابقة."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Ooredoo Oman's revenue rose just {extra.ords_rev_change_pct.value|pct_abs} in the first nine months of 2026. Its net profit almost doubled, to {extra.ords_np_9m26.value|omr_m} from {extra.ords_np_9m25.value|omr_m}.\n\nLower costs did the work. Staff costs fell {extra.ords_staff_change_pct.value|pct_abs}. In December 2025 the company disclosed a restructuring of roles below senior leadership; it recorded about OMR {extra.ords_restructure_cost_m.value|int}m of costs for it in 2025 and expected yearly savings of about OMR {extra.ords_restructure_savings_m.value|int}m from 2026.\n\nThat one-off cost also helped cut 2025's full-year profit to {extra.ords_np_fy25.value|omr_m}. Keep that low base in mind when full-year results arrive.\n\nWhen a company's profit jumps, do you check whether sales or costs did the work?\n\nارتفعت إيرادات أُريدو عُمان {extra.ords_rev_change_pct.value|pct_abs} فقط في أول تسعة أشهر من 2026، بينما تضاعف صافي ربحها تقريباً إلى {extra.ords_np_9m26_m.value|num1} مليون ريال عماني من {extra.ords_np_9m25_m.value|num1} مليون. وتراجعت تكاليف الموظفين {extra.ords_staff_change_pct.value|pct_abs}. وكانت الشركة قد أفصحت في ديسمبر 2025 عن إعادة هيكلة للوظائف دون الإدارة التنفيذية العليا، وسجّلت لها نحو {extra.ords_restructure_cost_m.value|int} مليون ريال من التكاليف في 2025. وأسهمت هذه التكلفة غير المتكررة في خفض ربح 2025 كاملاً إلى {extra.ords_np_fy25_m.value|num1} مليون ريال.\n\nSource: Muscat Stock Exchange, 1 Jan 2027 (Ooredoo Oman unaudited group results to 30 Sep 2026, audited 2025 accounts and company disclosures; share price at the 31 Dec close). Education, not investment advice.\n\n#MSX #MuscatStockExchange #Ooredoo #OmanTelecom #Earnings #OmanInvesting #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings company spotlight on Ooredoo Oman: revenue up {extra.ords_rev_change_pct.value|pct_abs} in the first nine months of 2026 while net profit almost doubled to {extra.ords_np_9m26.value|omr_m}; what the company does, its nine-month results, what moved operating profit (mainly lower staff costs and depreciation), the restructuring it recorded in 2025, and what to watch next: full-year results, a waived fee, its customer mix and its dividend."
+}
