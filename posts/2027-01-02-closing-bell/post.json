@@ -1,0 +1,410 @@
+{
+  "id": "2027-01-02-closing-bell",
+  "slot": "closing-bell",
+  "created_at": "2027-01-02T15:57:00+04:00",
+  "kicker": "MSX / Company spotlight",
+  "date_label": "2 Jan 2027",
+  "snapshot": "snapshot.json",
+  "source_en": "Source: Muscat Stock Exchange; Renaissance Services group results to 30 Sep 2026",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "Sales held. Gross profit fell by a third.",
+          "ar": "مبيعات ثابتة، وربح إجمالي أقل بالثلث"
+        },
+        {
+          "type": "subhead",
+          "en": "Renaissance Services' revenue slipped just {extra.rnss_rev_change_pct.value|pct_abs} in the first nine months of 2026. Food and other supplies cost {extra.rnss_mat_change_pct.value|pct_abs} more.",
+          "ar": "تراجعت إيرادات النهضة للخدمات {extra.rnss_rev_change_pct.value|pct_abs} فقط في أول تسعة أشهر من 2026، بينما ارتفعت تكلفة الغذاء والمستلزمات {extra.rnss_mat_change_pct.value|pct_abs}."
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.rnss_gp_9m26.value",
+          "fmt": "omr_m",
+          "label_en": "Gross profit, Jan to Sep 2026",
+          "label_ar": "الربح الإجمالي، يناير إلى سبتمبر 2026",
+          "note_en": "Same months of 2025: {extra.rnss_gp_9m25.value|omr_m}"
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.rnss_rev_9m26.value",
+              "fmt": "omr_m",
+              "label_en": "Revenue, Jan to Sep",
+              "label_ar": "الإيرادات، يناير إلى سبتمبر"
+            },
+            {
+              "ref": "extra.rnss_gp_change_pct.value",
+              "fmt": "pct",
+              "tone": "plain",
+              "label_en": "Gross profit, change",
+              "label_ar": "التغير في الربح الإجمالي"
+            },
+            {
+              "ref": "ticker.RNSS.price_omr",
+              "fmt": "omr",
+              "label_en": "Price (OMR), 31 Dec",
+              "label_ar": "سعر السهم، 31 ديسمبر"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Meet Renaissance Services",
+          "ar": "تعرّف على النهضة للخدمات"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "What it does",
+              "title_ar": "ماذا تفعل",
+              "body_en": "Catering, cleaning and upkeep of clients' sites, plus housing for contractors' workers, in Duqm and the oilfields."
+            },
+            {
+              "title_en": "Who it serves",
+              "title_ar": "من تخدم",
+              "body_en": "Long-standing clients in oil and gas and in health. It works in Oman and the UAE, and employs over 2,680 Omanis."
+            },
+            {
+              "title_en": "New this year",
+              "title_ar": "الجديد هذا العام",
+              "body_en": "It bought Socat, a catering and facilities firm in Oman for four decades, for OMR 1.356m. Socat joined on 1 Apr 2026."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: facilities management",
+          "body_en": "Running a client's sites for it. Soft services include catering and cleaning; hard services keep building systems, like air conditioning, working.",
+          "body_ar": "إدارة مواقع العميل نيابةً عنه. تشمل الخدمات الناعمة التموين والتنظيف، وتُبقي الخدمات الفنية أنظمة المباني، كالتكييف، تعمل."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Nine months in numbers",
+          "ar": "تسعة أشهر بالأرقام"
+        },
+        {
+          "type": "table",
+          "title_en": "Group results, January to September",
+          "title_ar": "نتائج المجموعة من يناير إلى سبتمبر",
+          "columns": [
+            {
+              "label": "Item"
+            },
+            {
+              "label": "2025",
+              "align": "right"
+            },
+            {
+              "label": "2026",
+              "align": "right"
+            },
+            {
+              "label": "Change",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Revenue",
+                "ar": "الإيرادات"
+              },
+              {
+                "ref": "extra.rnss_rev_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.rnss_rev_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.rnss_rev_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ],
+            [
+              {
+                "text": "Food and consumables",
+                "ar": "الغذاء والمستلزمات"
+              },
+              {
+                "ref": "extra.rnss_mat_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.rnss_mat_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.rnss_mat_change_pct.value",
+                "fmt": "pct",
+                "tone": "plain"
+              }
+            ],
+            [
+              {
+                "text": "Gross profit",
+                "ar": "الربح الإجمالي"
+              },
+              {
+                "ref": "extra.rnss_gp_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.rnss_gp_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.rnss_gp_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ],
+            [
+              {
+                "text": "Net profit, whole group",
+                "ar": "صافي ربح المجموعة"
+              },
+              {
+                "ref": "extra.rnss_np_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.rnss_np_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.rnss_np_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ],
+            [
+              {
+                "text": "Shareholders' share",
+                "ar": "حصة المساهمين"
+              },
+              {
+                "ref": "extra.rnss_own_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.rnss_own_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              },
+              {
+                "ref": "extra.rnss_own_change_pct.value",
+                "fmt": "pct",
+                "tone": "auto"
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Gross profit is revenue minus the direct cost of doing the work. It fell to {extra.rnss_gm_9m26.value|pct_abs} of revenue, from {extra.rnss_gm_9m25.value|pct_abs}.",
+          "ar": "الربح الإجمالي هو الإيرادات ناقص التكلفة المباشرة لتنفيذ العمل. وتراجع إلى {extra.rnss_gm_9m26.value|pct_abs} من الإيرادات، من {extra.rnss_gm_9m25.value|pct_abs}."
+        },
+        {
+          "type": "note",
+          "en": "Unaudited group figures, approved by the board on 2 Nov 2026. Changes computed from the statements."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Higher costs, fixed prices",
+          "ar": "تكاليف أعلى وأسعار ثابتة"
+        },
+        {
+          "type": "bars",
+          "title_en": "Effect on gross profit, OMR m",
+          "title_ar": "الأثر على الربح الإجمالي، بالمليون ريال",
+          "items": [
+            {
+              "label_en": "Higher food and consumables",
+              "label_ar": "ارتفاع تكلفة الغذاء والمستلزمات",
+              "ref": "extra.rnss_eff_mat.value",
+              "fmt": "num1"
+            },
+            {
+              "label_en": "Lower revenue",
+              "label_ar": "انخفاض الإيرادات",
+              "ref": "extra.rnss_eff_rev.value",
+              "fmt": "num1"
+            },
+            {
+              "label_en": "Higher staff costs",
+              "label_ar": "ارتفاع تكاليف الموظفين",
+              "ref": "extra.rnss_eff_staff.value",
+              "fmt": "num1"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Other direct costs were about flat. The mix changed too: Socat joined in April, and a big PDO contract ended on 30 Sep 2025."
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: fixed-price contracts",
+          "body_en": "The client pays an agreed rate for years. Food prices in Oman rose {extra.rnss_food_infl_pct.value|text}% in the year to September, the company says, and such contracts limit how much it can pass on.",
+          "body_ar": "يدفع العميل سعراً متفقاً عليه لسنوات. وتقول الشركة إن أسعار الغذاء في عُمان ارتفعت {extra.rnss_food_infl_pct.value|text}% على أساس سنوي حتى سبتمبر، وإن هذه العقود تحدّ مما يمكنها تحميله للعملاء."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Why shareholders earned more",
+          "ar": "لماذا ربح المساهمون أكثر؟"
+        },
+        {
+          "type": "table",
+          "title_en": "Profit, January to September",
+          "title_ar": "الربح من يناير إلى سبتمبر",
+          "columns": [
+            {
+              "label": "Item"
+            },
+            {
+              "label": "2025",
+              "align": "right"
+            },
+            {
+              "label": "2026",
+              "align": "right"
+            }
+          ],
+          "rows": [
+            [
+              {
+                "text": "Whole group",
+                "ar": "المجموعة كلها"
+              },
+              {
+                "ref": "extra.rnss_np_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.rnss_np_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Partners in subsidiaries",
+                "ar": "الشركاء في الشركات التابعة"
+              },
+              {
+                "ref": "extra.rnss_nci25_abs.value",
+                "fmt": "omr_m",
+                "prefix": "-"
+              },
+              {
+                "ref": "extra.rnss_nci_abs.value",
+                "fmt": "omr_m",
+                "prefix": "-",
+                "bold": true
+              }
+            ],
+            [
+              {
+                "text": "Renaissance shareholders",
+                "ar": "مساهمو النهضة"
+              },
+              {
+                "ref": "extra.rnss_own_9m25.value",
+                "fmt": "omr_m"
+              },
+              {
+                "ref": "extra.rnss_own_9m26.value",
+                "fmt": "omr_m",
+                "bold": true
+              }
+            ]
+          ]
+        },
+        {
+          "type": "text",
+          "en": "Some subsidiaries have other owners. Renaissance holds {extra.rnss_rdh_stake_pct.value|text}% of its Duqm contractor-housing business, for example.",
+          "ar": "ولبعض الشركات التابعة ملاك آخرون؛ فالنهضة تملك {extra.rnss_rdh_stake_pct.value|text}% من نشاط إسكان المقاولين بالدقم."
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: non-controlling interests",
+          "body_en": "The part of a subsidiary that others own. When it loses money, their share of the loss is taken out, so shareholders' profit can top the group's.",
+          "body_ar": "حصة الآخرين في شركة تابعة. تُخصم حصتهم من خسارتها، فقد يتجاوز ربح المساهمين ربح المجموعة."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What to watch next",
+          "ar": "ما الذي نتابعه بعد ذلك"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Full-year results",
+              "title_ar": "نتائج العام كاملاً",
+              "body_en": "Last year, preliminary figures came out on 14 Jan. For 2025, shareholders' share of profit was OMR 6.5m."
+            },
+            {
+              "title_en": "Contract renewals",
+              "title_ar": "تجديد العقود",
+              "body_en": "The company says it will take time for higher costs to be built into prices as contracts come up for tender again."
+            },
+            {
+              "title_en": "Occupancy in Duqm",
+              "title_ar": "الإشغال في الدقم",
+              "body_en": "Rising from July to September, the company says, but still below what it expected at the start of 2026."
+            }
+          ]
+        },
+        {
+          "type": "callout",
+          "title_en": "Dividends",
+          "body_en": "For 2025, shareholders approved {extra.rnss_div_fy25_baisa.value|text} baisa a share: {extra.rnss_div_fy25_ord_baisa.value|text} ordinary plus a {extra.rnss_div_fy25_special_baisa.value|text} special. A policy adopted in March prefers a stable ordinary dividend.",
+          "body_ar": "وافق المساهمون عن 2025 على {extra.rnss_div_fy25_baisa.value|text} بيسة للسهم: {extra.rnss_div_fy25_ord_baisa.value|text} عادية و{extra.rnss_div_fy25_special_baisa.value|text} استثنائية. وتفضّل سياسة اعتُمدت في مارس توزيعاً عادياً مستقراً."
+        }
+      ]
+    },
+    {
+      "closing": true
+    }
+  ],
+  "caption": "Renaissance Services' revenue slipped just {extra.rnss_rev_change_pct.value|pct_abs} in the first nine months of 2026. Its gross profit fell {extra.rnss_gp_change_pct.value|pct_abs}, to {extra.rnss_gp_9m26.value|omr_m}.\n\nFood and other supplies cost {extra.rnss_mat_change_pct.value|pct_abs} more. The company says food prices in Oman rose {extra.rnss_food_infl_pct.value|text}% in the year to September, and that long-term fixed-price contracts limit how much it can pass on to clients. The mix changed too: it bought Socat, a catering and facilities firm, in April.\n\nOne twist: shareholders' share of profit, {extra.rnss_own_9m26.value|omr_m}, was bigger than the whole group's, {extra.rnss_np_9m26.value|omr_m}. Partners in some of its subsidiaries took {extra.rnss_nci_abs.value|omr_m} of losses.\n\nWhen costs rise, do you check whether a company can pass them on?\n\nتراجعت إيرادات النهضة للخدمات {extra.rnss_rev_change_pct.value|pct_abs} فقط في أول تسعة أشهر من 2026، بينما انخفض ربحها الإجمالي {extra.rnss_gp_change_pct.value|pct_abs}. وارتفعت تكلفة الغذاء والمستلزمات {extra.rnss_mat_change_pct.value|pct_abs}، وتقول الشركة إن العقود طويلة الأجل ذات الأسعار الثابتة تحدّ مما يمكنها تحميله للعملاء. واللافت أن حصة المساهمين من الربح تجاوزت ربح المجموعة كلها، لأن الشركاء في بعض الشركات التابعة تحمّلوا حصتهم من الخسائر.\n\nSource: Muscat Stock Exchange, 2 Jan 2027 (Renaissance Services unaudited group results to 30 Sep 2026, audited 2025 accounts and company disclosures; share price at the 31 Dec close). Education, not investment advice.\n\n#MSX #MuscatStockExchange #RenaissanceServices #Oman #Earnings #OmanInvesting #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings company spotlight on Renaissance Services: revenue down {extra.rnss_rev_change_pct.value|pct_abs} in the first nine months of 2026 while gross profit fell {extra.rnss_gp_change_pct.value|pct_abs} to {extra.rnss_gp_9m26.value|omr_m}; what the company does, its nine-month results, how higher food and supply costs cut gross profit under fixed-price contracts, why shareholders' profit was bigger than the group's, and what to watch next: full-year results, contract renewals, occupancy in Duqm and its dividend."
+}
