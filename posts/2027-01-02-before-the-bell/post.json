@@ -1,0 +1,195 @@
+{
+  "id": "2027-01-02-before-the-bell",
+  "slot": "before-the-bell",
+  "created_at": "2027-01-02T09:25:00+04:00",
+  "kicker": "MSX / The week ahead",
+  "date_label": "3–7 Jan 2027",
+  "snapshot": "snapshot.json",
+  "source_en": "Sources: Muscat Stock Exchange, FSA, Oman Observer · 2 Jan 2027",
+  "slides": [
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "en": "The week ahead: a longer market-making list",
+          "ar": "الأسبوع المقبل: قائمة أطول لصناعة السوق"
+        },
+        {
+          "type": "subhead",
+          "en": "From Sunday, the first session of 2027, market makers can work on {extra.mm_list.value|int} MSX securities, up from {extra.mm_list.prior|int}.",
+          "ar": "اعتباراً من الأحد، أول جلسة في 2027، يمكن لصانعي السوق العمل على {extra.mm_list.value|int} ورقة مالية بدلاً من {extra.mm_list.prior|int}."
+        },
+        {
+          "type": "bignum",
+          "ref": "extra.mm_list.value",
+          "fmt": "int",
+          "label_en": "Securities eligible for market making",
+          "label_ar": "ورقة مالية مؤهلة لنشاط صناعة السوق",
+          "note_en": "From Sunday 3 Jan. Last year's list had {extra.mm_list.prior|int}. MSX circular 61/2026."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "market.msx30",
+              "fmt": "index",
+              "label_en": "MSX 30, last close",
+              "label_ar": "آخر إغلاق للمؤشر"
+            },
+            {
+              "ref": "periods.ytd.change_pct",
+              "fmt": "pct",
+              "tone": "auto",
+              "label_en": "In 2026",
+              "label_ar": "في 2026"
+            },
+            {
+              "ref": "extra.sessions_week.value",
+              "fmt": "int",
+              "label_en": "Sessions this week",
+              "label_ar": "جلسات هذا الأسبوع"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "What does a market maker do?",
+          "ar": "ماذا يفعل صانع السوق؟"
+        },
+        {
+          "type": "text",
+          "en": "A licensed firm keeps bids (prices to pay) and offers (prices to accept) in the order book all session, so both sides usually have a price.",
+          "ar": "شركة مرخّصة تضع أوامر طلب وعرض في سجل الأوامر طوال الجلسة، فتتوفر عادةً أسعار على الجانبين."
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Near the best prices",
+              "title_ar": "قريبة من أفضل الأسعار",
+              "body_en": "Each order it enters must rank among the best three in the order book at that moment."
+            },
+            {
+              "title_en": "A cap on the gap",
+              "title_ar": "حدّ أقصى للفارق",
+              "body_en": "Its agreement with MSX caps the gap between its bid and its offer."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Source: MSX market-making pages and rules, read 2 Jan 2027. A licence from the Financial Services Authority comes first."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "{extra.mm_list.added|int} new names this year",
+          "ar": "{extra.mm_list.added|int} أسماء جديدة هذا العام"
+        },
+        {
+          "type": "text",
+          "en": "Omifco, Oman REIT Fund, National Finance, Oman Cement, Galfar, Al Anwar Investments, Global Financial Investment, Jazeera Steel, Voltamp Energy and Oman Cables.",
+          "ar": "العمانية الهندية للسماد، صندوق عمان العقاري، الوطنية للتمويل، اسمنت عمان، جلفار، الأنوار للاستثمارات، الدولية للاستثمارات المالية القابضة، الجزيرة للمنتجات الحديدية، فولتامب للطاقة، صناعة الكابلات العمانية."
+        },
+        {
+          "type": "stats",
+          "items": [
+            {
+              "ref": "extra.mm_list.prior",
+              "fmt": "int",
+              "label_en": "On the 2026 list",
+              "label_ar": "في قائمة 2026"
+            },
+            {
+              "ref": "extra.mm_list.value",
+              "fmt": "int",
+              "label_en": "On the 2027 list",
+              "label_ar": "في قائمة 2027"
+            },
+            {
+              "ref": "extra.mm_makers.value",
+              "fmt": "int",
+              "label_en": "Market makers on MSX",
+              "label_ar": "صانعو السوق المعتمدون"
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "All {extra.mm_list.prior|int} names on last year's list stay on. Sources: MSX circulars 46/2025 and 61/2026; MSX list of authorized market makers."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Eligible does not mean covered",
+          "ar": "الإدراج في القائمة لا يعني وجود صانع سوق"
+        },
+        {
+          "type": "text",
+          "en": "The list shows where market makers may work. MSX registers each firm for specific securities, and its website shows who covers what.",
+          "ar": "تحدد القائمة الأوراق التي يجوز لصانعي السوق العمل عليها، وتسجّل البورصة كل شركة لأوراق محددة وتنشر ذلك على موقعها."
+        },
+        {
+          "type": "callout",
+          "title_en": "Quick explainer: the spread",
+          "body_en": "The gap between the best bid and the best offer. It is a cost of trading on top of your broker's fee.",
+          "body_ar": "فارق السعر هو الفرق بين أفضل سعر طلب وأفضل سعر عرض، وهو تكلفة للتداول تُضاف إلى عمولة الوسيط."
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "type": "headline",
+          "size": "sm",
+          "en": "Also on this week's calendar",
+          "ar": "أيضاً على روزنامة هذا الأسبوع"
+        },
+        {
+          "type": "list",
+          "items": [
+            {
+              "title_en": "Mon 4 Jan: Ominvest",
+              "title_ar": "الاثنين 4 يناير: أومينفست",
+              "body_en": "Al Ramz Capital starts trading its shares as liquidity provider: a licensed firm the company itself hires, here for one year."
+            },
+            {
+              "title_en": "Holidays: none",
+              "title_ar": "العطلات: لا توجد",
+              "body_en": "Oman's first official holidays of 2027 fall on Wed 13 and Thu 14 Jan."
+            },
+            {
+              "title_en": "Dividend cut-offs and meetings: none",
+              "title_ar": "استحقاق الأرباح والاجتماعات: لا توجد",
+              "body_en": "First on the FSA's 2027 meetings list: Abraj Energy Services, 17 Jan."
+            }
+          ]
+        },
+        {
+          "type": "note",
+          "en": "Checked on msx.om and fsa.gov.om on 2 Jan. Ominvest disclosure, 30 Dec. Holidays: Ministry of Labour via Oman Observer, 23 Dec."
+        }
+      ]
+    },
+    {
+      "closing": true,
+      "follow_en": "Follow for Sunday's open",
+      "follow_ar": "تابعنا لافتتاح الأحد"
+    }
+  ],
+  "caption": "{extra.mm_list.value|int} MSX securities can have a market maker from Sunday, up from {extra.mm_list.prior|int} on last year's list.\n\nA market maker is a licensed firm that keeps bids and offers in the order book all session. {extra.mm_list.added|int} names join the list this year, among them Oman Cement, Galfar and Oman Cables. Being on the list does not mean a market maker is already active on that security.\n\nAlso this week: Al Ramz Capital starts trading Ominvest shares as its liquidity provider on Monday. No holidays, dividend cut-off dates or shareholder meetings. MSX 30 starts 2027 at {market.msx30|index}.\n\nDo you check the gap between the best bid and the best offer before you place an order?\n\nاعتباراً من الأحد، يمكن لصانعي السوق العمل على {extra.mm_list.value|int} ورقة مالية في بورصة مسقط، بدلاً من {extra.mm_list.prior|int} في قائمة العام الماضي. وصانع السوق شركة مرخّصة تضع أوامر طلب وعرض في سجل الأوامر طوال الجلسة. وتنضم {extra.mm_list.added|int} أسماء جديدة إلى القائمة، منها اسمنت عمان وجلفار وصناعة الكابلات العمانية، لكن الإدراج في القائمة لا يعني أن صانع سوق يعمل على الورقة بالفعل. ويبدأ الرمز كابيتال يوم الاثنين عمله مزوّداً للسيولة لأسهم أومينفست.\n\nSource: Muscat Stock Exchange (circulars 46/2025 and 61/2026, market-making pages, close of 31 Dec 2026), Ominvest disclosure to MSX, Financial Services Authority. Holidays: Ministry of Labour via Oman Observer. Education, not investment advice.\n\n#MSX #MuscatStockExchange #OmanInvesting #Oman #WeekAhead #MarketMaking #بورصة_مسقط #سوق_مسقط",
+  "alt_text": "Halwa & Holdings week-ahead post for 3 to 7 January 2027: from Sunday, {extra.mm_list.value|int} MSX securities are eligible for market making, up from {extra.mm_list.prior|int}; what a market maker does; the {extra.mm_list.added|int} names added this year; why being on the list differs from having a market maker, and what the spread is; and this week's calendar, with Ominvest's liquidity provider starting Monday and no holidays, dividend cut-off dates or shareholder meetings."
+}
